@@ -1,0 +1,122 @@
+{
+ "task": "round-024 candidate 2 (HSE RIDHIST 1974-2025/26) stage 2",
+ "generated": "2026-12-28",
+ "docs": {
+  "分析计划.md": {
+   "bytes": 13557,
+   "sha256": "392a263681c49d560ddd154d607db120fb3c754b695c2d1882bc5afb23bda9e3",
+   "writing_check": {
+    "returncode": 0,
+    "tail": "字数: 6466\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+    "passed": true
+   },
+   "gate_text": {
+    "returncode": 0,
+    "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-RIDDOR长序列测量审计\\分析计划.md（7174 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n",
+    "fail": 0,
+    "warn": 0,
+    "passed": true
+   },
+   "writing_gate": {
+    "returncode": 0,
+    "tail": "# Writing Gate 报告\n\n- 文件: C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-RIDDOR长序列测量审计\\分析计划.md\n- 字数: 7174（段 36）\n- AI 率: 46.5（low）\n- 防御性命中: 0    AI 腔命中: 0\n- 判定: **PASS** —— 无阻断项、无警告项\n\n## 提示项\n- L24  超长句：第一，年度标识取工作表年度列去掉 [Note …] 与版本后缀后的字符串，版本标…\n- L26  超长句：第二，结构代码统一为括号小写字母形式，法规代码 (a) 至 (g)，行业分类代码…\n- L28  超长句：第三，行口径取各表 All industries 行，Table 1 分列 wo…\n- L32  超长句：Table 1 的 workers 等于 employees 加 self-em…\n- L40  超长句：年度层把 RIDDOR Table 3 雇员总数与 LFS 对应口径的年度自报估…\n- L40  超长句：行业层用 LFSINJIND 2023/24 至 2025/26 三年平均的 S…\n- L42  超长句：2012/13 阈值由 over-3-day 改为 over-7-day 的反事…\n- L62  超长句：输出 26 个趋势情景，覆盖 1981 至 2025/26 致命、公众、非致命总…\n- …另 2 处提示项（见 --json 完整列表）\n\n## 被密度门控压掉的项（不报，供知情）\n- 对冲词密度：1 次，0.14/千字 — 未达密度门控（单次/低频不处理）\n- 过渡词密度：3 次，0.42/千字 — 未达密度门控\n\n## 段落 AI 率\n- P1 [GREEN] 10.7（37 字）\n- P2 [GREEN] 5.5（367 字）\n- P3 [GREEN] 3.3（10 字）\n- P4 [GREEN] 5.0（401 字）\n- P5 [GREEN] 1.0（59 字）\n- P6 [GREEN] 3.7（11 字）\n- P7 [GREEN] 24.0（168 字）\n- P8 [GREEN] 19.0（237 字）\n- P9 [GREEN] 16.0（189 字）\n- P10 [GREEN] 16.0（171 字）\n- P11 [GREEN] 24.0（133 字）\n- P12 [GREEN] 32.5（94 字）\n- P13 [GREEN] 3.3（10 字）\n- P14 [GREEN] 17.5（85 字）\n- P15 [GREEN] 15.4（170 字）\n- P16 [GREEN] 25.5（241 字）\n- P17 [GREEN] 14.5（199 字）\n- P18 [GREEN] 12.5（324 字）\n- P19 [GREEN] 14.5（110 字）\n- P20 [GREEN] 43.9（112 字）\n- P21 [GREEN] 18.2（265 字）\n- P22 [GREEN] 6.5（345 字）\n- P23 [GREEN] 5.0（478 字）\n- P24 [GREEN] 3.3（10 字）\n- P25 [GREEN] 50.1（662 字）\n- P26 [GREEN] 19.7（272 字）\n- P27 [GREEN] 3.0（9 字）\n- P28 [GREEN] 6.0（83 字）\n- P29 [GREEN] 7.5（123 字）\n- P30 [GREEN] 14.0（111 字）\n- P31 [GREEN] 14.0（92 字）\n- P32 [GREEN] 11.0（91 字）\n- P33 [GREEN] 9.5（118 字）\n- P34 [GREEN] 4.7（14 字）\n- P35 [GREEN] 6.5（468 字）\n- P36 [GREEN] 3.3（10 字）\n- P37 [GREEN] 9.5（301 字）\n- P38 [GREEN] 3.7（11 字）\n- P39 [GREEN] 5.0（509 字）\n\n\n============================================================\n\n",
+    "ai_rate": 46.5,
+    "verdict": "PASS",
+    "passed": true
+   }
+  },
+  "数据字典.md": {
+   "bytes": 14839,
+   "sha256": "d90aa582140fc74f68ba1c90b2d20c3abe345e43a4434da69d5f1c960eaf8615",
+   "writing_check": {
+    "returncode": 0,
+    "tail": "字数: 10351\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+    "passed": true
+   },
+   "gate_text": {
+    "returncode": 0,
+    "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-RIDDOR长序列测量审计\\数据字典.md（11166 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n",
+    "fail": 0,
+    "warn": 0,
+    "passed": true
+   },
+   "writing_gate": {
+    "returncode": 0,
+    "tail": "# Writing Gate 报告\n\n- 文件: C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-RIDDOR长序列测量审计\\数据字典.md\n- 字数: 11166（段 25）\n- AI 率: 47.8（low）\n- 防御性命中: 0    AI 腔命中: 0\n- 判定: **PASS** —— 无阻断项、无警告项\n\n## 提示项\n- L11  超长句：关键条文包括 Note 1（2025/26 为临时值 p，2024/25 为修订…\n- L13  超长句：A 列年度，B 列行业，C 列法规代码，D 列行业分类代码，E 列就业分母代码，…\n- L14  超长句：A 列年度，B 列法规代码，C 列行业分类代码，D 列公众成员致命总数，E 至 …\n- L15  超长句：A 列就业状态 Employee 或 Self-employed，B 列年度，C…\n- L29  超长句：字段 year、seq、regulation_code、sic_code、den…\n- L30  超长句：字段 year、seq、regulation_code、sic_code、ver…\n- L31  超长句：字段 year、seq、regulation_code、sic_code、den…\n- L35  超长句：字段 interval_id、applies_to、start_year、end…\n- …另 19 处提示项（见 --json 完整列表）\n\n## 段落 AI 率\n- P1 [GREEN] 10.7（37 字）\n- P2 [GREEN] 33.4（856 字）\n- P3 [GREEN] 3.7（11 字）\n- P4 [GREEN] 23.0（101 字）\n- P5 [GREEN] 10.0（46 字）\n- P6 [GREEN] 9.9（28 字）\n- P7 [GREEN] 2.5（461 字）\n- P8 [GREEN] 24.0（135 字）\n- P9 [GREEN] 21.0（152 字）\n- P10 [GREEN] 19.0（302 字）\n- P11 [GREEN] 18.4（240 字）\n- P12 [GREEN] 23.3（100 字）\n- P13 [GREEN] 4.3（13 字）\n- P14 [GREEN] 4.5（368 字）\n- P15 [GREEN] 10.8（177 字）\n- P16 [GREEN] 23.0（114 字）\n- P17 [GREEN] 4.3（13 字）\n- P18 [GREEN] 34.4（318 字）\n- P19 [GREEN] 19.0（323 字）\n- P20 [GREEN] 37.9（476 字）\n- P21 [GREEN] 4.3（13 字）\n- P22 [GREEN] 19.0（472 字）\n- P23 [GREEN] 37.9（495 字）\n- P24 [GREEN] 29.8（667 字）\n- P25 [GREEN] 19.0（374 字）\n- P26 [GREEN] 4.0（12 字）\n- P27 [GREEN] 19.0（387 字）\n- P28 [GREEN] 23.0（93 字）\n- P29 [GREEN] 24.0（164 字）\n- P30 [GREEN] 37.8（20 字）\n- P31 [GREEN] 35.0（507 字）\n- P32 [GREEN] 24.0（326 字）\n- P33 [GREEN] 5.3（16 字）\n- P34 [GREEN] 19.0（472 字）\n- P35 [GREEN] 39.7（593 字）\n- P36 [GREEN] 38.1（422 字）\n- P37 [GREEN] 6.3（19 字）\n- P38 [GREEN] 20.7（276 字）\n- P39 [GREEN] 24.0（130 字）\n- P40 [GREEN] 29.0（295 字）\n- P41 [GREEN] 5.0（15 字）\n- P42 [GREEN] 24.5（449 字）\n- P43 [GREEN] 21.0（611 字）\n\n\n============================================================\n\n",
+    "ai_rate": 47.8,
+    "verdict": "PASS",
+    "passed": true
+   }
+  },
+  "结果.md": {
+   "bytes": 24129,
+   "sha256": "94fb811e77039a3ca4356e78f3668fb0aed3fe8cdfe869c3d71d571b6e8dc528",
+   "writing_check": {
+    "returncode": 0,
+    "tail": "字数: 12698\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+    "passed": true
+   },
+   "gate_text": {
+    "returncode": 0,
+    "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-RIDDOR长序列测量审计\\结果.md（14713 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n",
+    "fail": 0,
+    "warn": 0,
+    "passed": true
+   },
+   "writing_gate": {
+    "returncode": 0,
+    "tail": "# Writing Gate 报告\n\n- 文件: C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-RIDDOR长序列测量审计\\结果.md\n- 字数: 14713（段 38）\n- AI 率: 41.6（low）\n- 防御性命中: 1    AI 腔命中: 0\n- 判定: **PASS** —— 无阻断项、无警告项\n\n## 提示项\n- L10  超长句：1974 年 336,722 例为宽口径起点，1980 至 1981 年由 25…\n- L10  超长句：1985 至 1986/87 年由 13,175 例升至 179,706 例（+…\n- L10  超长句：1995/96 年 147,150 例至 1996/97 年 155,250 例…\n- L10  超长句：2011/12 至 2012/13 年由 111,299 例降至 79,166 …\n- L12  超长句：按 1995/96 major 份额 11.26% 推算 1996/97 应有 …\n- L15  超长句：2025/26 年 LFS over-7-day 估计 145 千例，RIDDO…\n- L15  超长句：行业三年平均 2023/24 至 2025/26 上，RIDDOR 雇员年均 6…\n- L16  超长句：2023/24 至 2025/26 三年平均 RIDDOR 雇员非致命伤害中，制…\n- …另 29 处提示项（见 --json 完整列表）\n\n## 被密度门控压掉的项（不报，供知情）\n- 过渡词密度：3 次，0.2/千字 — 未达密度门控\n\n## 段落 AI 率\n- P1 [GREEN] 11.9（37 字）\n- P2 [GREEN] 7.0（339 字）\n- P3 [GREEN] 3.3（10 字）\n- P4 [GREEN] 26.6（254 字）\n- P5 [GREEN] 14.1（333 字）\n- P6 [GREEN] 10.3（339 字）\n- P7 [GREEN] 12.0（477 字）\n- P8 [GREEN] 10.5（286 字）\n- P9 [GREEN] 21.5（181 字）\n- P10 [GREEN] 17.0（380 字）\n- P11 [GREEN] 15.8（393 字）\n- P12 [GREEN] 14.8（429 字）\n- P13 [GREEN] 11.0（364 字）\n- P14 [GREEN] 23.0（443 字）\n- P15 [GREEN] 15.5（233 字）\n- P16 [GREEN] 4.3（13 字）\n- P17 [GREEN] 37.8（269 字）\n- P18 [GREEN] 18.9（295 字）\n- P19 [GREEN] 12.0（432 字）\n- P20 [GREEN] 3.7（11 字）\n- P21 [GREEN] 5.7（17 字）\n- P22 [GREEN] 19.8（811 字）\n- P23 [GREEN] 5.0（15 字）\n- P24 [GREEN] 25.6（1053 字）\n- P25 [GREEN] 5.7（17 字）\n- P26 [GREEN] 32.9（410 字）\n- P27 [GREEN] 30.0（576 字）\n- P28 [GREEN] 20.3（799 字）\n- P29 [GREEN] 7.3（22 字）\n- P30 [GREEN] 15.7（438 字）\n- P31 [GREEN] 6.0（126 字）\n- P32 [GREEN] 17.4（780 字）\n- P33 [GREEN] 26.9（22 字）\n- P34 [GREEN] 22.9（960 字）\n- P35 [GREEN] 5.3（16 字）\n- P36 [GREEN] 17.9（269 字）\n- P37 [GREEN] 12.3（815 字）\n- P38 [GREEN] 4.3（13 字）\n- P39 [GREEN] 17.0（238 字）\n- P40 [GREEN] 12.8（198 字）\n- P41 [GREEN] 12.5（159 字）\n- P42 [GREEN] 21.9（238 字）\n- P43 [GREEN] 15.5（88 字）\n- P44 [GREEN] 6.0（117 字）\n- P45 [GREEN] 6.0（108 字）\n- P46 [GREEN] 17.0（152 字）\n- P47 [GREEN] 16.0（200 字）\n- P48 [GREEN] 3.7（11 字）\n- P49 [GREEN] 39.0（441 字）\n\n\n============================================================\n\n",
+    "ai_rate": 41.6,
+    "verdict": "PASS",
+    "passed": true
+   }
+  },
+  "独立复核记录.md": {
+   "bytes": 6200,
+   "sha256": "27302824b2946db320fcaaaba6ea386284aa760c81f0813e9b4c6b27a743ddb2",
+   "writing_check": {
+    "returncode": 0,
+    "tail": "字数: 3316\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+    "passed": true
+   },
+   "gate_text": {
+    "returncode": 0,
+    "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-RIDDOR长序列测量审计\\独立复核记录.md（3759 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n",
+    "fail": 0,
+    "warn": 0,
+    "passed": true
+   },
+   "writing_gate": {
+    "returncode": 0,
+    "tail": "# Writing Gate 报告\n\n- 文件: C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-RIDDOR长序列测量审计\\独立复核记录.md\n- 字数: 3759（段 14）\n- AI 率: 42.4（low）\n- 防御性命中: 0    AI 腔命中: 0\n- 判定: **PASS** —— 无阻断项、无警告项\n\n## 提示项\n- L7  超长句：构建脚本使用 openpyxl 读取工作簿，复核脚本不调用 openpyxl，改…\n- L13  超长句：工作表顺序核对为 Contents、Guidance、Notes、Backgro…\n- L17  超长句：法规切换年为 1974、1981、1986/87、1996/97、2012/13…\n- L19  超长句：1980 至 1981 非致命 -95.14%，1985 至 1986/87 非…\n- L21  超长句：LFSINJSUM 三个表年度数分别为 26、26、23，2011/12 年 o…\n- L21  超长句：四个阈值反事实情景的 2011/12 反事实总数、预测变化与残差逐项重算一致，分…\n- L21  超长句：LFSINJIND 的 2023/24 至 2025/26 三年平均 Secti…\n- L23  超长句：对数线性回归独立实现，致命 workers 1981 至 2025/26 斜率 …\n\n## 段落 AI 率\n- P1 [GREEN] 10.8（39 字）\n- P2 [GREEN] 21.4（308 字）\n- P3 [GREEN] 4.7（14 字）\n- P4 [GREEN] 15.8（249 字）\n- P5 [GREEN] 22.1（395 字）\n- P6 [GREEN] 4.0（12 字）\n- P7 [GREEN] 8.0（467 字）\n- P8 [GREEN] 19.0（228 字）\n- P9 [GREEN] 15.5（260 字）\n- P10 [GREEN] 15.0（426 字）\n- P11 [GREEN] 17.7（731 字）\n- P12 [GREEN] 10.4（502 字）\n- P13 [GREEN] 3.3（10 字）\n- P14 [GREEN] 18.5（91 字）\n\n\n============================================================\n\n",
+    "ai_rate": 42.4,
+    "verdict": "PASS",
+    "passed": true
+   }
+  },
+  "数字对账.md": {
+   "bytes": 3257,
+   "sha256": "f5f31f52789f26447a14e86e932fc13254e4bf10dca46c6d0ec27cc358a3ff0f",
+   "writing_check": {
+    "returncode": 0,
+    "tail": "字数: 1694\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+    "passed": true
+   },
+   "gate_text": {
+    "returncode": 0,
+    "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-RIDDOR长序列测量审计\\数字对账.md（1892 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n",
+    "fail": 0,
+    "warn": 0,
+    "passed": true
+   },
+   "writing_gate": {
+    "returncode": 0,
+    "tail": "# Writing Gate 报告\n\n- 文件: C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-RIDDOR长序列测量审计\\数字对账.md\n- 字数: 1892（段 10）\n- AI 率: 46.2（low）\n- 防御性命中: 0    AI 腔命中: 0\n- 判定: **PASS** —— 无阻断项、无警告项\n\n## 提示项\n- L13  超长句：显式数值检查覆盖四个结果文档中的关键数字，逐项与结果文件实际值比对，含三张表起止…\n- L15  超长句：派生值包括 1974 至 1980 致命雇员变化 -32.41，2011/12 …\n\n## 段落 AI 率\n- P1 [GREEN] 10.7（37 字）\n- P2 [GREEN] 26.2（464 字）\n- P3 [GREEN] 3.3（10 字）\n- P4 [GREEN] 6.0（183 字）\n- P5 [GREEN] 3.3（10 字）\n- P6 [GREEN] 19.5（330 字）\n- P7 [GREEN] 21.0（188 字）\n- P8 [GREEN] 8.5（354 字）\n- P9 [GREEN] 3.3（10 字）\n- P10 [GREEN] 16.0（287 字）\n\n\n============================================================\n\n",
+    "ai_rate": 46.2,
+    "verdict": "PASS",
+    "passed": true
+   }
+  }
+ },
+ "all_passed": true
+}

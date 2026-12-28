@@ -1,0 +1,53 @@
+{
+ "task": "round-024 candidate 2 (HSE RIDHIST 1974-2025/26) stage 3 baseline",
+ "generated": "2026-12-28",
+ "docs": {
+  "创新性评估.md": {
+   "bytes": 9001,
+   "sha256": "f35f72fc0fecb8a6adf849f1290b4d3e03c326676db3e6b1f5b98b635600563c",
+   "writing_check": {
+    "returncode": 0,
+    "tail": "字数: 4259\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+    "passed": true
+   },
+   "gate_text": {
+    "returncode": 0,
+    "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-RIDDOR长序列测量审计\\创新性评估.md（4903 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n",
+    "fail": 0,
+    "warn": 0,
+    "passed": true
+   },
+   "writing_gate": {
+    "returncode": 0,
+    "tail": "# Writing Gate 报告\n\n- 文件: C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-RIDDOR长序列测量审计\\创新性评估.md\n- 字数: 4903（段 17）\n- AI 率: 48.7（low）\n- 防御性命中: 0    AI 腔命中: 0\n- 判定: **PASS** —— 无阻断项、无警告项\n\n## 提示项\n- L26  超长句：1996/97 年 major 由 16,568 升至 27,964（+68.7…\n\n## 段落 AI 率\n- P1 [GREEN] 11.0（55 字）\n- P2 [GREEN] 25.5（260 字）\n- P3 [GREEN] 3.0（9 字）\n- P4 [GREEN] 16.0（115 字）\n- P5 [GREEN] 21.9（210 字）\n- P6 [GREEN] 17.5（143 字）\n- P7 [GREEN] 11.0（139 字）\n- P8 [GREEN] 3.3（10 字）\n- P9 [GREEN] 16.0（171 字）\n- P10 [GREEN] 5.3（16 字）\n- P11 [GREEN] 5.0（270 字）\n- P12 [GREEN] 12.0（451 字）\n- P13 [GREEN] 12.0（284 字）\n- P14 [GREEN] 4.7（14 字）\n- P15 [GREEN] 21.3（280 字）\n- P16 [GREEN] 13.5（276 字）\n- P17 [GREEN] 9.4（231 字）\n- P18 [GREEN] 10.0（36 字）\n- P19 [GREEN] 17.5（211 字）\n- P20 [GREEN] 22.5（203 字）\n- P21 [GREEN] 24.0（184 字）\n- P22 [GREEN] 21.0（208 字）\n- P23 [GREEN] 21.5（206 字）\n- P24 [GREEN] 4.0（12 字）\n- P25 [GREEN] 9.3（28 字）\n- P26 [GREEN] 11.0（78 字）\n- P27 [GREEN] 16.0（103 字）\n- P28 [GREEN] 16.0（106 字）\n- P29 [GREEN] 11.0（72 字）\n- P30 [GREEN] 10.0（46 字）\n- P31 [GREEN] 10.6（32 字）\n- P32 [GREEN] 6.0（18 字）\n- P33 [GREEN] 17.5（163 字）\n- P34 [GREEN] 16.0（138 字）\n- P35 [GREEN] 11.0（56 字）\n\n\n============================================================\n\n",
+    "ai_rate": 48.7,
+    "verdict": "PASS",
+    "passed": true
+   }
+  },
+  "阶段3_推进计划_20261228.md": {
+   "bytes": 8771,
+   "sha256": "5883ce525cda7a3ae4d5c17c4c87b411e1996d9de11521d2ba0e194049a00742",
+   "writing_check": {
+    "returncode": 0,
+    "tail": "字数: 4589\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+    "passed": true
+   },
+   "gate_text": {
+    "returncode": 0,
+    "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-RIDDOR长序列测量审计\\阶段3_推进计划_20261228.md（5100 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n",
+    "fail": 0,
+    "warn": 0,
+    "passed": true
+   },
+   "writing_gate": {
+    "returncode": 0,
+    "tail": "# Writing Gate 报告\n\n- 文件: C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-RIDDOR长序列测量审计\\阶段3_推进计划_20261228.md\n- 字数: 5100（段 14）\n- AI 率: 52.4（low）\n- 防御性命中: 2    AI 腔命中: 0\n- 判定: **PASS** —— 无阻断项、无警告项\n\n## 提示项\n- L15  超长句：关键词 6 个，从 occupational health、surveillan…\n- L19  局限性表述：局限\n- L19  超长句：局限集中写一处：汇总表无个体与原始分母，表内率取整粒度，派生就业为近似，2012…\n- L40  局限性表述：局限\n\n## 段落 AI 率\n- P1 [GREEN] 10.8（38 字）\n- P2 [GREEN] 22.4（371 字）\n- P3 [GREEN] 4.3（13 字）\n- P4 [GREEN] 19.5（206 字）\n- P5 [GREEN] 16.0（85 字）\n- P6 [GREEN] 21.0（113 字）\n- P7 [GREEN] 41.4（51 字）\n- P8 [GREEN] 19.0（97 字）\n- P9 [GREEN] 11.0（62 字）\n- P10 [GREEN] 23.0（159 字）\n- P11 [GREEN] 22.8（159 字）\n- P12 [GREEN] 17.5（211 字）\n- P13 [GREEN] 14.2（386 字）\n- P14 [GREEN] 19.4（312 字）\n- P15 [GREEN] 10.7（36 字）\n- P16 [GREEN] 19.0（252 字）\n- P17 [GREEN] 3.3（10 字）\n- P18 [GREEN] 32.5（151 字）\n- P19 [GREEN] 11.0（56 字）\n- P20 [GREEN] 12.5（74 字）\n- P21 [GREEN] 29.4（139 字）\n- P22 [GREEN] 17.5（94 字）\n- P23 [GREEN] 16.0（132 字）\n- P24 [GREEN] 16.0（131 字）\n- P25 [GREEN] 16.0（87 字）\n- P26 [GREEN] 5.0（15 字）\n- P27 [GREEN] 16.0（219 字）\n- P28 [GREEN] 23.0（140 字）\n- P29 [GREEN] 16.0（81 字）\n- P30 [GREEN] 11.0（65 字）\n- P31 [GREEN] 17.5（113 字）\n- P32 [GREEN] 4.3（13 字）\n- P33 [GREEN] 10.0（54 字）\n- P34 [GREEN] 19.0（103 字）\n- P35 [GREEN] 13.0（99 字）\n- P36 [GREEN] 19.5（142 字）\n- P37 [GREEN] 12.5（54 字）\n- P38 [GREEN] 11.0（71 字）\n- P39 [GREEN] 16.0（104 字）\n- P40 [GREEN] 13.0（88 字）\n- P41 [GREEN] 3.7（11 字）\n- P42 [GREEN] 16.0（105 字）\n- P43 [GREEN] 11.0（64 字）\n- P44 [GREEN] 12.3（47 字）\n- P45 [GREEN] 10.2（29 字）\n\n\n============================================================\n\n",
+    "ai_rate": 52.4,
+    "verdict": "PASS",
+    "passed": true
+   }
+  }
+ },
+ "all_passed": true
+}

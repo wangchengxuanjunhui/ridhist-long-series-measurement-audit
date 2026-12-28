@@ -1,0 +1,104 @@
+{
+  "candidate": "round-024 candidate 2: HSE RIDHIST 1974-2025/26 measurement audit",
+  "stage": "stage 2",
+  "generated_at": "2026-12-28 16:54:25",
+  "script_sha256": "ef981cd83cc160fc6bbd86559f6acd445909f8f8d3576980b441ddf07ae54ec4",
+  "results_stage2_sha256": "d9a364c82f226a9db1e09e6210e239fd0981e261612b9a6d7109c3b95dcc25ea",
+  "results_stage2_bytes": 88760,
+  "stage2_cache_manifest_sha256": "7fdfb8d953825f1d7d83af4a083c2527f8d2c31decbfb3f7f42ac01720ee8471",
+  "panels": {
+    "annual_table1_fatal.csv": {
+      "bytes": 2690,
+      "sha256": "43e13153da2304df760e6b1399f45a8ba700b73f4f371bf8a2ac0c7ce66ae7fa",
+      "rows": 52
+    },
+    "annual_table2_public.csv": {
+      "bytes": 2196,
+      "sha256": "702739ca57ec601e9810eb07dd990836886cf291890f31652a78393e39f79dd0",
+      "rows": 45
+    },
+    "annual_table3_nonfatal.csv": {
+      "bytes": 4081,
+      "sha256": "53d60ebf88502bd03e4e756c785a7e239ac20d1ed776d60937a29e64a0356241",
+      "rows": 52
+    },
+    "comparability_intervals.csv": {
+      "bytes": 3310,
+      "sha256": "264909022df58872371cc4e6ccaeca7da4301ac43f8f67678080c2c9fa3af6cb",
+      "rows": 18
+    },
+    "industry_closure_reconciliation.csv": {
+      "bytes": 10928,
+      "sha256": "eac8f637bc24d15b1ad39377bb9e6a59c8774252bf6fe3eb457cc8a6407d9475",
+      "rows": 246
+    },
+    "transition_panel.csv": {
+      "bytes": 4734,
+      "sha256": "5d3a28176c457aede6086b893427dce94dd1e8b46ed089f0265d27f8dccd38ee",
+      "rows": 51
+    },
+    "break_episode_panel.csv": {
+      "bytes": 4273,
+      "sha256": "101ef5e53dbd8583a66cfc6783bddd4ca31af6398d4630e7b5e8be8511f253f7",
+      "rows": 15
+    },
+    "industry_shares_table1.csv": {
+      "bytes": 14787,
+      "sha256": "2c10540df63d53cc27b4568f8d214d8e0e4b24648fcffc1e93936a848c797c68",
+      "rows": 314
+    },
+    "industry_shares_table2.csv": {
+      "bytes": 12288,
+      "sha256": "1f218ab53f085ee9bfeeb12e59e53e1de9a8000166639e5ff7c38dfe5af09956",
+      "rows": 360
+    },
+    "industry_shares_table3.csv": {
+      "bytes": 12802,
+      "sha256": "a2ad8a156a1ce6ac002fecca629210403b9a6d258681974c420fe4fd48626831",
+      "rows": 307
+    },
+    "shift_share_summary_panel.csv": {
+      "bytes": 809,
+      "sha256": "ba378c60fb8bf9919986493440dc17fee3342c69b32e12e2e2dd98d68080d2f4",
+      "rows": 4
+    },
+    "shift_share_industry_panel.csv": {
+      "bytes": 2886,
+      "sha256": "ffb7767dce599b38f6bc9bcc0a54dcbd97181d04fff38c0b3237609c99812aa2",
+      "rows": 24
+    },
+    "external_lfs_annual_panel.csv": {
+      "bytes": 2881,
+      "sha256": "14566d8d399e36de5ee22278d149d9b0a43ccc5c6c70e8cabc882ffc10e2c755",
+      "rows": 26
+    },
+    "external_lfs_industry_panel.csv": {
+      "bytes": 922,
+      "sha256": "f59270cbcf318cd6f32c3644ab1e376fded2b278c09ee101483de8c8459d3093",
+      "rows": 7
+    },
+    "counterfactual_bounds_panel.csv": {
+      "bytes": 2879,
+      "sha256": "d0d2dfa2a47a1c62b232cb76e465b98ccad432440449b095a95625f4027f53cf",
+      "rows": 11
+    },
+    "rate_vs_count_panel.csv": {
+      "bytes": 652,
+      "sha256": "4137b7f1352bf673d605bfc632d910a49f1f847e05ae01785c0caf52f56b4d25",
+      "rows": 8
+    },
+    "trend_sensitivity_panel.csv": {
+      "bytes": 2779,
+      "sha256": "605a2a2a867a597e096ee82a37339cad1212272632ccdeb411195b49f3cbc74a",
+      "rows": 26
+    },
+    "robustness_summary_panel.csv": {
+      "bytes": 6028,
+      "sha256": "5151837a0567e74237df0d7148ed8527cba7cddaa12951853f9fdf50ce78c97b",
+      "rows": 9
+    }
+  },
+  "panel_count": 18,
+  "assertions_total": 78,
+  "assertions_failed": 0
+}

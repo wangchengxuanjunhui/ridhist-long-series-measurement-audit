@@ -1,0 +1,8 @@
+sic_group,industry_group,riddor_avg_employee_2023_26,riddor_share_pct,lfs_table1_all_000s,lfs_table1_share_pct,lfs_over7_low_000s,lfs_over7_high_000s,ratio_to_lfs_all_pct,ratio_to_lfs_over7_lower_pct,ratio_to_lfs_over7_upper_pct,note
+A,agriculture_forestry_fishing,713.0,1.18,9.0,1.5,,,7.9,,,农业
+C,manufacturing,9271.3,15.4,58.0,9.4,13.0,,16.0,71.3,,制造业
+F,construction,3829.3,6.36,48.0,7.8,12.0,,8.0,31.9,,建筑业
+G-U,service_industries,44228.7,73.45,474.0,76.9,69.0,94.0,9.3,47.1,64.1,服务业（Table 3 仅公开 G、H、O、P、Q 五节，其余节 [U1]）
+B,mining_quarrying,95.3,0.16,,,,,,,,采矿与采石（LFS 分节 [U1]）
+D-E,gas_electricity_water,2075.3,3.45,,,,,,,,电力燃气供水与污水废物（LFS 分节 [U1]）
+All,all_industries,60213.0,100.0,616.0,100.0,119.0,,9.8,50.6,52.1,"RIDDOR 为 2023/24 至 2025/26 雇员非致命年均值，含自雇年均 1,776 例后为 61,989 例"

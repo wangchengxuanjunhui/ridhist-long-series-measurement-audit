@@ -1,0 +1,97 @@
+{
+  "deepseek": {
+    "label": "deepseek-v4-pro (DeepSeek, adversarial re-review; v1 participant)",
+    "provider": "deepseek",
+    "model": "deepseek-v4-pro",
+    "ok": true,
+    "finish_reason": "stop",
+    "elapsed_sec": 315.0,
+    "requested_at": "2026-12-28T18:14:54",
+    "usage": {
+      "prompt_tokens": 34866,
+      "completion_tokens": 24266,
+      "total_tokens": 59132,
+      "prompt_tokens_details": {
+        "cached_tokens": 34816
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 22200,
+        "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 34816,
+      "prompt_cache_miss_tokens": 50
+    },
+    "error": null,
+    "text_file": "gateB_ridhist_v2_deepseek_text.txt",
+    "text_chars": 9176,
+    "text_bytes": 9343,
+    "text_sha256": "8f27213bbefa2ecbf00c525ea3238e7f3d4e83e03620c6a065a42e669ea2e32a",
+    "text_lines": 130,
+    "prompt_file": "gateB_ridhist_v2_prompt_deepseek.txt",
+    "prompt_chars": 127918,
+    "prompt_sha256": "7f4655eb04aa7e14ac8e52854ee31b500afae66bf733c6d5c356e96ecb69ef49",
+    "raw_file": "gateB_ridhist_v2_deepseek_raw.json",
+    "raw_bytes": 10165,
+    "raw_sha256": "a7d9ec92939d4bcccc34911de39eecc3aa143ba5c183d5366a6d15c2253a8528"
+  },
+  "zhipu": {
+    "label": "glm-4-flash (Zhipu, verification re-review; new model not in v1)",
+    "provider": "zhipu",
+    "model": "glm-4-flash",
+    "ok": true,
+    "finish_reason": "stop",
+    "elapsed_sec": 193.6,
+    "requested_at": "2026-12-28T18:14:54",
+    "usage": {
+      "completion_tokens": 922,
+      "prompt_tokens": 35280,
+      "total_tokens": 36202
+    },
+    "error": null,
+    "text_file": "gateB_ridhist_v2_zhipu_text.txt",
+    "text_chars": 4611,
+    "text_bytes": 4611,
+    "text_sha256": "3bac98ad87c1fe8941bf4333abbb5521dc6ef870729e8b70ab45d0278a332321",
+    "text_lines": 55,
+    "prompt_file": "gateB_ridhist_v2_prompt_zhipu_r2.txt",
+    "prompt_chars": 124678,
+    "prompt_sha256": "df62a1dcbb72ddaa34b99d3601f3f3ada40a233c6fea20340a49b302aab823b4",
+    "raw_file": "gateB_ridhist_v2_zhipu_raw.json",
+    "raw_bytes": 5118,
+    "raw_sha256": "3a9b4649af2edd4b3d7d0506d5fd7f66672ba9e31a0368eb4bab169d9d99b608"
+  },
+  "seed": {
+    "label": "Seed-OSS-36B-Instruct via SiliconFlow (ByteDance, independent new vendor not in v1)",
+    "provider": "siliconflow",
+    "model": "ByteDance-Seed/Seed-OSS-36B-Instruct",
+    "ok": true,
+    "finish_reason": "stop",
+    "elapsed_sec": 74.5,
+    "requested_at": "2026-12-28T18:08:13",
+    "usage": {
+      "prompt_tokens": 38950,
+      "completion_tokens": 2889,
+      "total_tokens": 41839,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1309
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 38950
+    },
+    "error": null,
+    "text_file": "gateB_ridhist_v2_seed_text.txt",
+    "text_chars": 6467,
+    "text_bytes": 6501,
+    "text_sha256": "0e074da36e73fc3ea3a60bd35e68b44e453fe6d0ba15ed77f45ea97124cf75a0",
+    "text_lines": 68,
+    "prompt_file": "gateB_ridhist_v2_prompt_seed.txt",
+    "prompt_chars": 120597,
+    "prompt_sha256": "e9c2f80bf63d4aef49238e6a94c29c262997f051712bb7ddd1ecfcda0e78befb",
+    "raw_file": "gateB_ridhist_v2_seed_raw.json",
+    "raw_bytes": 7291,
+    "raw_sha256": "55f2a472db4b730b1e627c1cdc6819ec941c007a3185e153164b7f9c618786c6"
+  }
+}

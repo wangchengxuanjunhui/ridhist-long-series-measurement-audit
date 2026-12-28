@@ -1,0 +1,96 @@
+{
+  "figures": [
+    {
+      "figure": "Figure1_RIDDOR_long_series",
+      "png": {
+        "file": "Figure1_RIDDOR_long_series.png",
+        "bytes": 1514256,
+        "sha256": "868e1b0b05c8b582198edf4f264c474f18c5067ccf6d008e26753b16cbe408d5",
+        "width_px": 4016,
+        "height_px": 4568,
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "file": "Figure1_RIDDOR_long_series.tif",
+        "bytes": 2076534,
+        "sha256": "9444d43d2daf6ca778de98c222c59af9ceaca2033110e623f8fb9e9487aa9488",
+        "width_px": 4016,
+        "height_px": 4568,
+        "dpi": [
+          600.0,
+          600.0
+        ]
+      },
+      "source_csv": "Figure1_source.csv",
+      "source_csv_bytes": 1862,
+      "source_csv_sha256": "eeffc36763fa12286069df5ee9fa1e848df69457aa79e6b54c7445431dae35e3",
+      "source_json": "阶段2-B-RIDDOR长序列测量审计/results_stage2.json"
+    },
+    {
+      "figure": "Figure2_LFS_coverage_counterfactual",
+      "png": {
+        "file": "Figure2_LFS_coverage_counterfactual.png",
+        "bytes": 864332,
+        "sha256": "950f562e2e0576a1187cbe42d897b73c67819a9525cec2c52650eb3d46f16ee6",
+        "width_px": 4016,
+        "height_px": 2202,
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "file": "Figure2_LFS_coverage_counterfactual.tif",
+        "bytes": 1011100,
+        "sha256": "e331b9c032afe3b7f3e860c074adc4425d543128d6b5a3bea2ac8c7e0f257dbd",
+        "width_px": 4016,
+        "height_px": 2202,
+        "dpi": [
+          600.0,
+          600.0
+        ]
+      },
+      "source_csv": "Figure2_source.csv",
+      "source_csv_bytes": 3055,
+      "source_csv_sha256": "a3be0da11ceb02854bdbb02df48d6e31f74e55537f1efaf14a669f8cb9742dde",
+      "source_json": "阶段2-B-RIDDOR长序列测量审计/results_stage2.json"
+    },
+    {
+      "figure": "Figure3_shiftshare_robustness",
+      "png": {
+        "file": "Figure3_shiftshare_robustness.png",
+        "bytes": 608917,
+        "sha256": "4441b9d96c6086ae9a1b0508725eb6dd20c864ec721d478d29d237a7a231b6ad",
+        "width_px": 4016,
+        "height_px": 2129,
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "file": "Figure3_shiftshare_robustness.tif",
+        "bytes": 883816,
+        "sha256": "357b8c2be8b39eb53f3b925753df2b211b90596699aef710e13ff3d2efb5fa7c",
+        "width_px": 4016,
+        "height_px": 2129,
+        "dpi": [
+          600.0,
+          600.0
+        ]
+      },
+      "source_csv": "Figure3_source.csv",
+      "source_csv_bytes": 822,
+      "source_csv_sha256": "101a822dc1427f6969cc27f851ae6aeb4f7421b30a7f39800561253e0c913329",
+      "source_json": "阶段2-B-RIDDOR长序列测量审计/results_stage2.json"
+    }
+  ],
+  "source_results_sha256": "d9a364c82f226a9db1e09e6210e239fd0981e261612b9a6d7109c3b95dcc25ea",
+  "captions_sha256": "fb2b39663b42fb080983fe0ed612208640cbabb8d31112a6a6b551706becfdab",
+  "captions_bytes": 3713,
+  "generated_by": "make_figures_ridhist_v02.py",
+  "generated_script_sha256": "34310781e16b15c5fdfca8df9a9b3a370a902d88c376cbe4ffa1c3ce3c62db9c"
+}

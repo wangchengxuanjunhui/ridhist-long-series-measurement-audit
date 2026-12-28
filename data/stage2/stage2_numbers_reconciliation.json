@@ -1,0 +1,1404 @@
+{
+ "stage": "阶段2-B-RIDDOR长序列测量审计",
+ "date": "2026-12-28",
+ "checks_total": 162,
+ "checks_passed": 162,
+ "checks_failed": 0,
+ "derived_values": {
+  "fatal_emp_1974_1980_change_pct": -32.41,
+  "nonfatal_rate_2011_2012_change_pct": -29.12,
+  "public_96_97_increase": 281,
+  "public_96_97_service_increase": 276,
+  "public_14_15_net_decrease": 164,
+  "public_14_15_service_decrease": 170,
+  "mixed_emp_2025_26": 86,
+  "t1_rate_1981": 2.1,
+  "t3_rate_2014": 292,
+  "t3_rate_2011": 443,
+  "t3_rate_2012": 314,
+  "lfs_all_ci_low": 577,
+  "lfs_all_ci_high": 655,
+  "elapsed_sec_round": 0.6,
+  "mixed_base_gap_abs": 6.14,
+  "service_share_1996_97": 95.6
+ },
+ "documents": [
+  "分析计划.md",
+  "数据字典.md",
+  "结果.md",
+  "独立复核记录.md",
+  "数字对账.md"
+ ],
+ "numeric_token_scan": {
+  "结果.md": {
+   "n_tokens": 1468,
+   "unmatched_unique": [],
+   "unmatched_total": 0
+  },
+  "分析计划.md": {
+   "n_tokens": 395,
+   "unmatched_unique": [],
+   "unmatched_total": 0
+  },
+  "数据字典.md": {
+   "n_tokens": 598,
+   "unmatched_unique": [],
+   "unmatched_total": 0
+  },
+  "独立复核记录.md": {
+   "n_tokens": 350,
+   "unmatched_unique": [],
+   "unmatched_total": 0
+  }
+ },
+ "checks": [
+  {
+   "name": "docs.all_five_exist",
+   "pass": true,
+   "detail": "['分析计划.md', '数据字典.md', '结果.md', '独立复核记录.md', '数字对账.md']"
+  },
+  {
+   "name": "panels.count_18",
+   "pass": true,
+   "detail": 18
+  },
+  {
+   "name": "build.assertions_78_pass",
+   "pass": true,
+   "detail": [
+    78,
+    0
+   ]
+  },
+  {
+   "name": "verify.157_pass",
+   "pass": true,
+   "detail": [
+    157,
+    0
+   ]
+  },
+  {
+   "name": "manifest.4_files_0_mismatch",
+   "pass": true,
+   "detail": [
+    4,
+    0
+   ]
+  },
+  {
+   "name": "manifest.total_bytes",
+   "pass": true,
+   "detail": 1189296
+  },
+  {
+   "name": "results.bytes",
+   "pass": true,
+   "detail": 88760
+  },
+  {
+   "name": "panel.file.annual_table1_fatal.csv",
+   "pass": true,
+   "detail": "annual_table1_fatal.csv"
+  },
+  {
+   "name": "panel.file.annual_table2_public.csv",
+   "pass": true,
+   "detail": "annual_table2_public.csv"
+  },
+  {
+   "name": "panel.file.annual_table3_nonfatal.csv",
+   "pass": true,
+   "detail": "annual_table3_nonfatal.csv"
+  },
+  {
+   "name": "panel.file.comparability_intervals.csv",
+   "pass": true,
+   "detail": "comparability_intervals.csv"
+  },
+  {
+   "name": "panel.file.industry_closure_reconciliation.csv",
+   "pass": true,
+   "detail": "industry_closure_reconciliation.csv"
+  },
+  {
+   "name": "panel.file.transition_panel.csv",
+   "pass": true,
+   "detail": "transition_panel.csv"
+  },
+  {
+   "name": "panel.file.break_episode_panel.csv",
+   "pass": true,
+   "detail": "break_episode_panel.csv"
+  },
+  {
+   "name": "panel.file.industry_shares_table1.csv",
+   "pass": true,
+   "detail": "industry_shares_table1.csv"
+  },
+  {
+   "name": "panel.file.industry_shares_table2.csv",
+   "pass": true,
+   "detail": "industry_shares_table2.csv"
+  },
+  {
+   "name": "panel.file.industry_shares_table3.csv",
+   "pass": true,
+   "detail": "industry_shares_table3.csv"
+  },
+  {
+   "name": "panel.file.shift_share_summary_panel.csv",
+   "pass": true,
+   "detail": "shift_share_summary_panel.csv"
+  },
+  {
+   "name": "panel.file.shift_share_industry_panel.csv",
+   "pass": true,
+   "detail": "shift_share_industry_panel.csv"
+  },
+  {
+   "name": "panel.file.external_lfs_annual_panel.csv",
+   "pass": true,
+   "detail": "external_lfs_annual_panel.csv"
+  },
+  {
+   "name": "panel.file.external_lfs_industry_panel.csv",
+   "pass": true,
+   "detail": "external_lfs_industry_panel.csv"
+  },
+  {
+   "name": "panel.file.counterfactual_bounds_panel.csv",
+   "pass": true,
+   "detail": "counterfactual_bounds_panel.csv"
+  },
+  {
+   "name": "panel.file.rate_vs_count_panel.csv",
+   "pass": true,
+   "detail": "rate_vs_count_panel.csv"
+  },
+  {
+   "name": "panel.file.trend_sensitivity_panel.csv",
+   "pass": true,
+   "detail": "trend_sensitivity_panel.csv"
+  },
+  {
+   "name": "panel.file.robustness_summary_panel.csv",
+   "pass": true,
+   "detail": "robustness_summary_panel.csv"
+  },
+  {
+   "name": "hash.results_stage2.json",
+   "pass": true,
+   "detail": "results_stage2.json"
+  },
+  {
+   "name": "hash.stage2_ridhist_cache_manifest.json",
+   "pass": true,
+   "detail": "stage2_ridhist_cache_manifest.json"
+  },
+  {
+   "name": "hash.verify_file",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "name": "hash.build_meta_file",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "name": "hash.build_script",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "name": "plan.panel.annual_table1_fatal.csv",
+   "doc": "分析计划.md",
+   "token": "annual_table1_fatal.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.annual_table1_fatal.csv",
+   "doc": "数据字典.md",
+   "token": "annual_table1_fatal.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.panel.annual_table2_public.csv",
+   "doc": "分析计划.md",
+   "token": "annual_table2_public.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.annual_table2_public.csv",
+   "doc": "数据字典.md",
+   "token": "annual_table2_public.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.panel.annual_table3_nonfatal.csv",
+   "doc": "分析计划.md",
+   "token": "annual_table3_nonfatal.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.annual_table3_nonfatal.csv",
+   "doc": "数据字典.md",
+   "token": "annual_table3_nonfatal.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.panel.comparability_intervals.csv",
+   "doc": "分析计划.md",
+   "token": "comparability_intervals.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.comparability_intervals.csv",
+   "doc": "数据字典.md",
+   "token": "comparability_intervals.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.panel.industry_closure_reconciliation.csv",
+   "doc": "分析计划.md",
+   "token": "industry_closure_reconciliation.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.industry_closure_reconciliation.csv",
+   "doc": "数据字典.md",
+   "token": "industry_closure_reconciliation.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.panel.transition_panel.csv",
+   "doc": "分析计划.md",
+   "token": "transition_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.transition_panel.csv",
+   "doc": "数据字典.md",
+   "token": "transition_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.panel.break_episode_panel.csv",
+   "doc": "分析计划.md",
+   "token": "break_episode_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.break_episode_panel.csv",
+   "doc": "数据字典.md",
+   "token": "break_episode_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.panel.industry_shares_table1.csv",
+   "doc": "分析计划.md",
+   "token": "industry_shares_table1.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.industry_shares_table1.csv",
+   "doc": "数据字典.md",
+   "token": "industry_shares_table1.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.panel.industry_shares_table2.csv",
+   "doc": "分析计划.md",
+   "token": "industry_shares_table2.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.industry_shares_table2.csv",
+   "doc": "数据字典.md",
+   "token": "industry_shares_table2.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.panel.industry_shares_table3.csv",
+   "doc": "分析计划.md",
+   "token": "industry_shares_table3.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.industry_shares_table3.csv",
+   "doc": "数据字典.md",
+   "token": "industry_shares_table3.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.panel.shift_share_summary_panel.csv",
+   "doc": "分析计划.md",
+   "token": "shift_share_summary_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.shift_share_summary_panel.csv",
+   "doc": "数据字典.md",
+   "token": "shift_share_summary_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.panel.shift_share_industry_panel.csv",
+   "doc": "分析计划.md",
+   "token": "shift_share_industry_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.shift_share_industry_panel.csv",
+   "doc": "数据字典.md",
+   "token": "shift_share_industry_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.panel.external_lfs_annual_panel.csv",
+   "doc": "分析计划.md",
+   "token": "external_lfs_annual_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.external_lfs_annual_panel.csv",
+   "doc": "数据字典.md",
+   "token": "external_lfs_annual_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.panel.external_lfs_industry_panel.csv",
+   "doc": "分析计划.md",
+   "token": "external_lfs_industry_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.external_lfs_industry_panel.csv",
+   "doc": "数据字典.md",
+   "token": "external_lfs_industry_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.panel.counterfactual_bounds_panel.csv",
+   "doc": "分析计划.md",
+   "token": "counterfactual_bounds_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.counterfactual_bounds_panel.csv",
+   "doc": "数据字典.md",
+   "token": "counterfactual_bounds_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.panel.rate_vs_count_panel.csv",
+   "doc": "分析计划.md",
+   "token": "rate_vs_count_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.rate_vs_count_panel.csv",
+   "doc": "数据字典.md",
+   "token": "rate_vs_count_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.panel.trend_sensitivity_panel.csv",
+   "doc": "分析计划.md",
+   "token": "trend_sensitivity_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.trend_sensitivity_panel.csv",
+   "doc": "数据字典.md",
+   "token": "trend_sensitivity_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.panel.robustness_summary_panel.csv",
+   "doc": "分析计划.md",
+   "token": "robustness_summary_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.panel.robustness_summary_panel.csv",
+   "doc": "数据字典.md",
+   "token": "robustness_summary_panel.csv",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.cache_bytes",
+   "doc": "分析计划.md",
+   "token": "1,189,296",
+   "actual": 1189296,
+   "expected": 1189296,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.manifest_sha",
+   "doc": "分析计划.md",
+   "token": "7fdfb8d953825f1d7d83af4a083c2527f8d2c31decbfb3f7f42ac01720ee8471",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "plan.workbook_sha",
+   "doc": "分析计划.md",
+   "token": "39892df118591eca2d9e44d86a4069aead362ff4b894965b0ee18d43ef8389b0",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.manifest_bytes",
+   "doc": "数据字典.md",
+   "token": "1,974",
+   "actual": 1974,
+   "expected": 1974,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.manifest_sha",
+   "doc": "数据字典.md",
+   "token": "7fdfb8d953825f1d7d83af4a083c2527f8d2c31decbfb3f7f42ac01720ee8471",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.workbook_sha",
+   "doc": "数据字典.md",
+   "token": "39892df118591eca2d9e44d86a4069aead362ff4b894965b0ee18d43ef8389b0",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.lfs_sum_sha",
+   "doc": "数据字典.md",
+   "token": "f1803a555f69d85c8c41d8434046940ba093e7afeb6f95da9e37592d8f6d5312",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.lfs_ind_sha",
+   "doc": "数据字典.md",
+   "token": "261dbaa7fdb7a3f1de924b92835d481ec4e20307e91e4529f22ef5b81a8fd1c2",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.results_sha",
+   "doc": "数据字典.md",
+   "token": "d9a364c82f226a9db1e09e6210e239fd0981e261612b9a6d7109c3b95dcc25ea",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.build_script_sha",
+   "doc": "数据字典.md",
+   "token": "ef981cd83cc160fc6bbd86559f6acd445909f8f8d3576980b441ddf07ae54ec4",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "dict.verify_script_sha",
+   "doc": "数据字典.md",
+   "token": "2fa8635e0ed9e81c100552d923bd9a76037146d7818c7edb5e3f6903b3573e33",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.results_sha",
+   "doc": "结果.md",
+   "token": "d9a364c82f226a9db1e09e6210e239fd0981e261612b9a6d7109c3b95dcc25ea",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.verify_sha",
+   "doc": "结果.md",
+   "token": "c3518f0cb7e49b671e49f4815f350ffb74b03f8780de4aae3259f4e5f6bfc512",
+   "actual": true,
+   "expected": true,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t1_1974_emp",
+   "doc": "结果.md",
+   "token": "651",
+   "actual": 651,
+   "expected": 651,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t1_1981_workers",
+   "doc": "结果.md",
+   "token": "495",
+   "actual": 495,
+   "expected": 495,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t1_2025_workers",
+   "doc": "结果.md",
+   "token": "126",
+   "actual": 126,
+   "expected": 126,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t1_sum",
+   "doc": "结果.md",
+   "token": "1,497",
+   "actual": 1497,
+   "expected": 1497,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t1_emp_change",
+   "doc": "结果.md",
+   "token": "-86.79",
+   "actual": -86.79,
+   "expected": -86.79,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t1_workers_change",
+   "doc": "结果.md",
+   "token": "-74.55",
+   "actual": -74.55,
+   "expected": -74.55,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t1_mixed_change",
+   "doc": "结果.md",
+   "token": "-80.65",
+   "actual": -80.65,
+   "expected": -80.65,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t1_mixed_gap",
+   "doc": "结果.md",
+   "token": "6.14",
+   "actual": 6.14,
+   "expected": 6.14,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t1_rate_change",
+   "doc": "结果.md",
+   "token": "-82.38",
+   "actual": -82.38,
+   "expected": -82.38,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t2_1981",
+   "doc": "结果.md",
+   "token": "71",
+   "actual": 71,
+   "expected": 71,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t2_2025",
+   "doc": "结果.md",
+   "token": "104",
+   "actual": 104,
+   "expected": 104,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t2_1996",
+   "doc": "结果.md",
+   "token": "326.74",
+   "actual": 326.74,
+   "expected": 326.74,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t2_2014",
+   "doc": "结果.md",
+   "token": "-56.36",
+   "actual": -56.36,
+   "expected": -56.36,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_1974",
+   "doc": "结果.md",
+   "token": "336,722",
+   "actual": 336722,
+   "expected": 336722,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_1981",
+   "doc": "结果.md",
+   "token": "12,316",
+   "actual": 12316,
+   "expected": 12316,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_1985",
+   "doc": "结果.md",
+   "token": "13,175",
+   "actual": 13175,
+   "expected": 13175,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_1987",
+   "doc": "结果.md",
+   "token": "179,706",
+   "actual": 179706,
+   "expected": 179706,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_1995",
+   "doc": "结果.md",
+   "token": "147,150",
+   "actual": 147150,
+   "expected": 147150,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_1996",
+   "doc": "结果.md",
+   "token": "155,250",
+   "actual": 155250,
+   "expected": 155250,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_2011",
+   "doc": "结果.md",
+   "token": "111,299",
+   "actual": 111299,
+   "expected": 111299,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_2012",
+   "doc": "结果.md",
+   "token": "79,166",
+   "actual": 79166,
+   "expected": 79166,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_2014",
+   "doc": "结果.md",
+   "token": "75,919",
+   "actual": 75919,
+   "expected": 75919,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_2023",
+   "doc": "结果.md",
+   "token": "62,410",
+   "actual": 62410,
+   "expected": 62410,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_2024",
+   "doc": "结果.md",
+   "token": "59,931",
+   "actual": 59931,
+   "expected": 59931,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_2025",
+   "doc": "结果.md",
+   "token": "58,298",
+   "actual": 58298,
+   "expected": 58298,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_rate_2025",
+   "doc": "结果.md",
+   "token": "203",
+   "actual": 203,
+   "expected": 203,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_change_85_86",
+   "doc": "结果.md",
+   "token": "1,263.99",
+   "actual": 1263.99,
+   "expected": 1263.99,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_change_95_96",
+   "doc": "结果.md",
+   "token": "5.50",
+   "actual": 5.5,
+   "expected": 5.5,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_major_95_96",
+   "doc": "结果.md",
+   "token": "68.78",
+   "actual": 68.78,
+   "expected": 68.78,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_change_11_12",
+   "doc": "结果.md",
+   "token": "-28.87",
+   "actual": -28.87,
+   "expected": -28.87,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_major_11_12",
+   "doc": "结果.md",
+   "token": "-9.89",
+   "actual": -9.89,
+   "expected": -9.89,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_change_13_14",
+   "doc": "结果.md",
+   "token": "-2.10",
+   "actual": -2.1,
+   "expected": -2.1,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_change_14_25",
+   "doc": "结果.md",
+   "token": "-23.21",
+   "actual": -23.21,
+   "expected": -23.21,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_change_14_23",
+   "doc": "结果.md",
+   "token": "-17.79",
+   "actual": -17.79,
+   "expected": -17.79,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_change_80_81",
+   "doc": "结果.md",
+   "token": "-95.14",
+   "actual": -95.14,
+   "expected": -95.14,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "result.t3_se_2025",
+   "doc": "结果.md",
+   "token": "1,746",
+   "actual": 1746,
+   "expected": 1746,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.cf01_ratio",
+   "doc": "结果.md",
+   "token": "0.6596",
+   "actual": 0.6596,
+   "expected": 0.6596,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.cf01_cf",
+   "doc": "结果.md",
+   "token": "80,931.3",
+   "actual": 80931.3,
+   "expected": 80931.3,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.cf01_pred",
+   "doc": "结果.md",
+   "token": "-27.28",
+   "actual": -27.28,
+   "expected": -27.28,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.cf01_resid",
+   "doc": "结果.md",
+   "token": "-2.18",
+   "actual": -2.18,
+   "expected": -2.18,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.cf02_ratio",
+   "doc": "结果.md",
+   "token": "0.7452",
+   "actual": 0.7452,
+   "expected": 0.7452,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.cf02_cf",
+   "doc": "结果.md",
+   "token": "88,570.1",
+   "actual": 88570.1,
+   "expected": 88570.1,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.cf02_resid",
+   "doc": "结果.md",
+   "token": "-10.62",
+   "actual": -10.62,
+   "expected": -10.62,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.cf03_ratio",
+   "doc": "结果.md",
+   "token": "0.7941",
+   "actual": 0.7941,
+   "expected": 0.7941,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.cf03_cf",
+   "doc": "结果.md",
+   "token": "92,933.3",
+   "actual": 92933.3,
+   "expected": 92933.3,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.cf03_resid",
+   "doc": "结果.md",
+   "token": "-14.81",
+   "actual": -14.81,
+   "expected": -14.81,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.cf04_ratio",
+   "doc": "结果.md",
+   "token": "0.6915",
+   "actual": 0.6915,
+   "expected": 0.6915,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.cf04_cf",
+   "doc": "结果.md",
+   "token": "83,780.0",
+   "actual": 83780.0,
+   "expected": 83780.0,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.cf04_resid",
+   "doc": "结果.md",
+   "token": "-5.51",
+   "actual": -5.51,
+   "expected": -5.51,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.major_expected",
+   "doc": "结果.md",
+   "token": "17,480.0",
+   "actual": 17480.0,
+   "expected": 17480.0,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.major_excess",
+   "doc": "结果.md",
+   "token": "10,484.0",
+   "actual": 10484.0,
+   "expected": 10484.0,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.major_excess_pct",
+   "doc": "结果.md",
+   "token": "59.98",
+   "actual": 59.98,
+   "expected": 59.98,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.over3_share",
+   "doc": "结果.md",
+   "token": "95.48",
+   "actual": 95.48,
+   "expected": 95.48,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "cf.onr_share",
+   "doc": "结果.md",
+   "token": "4.03",
+   "actual": 4.03,
+   "expected": 4.03,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext.over3_upper_mean",
+   "doc": "结果.md",
+   "token": "47.4",
+   "actual": 47.4,
+   "expected": 47.4,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext.over3_lower_mean",
+   "doc": "结果.md",
+   "token": "38.1",
+   "actual": 38.1,
+   "expected": 38.1,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext.over7_upper_mean",
+   "doc": "结果.md",
+   "token": "46.2",
+   "actual": 46.2,
+   "expected": 46.2,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext.over7_lower_mean",
+   "doc": "结果.md",
+   "token": "33.9",
+   "actual": 33.9,
+   "expected": 33.9,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext.2025_upper",
+   "doc": "结果.md",
+   "token": "40.2",
+   "actual": 40.2,
+   "expected": 40.2,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext.2025_lower",
+   "doc": "结果.md",
+   "token": "28.5",
+   "actual": 28.5,
+   "expected": 28.5,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext.2025_combined",
+   "doc": "结果.md",
+   "token": "41.4",
+   "actual": 41.4,
+   "expected": 41.4,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ext.2025_lfs",
+   "doc": "结果.md",
+   "token": "145",
+   "actual": 145,
+   "expected": 145,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ind.all_ratio",
+   "doc": "结果.md",
+   "token": "50.6",
+   "actual": 50.6,
+   "expected": 50.6,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ind.all_combined",
+   "doc": "结果.md",
+   "token": "52.1",
+   "actual": 52.1,
+   "expected": 52.1,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ind.c_ratio",
+   "doc": "结果.md",
+   "token": "71.3",
+   "actual": 71.3,
+   "expected": 71.3,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ind.f_ratio",
+   "doc": "结果.md",
+   "token": "31.9",
+   "actual": 31.9,
+   "expected": 31.9,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ind.gu_lower",
+   "doc": "结果.md",
+   "token": "47.1",
+   "actual": 47.1,
+   "expected": 47.1,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ind.gu_upper",
+   "doc": "结果.md",
+   "token": "64.1",
+   "actual": 64.1,
+   "expected": 64.1,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ss.w1_within",
+   "doc": "结果.md",
+   "token": "-159.48",
+   "actual": -159.48,
+   "expected": -159.48,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ss.w1_within_share",
+   "doc": "结果.md",
+   "token": "94.27",
+   "actual": 94.27,
+   "expected": 94.27,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ss.w2_delta",
+   "doc": "结果.md",
+   "token": "-90.27",
+   "actual": -90.27,
+   "expected": -90.27,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ss.w2_within_share",
+   "doc": "结果.md",
+   "token": "93.88",
+   "actual": 93.88,
+   "expected": 93.88,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ss.w4_between_share",
+   "doc": "结果.md",
+   "token": "58.68",
+   "actual": 58.68,
+   "expected": 58.68,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ss.w4_within_share",
+   "doc": "结果.md",
+   "token": "44.50",
+   "actual": 44.5,
+   "expected": 44.5,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob.s1_nonfatal_excl",
+   "doc": "结果.md",
+   "token": "-2.81",
+   "actual": -2.81,
+   "expected": -2.81,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob.s5_slope_74",
+   "doc": "结果.md",
+   "token": "-4.21",
+   "actual": -4.21,
+   "expected": -4.21,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob.s5_slope_81",
+   "doc": "结果.md",
+   "token": "-4.20",
+   "actual": -4.2,
+   "expected": -4.2,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob.s3_agree",
+   "doc": "结果.md",
+   "token": "27",
+   "actual": 27,
+   "expected": 27,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob.s9_svc_share",
+   "doc": "结果.md",
+   "token": "96.1",
+   "actual": 96.1,
+   "expected": 96.1,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "rob.s9_nonservice",
+   "doc": "结果.md",
+   "token": "-37.5",
+   "actual": -37.5,
+   "expected": -37.5,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ver.total",
+   "doc": "独立复核记录.md",
+   "token": "157",
+   "actual": 157,
+   "expected": 157,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ver.secs",
+   "doc": "独立复核记录.md",
+   "token": "0.6",
+   "actual": 0.6,
+   "expected": 0.6,
+   "present": true,
+   "pass": true
+  },
+  {
+   "name": "ver.build_assertions",
+   "doc": "独立复核记录.md",
+   "token": "78",
+   "actual": 78,
+   "expected": 78,
+   "present": true,
+   "pass": true
+  }
+ ],
+ "verdict": "PASS"
+}

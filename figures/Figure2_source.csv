@@ -1,0 +1,71 @@
+﻿panel,series,year_or_scenario,definition_or_variant,value
+A,lower_bound,2000/01,over-3-day,33.0
+A,upper_bound,2000/01,over-3-day,39.8
+A,lower_bound,2001/02,over-3-day,31.9
+A,upper_bound,2001/02,over-3-day,38.8
+A,lower_bound,2002/03,over-3-day,31.7
+A,upper_bound,2002/03,over-3-day,38.6
+A,lower_bound,2003/04,over-3-day,35.9
+A,upper_bound,2003/04,over-3-day,44.3
+A,lower_bound,2004/05,over-3-day,36.4
+A,upper_bound,2004/05,over-3-day,45.4
+A,lower_bound,2005/06,over-3-day,39.0
+A,upper_bound,2005/06,over-3-day,48.5
+A,lower_bound,2006/07,over-3-day,40.7
+A,upper_bound,2006/07,over-3-day,50.8
+A,lower_bound,2007/08,over-3-day,36.8
+A,upper_bound,2007/08,over-3-day,46.2
+A,lower_bound,2008/09,over-3-day,42.6
+A,upper_bound,2008/09,over-3-day,53.9
+A,lower_bound,2009/10,over-3-day,41.4
+A,upper_bound,2009/10,over-3-day,52.7
+A,lower_bound,2010/11,over-3-day,45.6
+A,upper_bound,2010/11,over-3-day,58.1
+A,lower_bound,2011/12,over-3-day,41.7
+A,upper_bound,2011/12,over-3-day,52.0
+A,lower_bound,2012/13,over-7-day,33.7
+A,upper_bound,2012/13,over-7-day,45.0
+A,lower_bound,2013/14,over-7-day,39.7
+A,upper_bound,2013/14,over-7-day,52.4
+A,lower_bound,2014/15,over-7-day,37.8
+A,upper_bound,2014/15,over-7-day,49.6
+A,lower_bound,2015/16,over-7-day,35.6
+A,upper_bound,2015/16,over-7-day,47.4
+A,lower_bound,2016/17,over-7-day,29.8
+A,upper_bound,2016/17,over-7-day,39.7
+A,lower_bound,2017/18,over-7-day,38.7
+A,upper_bound,2017/18,over-7-day,52.2
+A,lower_bound,2018/19,over-7-day,37.6
+A,upper_bound,2018/19,over-7-day,50.6
+A,lower_bound,2019/20,over-7-day,28.2
+A,upper_bound,2019/20,over-7-day,38.3
+A,lower_bound,2020/21,over-7-day,34.4
+A,upper_bound,2020/21,over-7-day,47.4
+A,lower_bound,2021/22,over-7-day,29.5
+A,upper_bound,2021/22,over-7-day,40.8
+A,lower_bound,2022/23,over-7-day,33.2
+A,upper_bound,2022/23,over-7-day,46.9
+A,lower_bound,2023/24,over-7-day,34.3
+A,upper_bound,2023/24,over-7-day,48.0
+A,lower_bound,2024/25,over-7-day,33.7
+A,upper_bound,2024/25,over-7-day,48.3
+A,lower_bound,2025/26,over-7-day,28.5
+A,upper_bound,2025/26,over-7-day,40.2
+A,upper_era_mean,2000/01-2011/12,over-3-day,47.4
+A,upper_era_mean,2012/13-2025/26,over-7-day,46.2
+B,counterfactual_2011_12,CF-01,LFS ratio min,80931.3
+B,observed_2012_13,CF-01,LFS ratio min,79166
+B,predicted_change_pct,CF-01,LFS ratio min,-27.28
+B,residual_pct,CF-01,LFS ratio min,-2.18
+B,counterfactual_2011_12,CF-02,LFS ratio median,88570.1
+B,observed_2012_13,CF-02,LFS ratio median,79166
+B,predicted_change_pct,CF-02,LFS ratio median,-20.42
+B,residual_pct,CF-02,LFS ratio median,-10.62
+B,counterfactual_2011_12,CF-03,LFS ratio max,92933.3
+B,observed_2012_13,CF-03,LFS ratio max,79166
+B,predicted_change_pct,CF-03,LFS ratio max,-16.5
+B,residual_pct,CF-03,LFS ratio max,-14.81
+B,counterfactual_2011_12,CF-04,LFS ratio 2023/24-2025/26 average,83780.0
+B,observed_2012_13,CF-04,LFS ratio 2023/24-2025/26 average,79166
+B,predicted_change_pct,CF-04,LFS ratio 2023/24-2025/26 average,-24.73
+B,residual_pct,CF-04,LFS ratio 2023/24-2025/26 average,-5.51

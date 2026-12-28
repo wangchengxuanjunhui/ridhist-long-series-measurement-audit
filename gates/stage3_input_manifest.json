@@ -1,0 +1,591 @@
+{
+ "candidate": "round-024 candidate 2: HSE RIDHIST 1974-2025/26 measurement audit",
+ "stage": "stage 3 input freeze",
+ "frozen_at": "2026-12-28",
+ "stage1_dir": "论文流水线/阶段1-B-RIDDOR长序列测量审计",
+ "stage2_dir": "论文流水线/阶段2-B-RIDDOR长序列测量审计",
+ "stage3_dir": "论文流水线/阶段3-B-RIDDOR长序列测量审计",
+ "stage1_files": {
+  "2026-12-28-RIDDOR长序列-可行性与查新简报.md": {
+   "bytes": 12784,
+   "sha256": "1271987e1e1c3601254dac5c8843b8e168ab87cdae818e1593db3919a41fdeba"
+  },
+  "创新性评估.md": {
+   "bytes": 6368,
+   "sha256": "3127c1084a7f23c3f98ba0715ef3dfc9f18124f322841993d8a9be8d67be7df1"
+  },
+  "目标刊推荐.md": {
+   "bytes": 7475,
+   "sha256": "512d885253c109371d4a88355ac6ad0eff152a3adc566ff40b639a7a11aea18f"
+  },
+  "stage1_ridhist_check.json": {
+   "bytes": 17735,
+   "sha256": "631b255756486a7b325ddb8fce850dc9ed1996401620cc5a54aa229a13683db1"
+  },
+  "stage1_ridhist_validation.json": {
+   "bytes": 3320,
+   "sha256": "38adf9dc1d66374e3373d8f18c81ed4dee13d01ca8e32d3dc4a90d6b37d153e2"
+  },
+  "stage1_ridhist_lit_search.json": {
+   "bytes": 5821,
+   "sha256": "da818f0199b4d99f2f3d238e654537d2bea6d0a34a714e0004d34883d692510b"
+  },
+  "stage1_ridhist_selection_check.json": {
+   "bytes": 9744,
+   "sha256": "eb0f8dcb1037231525013715dc4cef3b0b3595ec5b3eeee0f56d59aa52dd9cd5"
+  },
+  "stage1_source_manifest.json": {
+   "bytes": 392,
+   "sha256": "a3aefcebc1deee277ee51b2f59067be5ef42ebf8c94984ad806230d47a8b89a3"
+  }
+ },
+ "stage2_docs": {
+  "分析计划.md": {
+   "bytes": 13557,
+   "sha256": "392a263681c49d560ddd154d607db120fb3c754b695c2d1882bc5afb23bda9e3"
+  },
+  "数据字典.md": {
+   "bytes": 14839,
+   "sha256": "d90aa582140fc74f68ba1c90b2d20c3abe345e43a4434da69d5f1c960eaf8615"
+  },
+  "结果.md": {
+   "bytes": 24129,
+   "sha256": "94fb811e77039a3ca4356e78f3668fb0aed3fe8cdfe869c3d71d571b6e8dc528"
+  },
+  "独立复核记录.md": {
+   "bytes": 6200,
+   "sha256": "27302824b2946db320fcaaaba6ea386284aa760c81f0813e9b4c6b27a743ddb2"
+  },
+  "数字对账.md": {
+   "bytes": 3257,
+   "sha256": "f5f31f52789f26447a14e86e932fc13254e4bf10dca46c6d0ec27cc358a3ff0f"
+  }
+ },
+ "stage2_panels": {
+  "annual_table1_fatal.csv": {
+   "bytes": 2690,
+   "sha256": "43e13153da2304df760e6b1399f45a8ba700b73f4f371bf8a2ac0c7ce66ae7fa",
+   "rows": 52
+  },
+  "annual_table2_public.csv": {
+   "bytes": 2196,
+   "sha256": "702739ca57ec601e9810eb07dd990836886cf291890f31652a78393e39f79dd0",
+   "rows": 45
+  },
+  "annual_table3_nonfatal.csv": {
+   "bytes": 4081,
+   "sha256": "53d60ebf88502bd03e4e756c785a7e239ac20d1ed776d60937a29e64a0356241",
+   "rows": 52
+  },
+  "break_episode_panel.csv": {
+   "bytes": 4273,
+   "sha256": "101ef5e53dbd8583a66cfc6783bddd4ca31af6398d4630e7b5e8be8511f253f7",
+   "rows": 15
+  },
+  "comparability_intervals.csv": {
+   "bytes": 3310,
+   "sha256": "264909022df58872371cc4e6ccaeca7da4301ac43f8f67678080c2c9fa3af6cb",
+   "rows": 18
+  },
+  "counterfactual_bounds_panel.csv": {
+   "bytes": 2879,
+   "sha256": "d0d2dfa2a47a1c62b232cb76e465b98ccad432440449b095a95625f4027f53cf",
+   "rows": 11
+  },
+  "external_lfs_annual_panel.csv": {
+   "bytes": 2881,
+   "sha256": "14566d8d399e36de5ee22278d149d9b0a43ccc5c6c70e8cabc882ffc10e2c755",
+   "rows": 26
+  },
+  "external_lfs_industry_panel.csv": {
+   "bytes": 922,
+   "sha256": "f59270cbcf318cd6f32c3644ab1e376fded2b278c09ee101483de8c8459d3093",
+   "rows": 7
+  },
+  "industry_closure_reconciliation.csv": {
+   "bytes": 10928,
+   "sha256": "eac8f637bc24d15b1ad39377bb9e6a59c8774252bf6fe3eb457cc8a6407d9475",
+   "rows": 246
+  },
+  "industry_shares_table1.csv": {
+   "bytes": 14787,
+   "sha256": "2c10540df63d53cc27b4568f8d214d8e0e4b24648fcffc1e93936a848c797c68",
+   "rows": 314
+  },
+  "industry_shares_table2.csv": {
+   "bytes": 12288,
+   "sha256": "1f218ab53f085ee9bfeeb12e59e53e1de9a8000166639e5ff7c38dfe5af09956",
+   "rows": 360
+  },
+  "industry_shares_table3.csv": {
+   "bytes": 12802,
+   "sha256": "a2ad8a156a1ce6ac002fecca629210403b9a6d258681974c420fe4fd48626831",
+   "rows": 307
+  },
+  "rate_vs_count_panel.csv": {
+   "bytes": 652,
+   "sha256": "4137b7f1352bf673d605bfc632d910a49f1f847e05ae01785c0caf52f56b4d25",
+   "rows": 8
+  },
+  "robustness_summary_panel.csv": {
+   "bytes": 6028,
+   "sha256": "5151837a0567e74237df0d7148ed8527cba7cddaa12951853f9fdf50ce78c97b",
+   "rows": 9
+  },
+  "shift_share_industry_panel.csv": {
+   "bytes": 2886,
+   "sha256": "ffb7767dce599b38f6bc9bcc0a54dcbd97181d04fff38c0b3237609c99812aa2",
+   "rows": 24
+  },
+  "shift_share_summary_panel.csv": {
+   "bytes": 809,
+   "sha256": "ba378c60fb8bf9919986493440dc17fee3342c69b32e12e2e2dd98d68080d2f4",
+   "rows": 4
+  },
+  "transition_panel.csv": {
+   "bytes": 4734,
+   "sha256": "5d3a28176c457aede6086b893427dce94dd1e8b46ed089f0265d27f8dccd38ee",
+   "rows": 51
+  },
+  "trend_sensitivity_panel.csv": {
+   "bytes": 2779,
+   "sha256": "605a2a2a867a597e096ee82a37339cad1212272632ccdeb411195b49f3cbc74a",
+   "rows": 26
+  }
+ },
+ "stage2_results": {
+  "results_stage2.json": {
+   "bytes": 88760,
+   "sha256": "d9a364c82f226a9db1e09e6210e239fd0981e261612b9a6d7109c3b95dcc25ea"
+  },
+  "verify_stage2_result.json": {
+   "bytes": 22577,
+   "sha256": "c3518f0cb7e49b671e49f4815f350ffb74b03f8780de4aae3259f4e5f6bfc512"
+  },
+  "build_meta.json": {
+   "bytes": 3647,
+   "sha256": "3b497af77a20e2650ce589e72b1c913300b00c39fda1e232d167b8dff244fa29"
+  },
+  "stage2_ridhist_cache_manifest.json": {
+   "bytes": 1974,
+   "sha256": "7fdfb8d953825f1d7d83af4a083c2527f8d2c31decbfb3f7f42ac01720ee8471"
+  }
+ },
+ "checks_total": 103,
+ "checks_failed": 0,
+ "all_pass": true,
+ "checks": [
+  {
+   "pass": true,
+   "label": "panel exists: annual_table1_fatal.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: annual_table1_fatal.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: annual_table1_fatal.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: annual_table1_fatal.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel exists: annual_table2_public.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: annual_table2_public.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: annual_table2_public.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: annual_table2_public.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel exists: annual_table3_nonfatal.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: annual_table3_nonfatal.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: annual_table3_nonfatal.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: annual_table3_nonfatal.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel exists: break_episode_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: break_episode_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: break_episode_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: break_episode_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel exists: comparability_intervals.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: comparability_intervals.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: comparability_intervals.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: comparability_intervals.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel exists: counterfactual_bounds_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: counterfactual_bounds_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: counterfactual_bounds_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: counterfactual_bounds_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel exists: external_lfs_annual_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: external_lfs_annual_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: external_lfs_annual_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: external_lfs_annual_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel exists: external_lfs_industry_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: external_lfs_industry_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: external_lfs_industry_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: external_lfs_industry_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel exists: industry_closure_reconciliation.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: industry_closure_reconciliation.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: industry_closure_reconciliation.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: industry_closure_reconciliation.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel exists: industry_shares_table1.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: industry_shares_table1.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: industry_shares_table1.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: industry_shares_table1.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel exists: industry_shares_table2.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: industry_shares_table2.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: industry_shares_table2.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: industry_shares_table2.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel exists: industry_shares_table3.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: industry_shares_table3.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: industry_shares_table3.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: industry_shares_table3.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel exists: rate_vs_count_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: rate_vs_count_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: rate_vs_count_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: rate_vs_count_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel exists: robustness_summary_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: robustness_summary_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: robustness_summary_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: robustness_summary_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel exists: shift_share_industry_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: shift_share_industry_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: shift_share_industry_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: shift_share_industry_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel exists: shift_share_summary_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: shift_share_summary_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: shift_share_summary_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: shift_share_summary_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel exists: transition_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: transition_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: transition_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: transition_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel exists: trend_sensitivity_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel bytes match build_meta: trend_sensitivity_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel sha256 match build_meta: trend_sensitivity_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "panel row count match build_meta: trend_sensitivity_panel.csv"
+  },
+  {
+   "pass": true,
+   "label": "18 stage 2 panels present"
+  },
+  {
+   "pass": true,
+   "label": "results_stage2.json hash equals recorded"
+  },
+  {
+   "pass": true,
+   "label": "results_stage2.json bytes equal build_meta"
+  },
+  {
+   "pass": true,
+   "label": "results_stage2.json hash equals build_meta"
+  },
+  {
+   "pass": true,
+   "label": "verify_stage2_result.json hash equals recorded"
+  },
+  {
+   "pass": true,
+   "label": "stage2 cache manifest hash equals recorded"
+  },
+  {
+   "pass": true,
+   "label": "stage2 cache manifest hash equals build_meta"
+  },
+  {
+   "pass": true,
+   "label": "stage1 cache hse_ridhist.xlsx hash equals recorded"
+  },
+  {
+   "pass": true,
+   "label": "stage2 cache hse_ridhist.xlsx hash equals recorded"
+  },
+  {
+   "pass": true,
+   "label": "stage 2 build assertions failed == 0"
+  },
+  {
+   "pass": true,
+   "label": "stage 2 build assertions total == 78"
+  },
+  {
+   "pass": true,
+   "label": "stage 2 independent verification all_pass true"
+  },
+  {
+   "pass": true,
+   "label": "stage 2 independent verification failed == 0"
+  },
+  {
+   "pass": true,
+   "label": "stage 2 independent verification 157/157"
+  },
+  {
+   "pass": true,
+   "label": "stage 1 input exists: 2026-12-28-RIDDOR长序列-可行性与查新简报.md"
+  },
+  {
+   "pass": true,
+   "label": "stage 1 input exists: 创新性评估.md"
+  },
+  {
+   "pass": true,
+   "label": "stage 1 input exists: 目标刊推荐.md"
+  },
+  {
+   "pass": true,
+   "label": "stage 1 input exists: stage1_ridhist_check.json"
+  },
+  {
+   "pass": true,
+   "label": "stage 1 input exists: stage1_ridhist_validation.json"
+  },
+  {
+   "pass": true,
+   "label": "stage 1 input exists: stage1_ridhist_lit_search.json"
+  },
+  {
+   "pass": true,
+   "label": "stage 1 input exists: stage1_ridhist_selection_check.json"
+  },
+  {
+   "pass": true,
+   "label": "stage 1 input exists: stage1_source_manifest.json"
+  },
+  {
+   "pass": true,
+   "label": "stage 2 doc exists: 分析计划.md"
+  },
+  {
+   "pass": true,
+   "label": "stage 2 doc exists: 数据字典.md"
+  },
+  {
+   "pass": true,
+   "label": "stage 2 doc exists: 结果.md"
+  },
+  {
+   "pass": true,
+   "label": "stage 2 doc exists: 独立复核记录.md"
+  },
+  {
+   "pass": true,
+   "label": "stage 2 doc exists: 数字对账.md"
+  },
+  {
+   "pass": true,
+   "label": "Table 1 52 years"
+  },
+  {
+   "pass": true,
+   "label": "Table 3 52 years"
+  },
+  {
+   "pass": true,
+   "label": "Table 2 45 years"
+  },
+  {
+   "pass": true,
+   "label": "closure zero failures"
+  }
+ ]
+}

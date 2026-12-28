@@ -1,0 +1,123 @@
+{
+  "script": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_src\\round024_ridhist\\stage1\\stage1_ridhist_validation.py",
+  "total_checks": 23,
+  "passed": 23,
+  "failed": 0,
+  "checks": [
+    {
+      "assert": "workbook.xml maps the seven sheets in order",
+      "pass": true,
+      "detail": "['Contents', 'Guidance', 'Notes', 'Background information', 'Table 1', 'Table 2', 'Table 3']"
+    },
+    {
+      "assert": "XML: Table 1 has 52 All industries years",
+      "pass": true,
+      "detail": "52"
+    },
+    {
+      "assert": "XML: Table 1 1974 employees = 651",
+      "pass": true,
+      "detail": "651"
+    },
+    {
+      "assert": "XML: Table 1 1981 495 = 441 + 54",
+      "pass": true,
+      "detail": "('495', '441', '54')"
+    },
+    {
+      "assert": "XML: Table 1 2011/12 171, 2012/13 150, 2014/15 142, 2025/26 126",
+      "pass": true,
+      "detail": "[171.0, 150.0, 142.0, 126.0]"
+    },
+    {
+      "assert": "XML: Table 1 fatal workers sum 2014/15-2024/25 = 1,497",
+      "pass": true,
+      "detail": "1497.0"
+    },
+    {
+      "assert": "XML: 1974 -> 2025/26 change -80.65%",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "XML: 2011/12 -> 2025/26 change -26.32%",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "XML: Table 2 has 45 years, 1981=71, 2025/26=104",
+      "pass": true,
+      "detail": "45"
+    },
+    {
+      "assert": "XML: Table 2 industry columns sum to total in all years",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "assert": "XML: Table 3 Employee All industries has 52 years",
+      "pass": true,
+      "detail": "52"
+    },
+    {
+      "assert": "XML: Table 3 1974 336,722; 1986/87 179,706; 2012/13 79,166; 2025/26 58,298",
+      "pass": true,
+      "detail": "[336722.0, 179706.0, 79166.0, 58298.0]"
+    },
+    {
+      "assert": "XML: Table 3 1986/87 20,695 + 159,011 = 179,706",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "XML: Table 3 2011/12 22,094 + 89,205 = 111,299",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "XML: Table 3 2012/13 19,910 + 59,256 = 79,166",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "XML: Table 3 2025/26 16,929 + 41,369 = 58,298",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "XML: Table 3 closes in every component-checked year 1986/87-2025/26",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "assert": "XML: 2011/12 -> 2025/26 non-fatal change -47.62%",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "XML: sharedStrings contains Table 1 title",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "XML: sharedStrings contain note text about over 7-day threshold",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "XML: xlsx uses Excel table objects for tables",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "stage1_ridhist_check.json reports 0 failures",
+      "pass": true,
+      "detail": "(107, 107)"
+    },
+    {
+      "assert": "stage1 check and validation read the same workbook hash",
+      "pass": true,
+      "detail": "39892df118591eca"
+    }
+  ]
+}

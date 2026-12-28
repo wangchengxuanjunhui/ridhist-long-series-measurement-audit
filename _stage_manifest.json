@@ -1,0 +1,647 @@
+[
+ {
+  "path": "data/panels/annual_table1_fatal.csv",
+  "bytes": 2690,
+  "sha256": "43e13153da2304df760e6b1399f45a8ba700b73f4f371bf8a2ac0c7ce66ae7fa"
+ },
+ {
+  "path": "data/panels/annual_table2_public.csv",
+  "bytes": 2196,
+  "sha256": "702739ca57ec601e9810eb07dd990836886cf291890f31652a78393e39f79dd0"
+ },
+ {
+  "path": "data/panels/annual_table3_nonfatal.csv",
+  "bytes": 4081,
+  "sha256": "53d60ebf88502bd03e4e756c785a7e239ac20d1ed776d60937a29e64a0356241"
+ },
+ {
+  "path": "data/panels/break_episode_panel.csv",
+  "bytes": 4273,
+  "sha256": "101ef5e53dbd8583a66cfc6783bddd4ca31af6398d4630e7b5e8be8511f253f7"
+ },
+ {
+  "path": "data/panels/comparability_intervals.csv",
+  "bytes": 3310,
+  "sha256": "264909022df58872371cc4e6ccaeca7da4301ac43f8f67678080c2c9fa3af6cb"
+ },
+ {
+  "path": "data/panels/counterfactual_bounds_panel.csv",
+  "bytes": 2879,
+  "sha256": "d0d2dfa2a47a1c62b232cb76e465b98ccad432440449b095a95625f4027f53cf"
+ },
+ {
+  "path": "data/panels/external_lfs_annual_panel.csv",
+  "bytes": 2881,
+  "sha256": "14566d8d399e36de5ee22278d149d9b0a43ccc5c6c70e8cabc882ffc10e2c755"
+ },
+ {
+  "path": "data/panels/external_lfs_industry_panel.csv",
+  "bytes": 922,
+  "sha256": "f59270cbcf318cd6f32c3644ab1e376fded2b278c09ee101483de8c8459d3093"
+ },
+ {
+  "path": "data/panels/industry_closure_reconciliation.csv",
+  "bytes": 10928,
+  "sha256": "eac8f637bc24d15b1ad39377bb9e6a59c8774252bf6fe3eb457cc8a6407d9475"
+ },
+ {
+  "path": "data/panels/industry_shares_table1.csv",
+  "bytes": 14787,
+  "sha256": "2c10540df63d53cc27b4568f8d214d8e0e4b24648fcffc1e93936a848c797c68"
+ },
+ {
+  "path": "data/panels/industry_shares_table2.csv",
+  "bytes": 12288,
+  "sha256": "1f218ab53f085ee9bfeeb12e59e53e1de9a8000166639e5ff7c38dfe5af09956"
+ },
+ {
+  "path": "data/panels/industry_shares_table3.csv",
+  "bytes": 12802,
+  "sha256": "a2ad8a156a1ce6ac002fecca629210403b9a6d258681974c420fe4fd48626831"
+ },
+ {
+  "path": "data/panels/rate_vs_count_panel.csv",
+  "bytes": 652,
+  "sha256": "4137b7f1352bf673d605bfc632d910a49f1f847e05ae01785c0caf52f56b4d25"
+ },
+ {
+  "path": "data/panels/robustness_summary_panel.csv",
+  "bytes": 6028,
+  "sha256": "5151837a0567e74237df0d7148ed8527cba7cddaa12951853f9fdf50ce78c97b"
+ },
+ {
+  "path": "data/panels/shift_share_industry_panel.csv",
+  "bytes": 2886,
+  "sha256": "ffb7767dce599b38f6bc9bcc0a54dcbd97181d04fff38c0b3237609c99812aa2"
+ },
+ {
+  "path": "data/panels/shift_share_summary_panel.csv",
+  "bytes": 809,
+  "sha256": "ba378c60fb8bf9919986493440dc17fee3342c69b32e12e2e2dd98d68080d2f4"
+ },
+ {
+  "path": "data/panels/transition_panel.csv",
+  "bytes": 4734,
+  "sha256": "5d3a28176c457aede6086b893427dce94dd1e8b46ed089f0265d27f8dccd38ee"
+ },
+ {
+  "path": "data/panels/trend_sensitivity_panel.csv",
+  "bytes": 2779,
+  "sha256": "605a2a2a867a597e096ee82a37339cad1212272632ccdeb411195b49f3cbc74a"
+ },
+ {
+  "path": "data/source_snapshots/hse_lfs_tables_page_2026-12-28.html",
+  "bytes": 56784,
+  "sha256": "bb2af161280cacbc998a5bca9147dc6e731444379660bea2c8e1427fbee8c975"
+ },
+ {
+  "path": "data/source_snapshots/hse_ridhist.xlsx",
+  "bytes": 256597,
+  "sha256": "39892df118591eca2d9e44d86a4069aead362ff4b894965b0ee18d43ef8389b0"
+ },
+ {
+  "path": "data/source_snapshots/hse_stats_causinj.html",
+  "bytes": 35572,
+  "sha256": "cfd557bd322762bea015d68e40dfca22eed249a96288ec9b22d54cc64a016da4"
+ },
+ {
+  "path": "data/source_snapshots/hse_stats_nonfatal_overview.html",
+  "bytes": 43575,
+  "sha256": "24a147ab943e7c60819e14b769d97266b4937c4db580a225a20284ae63408cc5"
+ },
+ {
+  "path": "data/source_snapshots/hse_stats_overview.html",
+  "bytes": 37100,
+  "sha256": "0fc469914bd8cc4e524fbe5a7f430fcf8746e52b50cc0e235ca5324e80b1bd2a"
+ },
+ {
+  "path": "data/source_snapshots/hse_stats_sources.html",
+  "bytes": 33399,
+  "sha256": "7c282dbf64eeb12d73961be00477c87fa9e1db53e7a3ee97849e95dc8e6a9c6f"
+ },
+ {
+  "path": "data/source_snapshots/hse_stats_tables.html",
+  "bytes": 69312,
+  "sha256": "7184c7ac38d7fd4adc8cd17451befbfba96a1d317cfd543872ecc099b5b48212"
+ },
+ {
+  "path": "data/source_snapshots/lfsinjind.xlsx",
+  "bytes": 837910,
+  "sha256": "261dbaa7fdb7a3f1de924b92835d481ec4e20307e91e4529f22ef5b81a8fd1c2"
+ },
+ {
+  "path": "data/source_snapshots/lfsinjsum.xlsx",
+  "bytes": 38005,
+  "sha256": "f1803a555f69d85c8c41d8434046940ba093e7afeb6f95da9e37592d8f6d5312"
+ },
+ {
+  "path": "data/stage1/2026-12-28-RIDDOR长序列-可行性与查新简报.md",
+  "bytes": 12784,
+  "sha256": "1271987e1e1c3601254dac5c8843b8e168ab87cdae818e1593db3919a41fdeba"
+ },
+ {
+  "path": "data/stage1/stage1_ridhist_check.json",
+  "bytes": 17735,
+  "sha256": "631b255756486a7b325ddb8fce850dc9ed1996401620cc5a54aa229a13683db1"
+ },
+ {
+  "path": "data/stage1/stage1_ridhist_doc_check.json",
+  "bytes": 1618,
+  "sha256": "92695f8a1f61092461a8ae69486b44bf6f437e23aebb3f2e5ae52af688e6ce21"
+ },
+ {
+  "path": "data/stage1/stage1_ridhist_lit_search.json",
+  "bytes": 5821,
+  "sha256": "da818f0199b4d99f2f3d238e654537d2bea6d0a34a714e0004d34883d692510b"
+ },
+ {
+  "path": "data/stage1/stage1_ridhist_selection_check.json",
+  "bytes": 9744,
+  "sha256": "eb0f8dcb1037231525013715dc4cef3b0b3595ec5b3eeee0f56d59aa52dd9cd5"
+ },
+ {
+  "path": "data/stage1/stage1_ridhist_validation.json",
+  "bytes": 3320,
+  "sha256": "38adf9dc1d66374e3373d8f18c81ed4dee13d01ca8e32d3dc4a90d6b37d153e2"
+ },
+ {
+  "path": "data/stage1/stage1_source_manifest.json",
+  "bytes": 392,
+  "sha256": "a3aefcebc1deee277ee51b2f59067be5ef42ebf8c94984ad806230d47a8b89a3"
+ },
+ {
+  "path": "data/stage1/创新性评估.md",
+  "bytes": 6368,
+  "sha256": "3127c1084a7f23c3f98ba0715ef3dfc9f18124f322841993d8a9be8d67be7df1"
+ },
+ {
+  "path": "data/stage1/目标刊推荐.md",
+  "bytes": 7475,
+  "sha256": "512d885253c109371d4a88355ac6ad0eff152a3adc566ff40b639a7a11aea18f"
+ },
+ {
+  "path": "data/stage2/build_meta.json",
+  "bytes": 3647,
+  "sha256": "3b497af77a20e2650ce589e72b1c913300b00c39fda1e232d167b8dff244fa29"
+ },
+ {
+  "path": "data/stage2/results_stage2.json",
+  "bytes": 88760,
+  "sha256": "d9a364c82f226a9db1e09e6210e239fd0981e261612b9a6d7109c3b95dcc25ea"
+ },
+ {
+  "path": "data/stage2/stage2_gates_log.json",
+  "bytes": 14860,
+  "sha256": "d111a21eaf1aca2fda8ee1a6f2b055f2bbdb9406a08b99f8873710898b691e15"
+ },
+ {
+  "path": "data/stage2/stage2_numbers_reconciliation.json",
+  "bytes": 29838,
+  "sha256": "8c4c6d38ddd89256f55c3cc5be6d24f7f99eeefa06fc9195b9b1a2d95aecae9c"
+ },
+ {
+  "path": "data/stage2/stage2_ridhist_cache_manifest.json",
+  "bytes": 1974,
+  "sha256": "7fdfb8d953825f1d7d83af4a083c2527f8d2c31decbfb3f7f42ac01720ee8471"
+ },
+ {
+  "path": "data/stage2/verify_stage2_result.json",
+  "bytes": 22577,
+  "sha256": "c3518f0cb7e49b671e49f4815f350ffb74b03f8780de4aae3259f4e5f6bfc512"
+ },
+ {
+  "path": "data/stage2/分析计划.md",
+  "bytes": 13557,
+  "sha256": "392a263681c49d560ddd154d607db120fb3c754b695c2d1882bc5afb23bda9e3"
+ },
+ {
+  "path": "data/stage2/数字对账.md",
+  "bytes": 3257,
+  "sha256": "f5f31f52789f26447a14e86e932fc13254e4bf10dca46c6d0ec27cc358a3ff0f"
+ },
+ {
+  "path": "data/stage2/数据字典.md",
+  "bytes": 14839,
+  "sha256": "d90aa582140fc74f68ba1c90b2d20c3abe345e43a4434da69d5f1c960eaf8615"
+ },
+ {
+  "path": "data/stage2/独立复核记录.md",
+  "bytes": 6200,
+  "sha256": "27302824b2946db320fcaaaba6ea386284aa760c81f0813e9b4c6b27a743ddb2"
+ },
+ {
+  "path": "data/stage2/结果.md",
+  "bytes": 24129,
+  "sha256": "94fb811e77039a3ca4356e78f3668fb0aed3fe8cdfe869c3d71d571b6e8dc528"
+ },
+ {
+  "path": "docs/Additional_file_1_RIDHIST_codebook_and_panels_BMCPublicHealth.md",
+  "bytes": 34846,
+  "sha256": "c8ead78cd259e00e7c7abed32e0d5208d439eae1df5681d927fb97f90e1755df"
+ },
+ {
+  "path": "docs/GateB_adversarial_review_v1.md",
+  "bytes": 30838,
+  "sha256": "938424610a95d23ec863fe7388e9c5ab0d1b2d13db36f021d9ad46c0b82829fa"
+ },
+ {
+  "path": "docs/GateB_adversarial_review_v2.md",
+  "bytes": 19679,
+  "sha256": "72b82a8629cc9c7c51fff744e65aa667d4cea36389b39c71e17f11f0b476a79a"
+ },
+ {
+  "path": "docs/innovation_assessment_stage3.md",
+  "bytes": 9001,
+  "sha256": "f35f72fc0fecb8a6adf849f1290b4d3e03c326676db3e6b1f5b98b635600563c"
+ },
+ {
+  "path": "docs/Numbers_traceability_stage3_v02_BMCPublicHealth.md",
+  "bytes": 11788,
+  "sha256": "1caf68a7593a380962d8d9e9814d1c18064e13906617f000cc6a6fb926bf6990"
+ },
+ {
+  "path": "docs/stage3_figures_record_20261228.md",
+  "bytes": 12846,
+  "sha256": "01dae900e323cc1c228096fd3d95955e92730bf548ba6f30f6b7e78daa14ad42"
+ },
+ {
+  "path": "docs/stage3_plan_20261228.md",
+  "bytes": 8771,
+  "sha256": "5883ce525cda7a3ae4d5c17c4c87b411e1996d9de11521d2ba0e194049a00742"
+ },
+ {
+  "path": "docs/stage3_v02_revision_record_20261228.md",
+  "bytes": 10112,
+  "sha256": "1c4ac0e534e90fd3e885ced86d0f475a3ff262e32d81ca5dc943fd63b4a17883"
+ },
+ {
+  "path": "docs/STROBE_checklist_en_v2_BMCPublicHealth.md",
+  "bytes": 25895,
+  "sha256": "0995360cab90f898c1ae540c8667886308448020ec0517f7ecaa6fa0f7774882"
+ },
+ {
+  "path": "figures/Figure1_RIDDOR_long_series.png",
+  "bytes": 1514256,
+  "sha256": "868e1b0b05c8b582198edf4f264c474f18c5067ccf6d008e26753b16cbe408d5"
+ },
+ {
+  "path": "figures/Figure1_RIDDOR_long_series.tif",
+  "bytes": 2076534,
+  "sha256": "9444d43d2daf6ca778de98c222c59af9ceaca2033110e623f8fb9e9487aa9488"
+ },
+ {
+  "path": "figures/Figure1_source.csv",
+  "bytes": 1862,
+  "sha256": "eeffc36763fa12286069df5ee9fa1e848df69457aa79e6b54c7445431dae35e3"
+ },
+ {
+  "path": "figures/Figure2_LFS_coverage_counterfactual.png",
+  "bytes": 864332,
+  "sha256": "950f562e2e0576a1187cbe42d897b73c67819a9525cec2c52650eb3d46f16ee6"
+ },
+ {
+  "path": "figures/Figure2_LFS_coverage_counterfactual.tif",
+  "bytes": 1011100,
+  "sha256": "e331b9c032afe3b7f3e860c074adc4425d543128d6b5a3bea2ac8c7e0f257dbd"
+ },
+ {
+  "path": "figures/Figure2_source.csv",
+  "bytes": 3055,
+  "sha256": "a3be0da11ceb02854bdbb02df48d6e31f74e55537f1efaf14a669f8cb9742dde"
+ },
+ {
+  "path": "figures/Figure3_shiftshare_robustness.png",
+  "bytes": 608917,
+  "sha256": "4441b9d96c6086ae9a1b0508725eb6dd20c864ec721d478d29d237a7a231b6ad"
+ },
+ {
+  "path": "figures/Figure3_shiftshare_robustness.tif",
+  "bytes": 883816,
+  "sha256": "357b8c2be8b39eb53f3b925753df2b211b90596699aef710e13ff3d2efb5fa7c"
+ },
+ {
+  "path": "figures/Figure3_source.csv",
+  "bytes": 822,
+  "sha256": "101a822dc1427f6969cc27f851ae6aeb4f7421b30a7f39800561253e0c913329"
+ },
+ {
+  "path": "figures/figure_captions.md",
+  "bytes": 3713,
+  "sha256": "fb2b39663b42fb080983fe0ed612208640cbabb8d31112a6a6b551706becfdab"
+ },
+ {
+  "path": "figures/figure_sources.json",
+  "bytes": 3243,
+  "sha256": "aee06f62201e9a7858b7dd65b865e96d9a8fb3dc7937ed535fa5fde191dce3d2"
+ },
+ {
+  "path": "gates/gateB_ridhist_v1_meta.json",
+  "bytes": 5829,
+  "sha256": "3d3552ce3b12e3b3862b1b162e811c6e748e6fcca681ac5f666358631474307d"
+ },
+ {
+  "path": "gates/gateB_ridhist_v2_meta.json",
+  "bytes": 3373,
+  "sha256": "1cd567e3968313d39abc748ea65d2d4fd811915b7af4ffb4528f5080d2142c7a"
+ },
+ {
+  "path": "gates/Quality_gate_report.md",
+  "bytes": 299,
+  "sha256": "f68937f679a5391b8429c6f9635cd55138c3c44fe643b4c51cfb4a1ae15b59d0"
+ },
+ {
+  "path": "gates/stage3_baseline_verification.json",
+  "bytes": 1934,
+  "sha256": "12e8442a733eaa223d9a633f53731ec4fcd843b58645e1a526347a8088809f20"
+ },
+ {
+  "path": "gates/stage3_gates_log.json",
+  "bytes": 5571,
+  "sha256": "3099970559d125180644242bec227698be8b0e647335fb65146baa2519bac6d6"
+ },
+ {
+  "path": "gates/stage3_input_manifest.json",
+  "bytes": 15533,
+  "sha256": "77d62093552221a30e9311da52a3cd278ed6ea565ce3134f50604182643fe9cd"
+ },
+ {
+  "path": "gates/stage3_v02_numbers_reconciliation.json",
+  "bytes": 26850,
+  "sha256": "82cbff817c6cf621c3e97465938454b80113d5ce146656f67524611b67a1b066"
+ },
+ {
+  "path": "gates/verify_additional_file_1_result.json",
+  "bytes": 366,
+  "sha256": "9c3b5e9ab57534475d983b6982cb3bbdb09d8ddbbf7d1f8e8517589e3b994b8d"
+ },
+ {
+  "path": "gates/verify_figures_result_v02.json",
+  "bytes": 14575,
+  "sha256": "e51219635be77fa3c0aa510aa878fcd83079247d930baa005fb4bd58a34402ec"
+ },
+ {
+  "path": "README.md",
+  "bytes": 4926,
+  "sha256": "4965b52f976f8d24ad77ce37a97b167c156890efc075c6e4dad2547f81834024"
+ },
+ {
+  "path": "scripts/stage1/run_stage1_doc_gates.py",
+  "bytes": 2964,
+  "sha256": "994d63831249d8f4e5514a74cab1410f35973336e521dea8f9509f31025a5b91"
+ },
+ {
+  "path": "scripts/stage1/stage1_ridhist_check.py",
+  "bytes": 19108,
+  "sha256": "7e0a8ef8843bb6a3f5627e9449c3d4e5f642cf5cf43bf88be3239d1fabd86ca3"
+ },
+ {
+  "path": "scripts/stage1/stage1_ridhist_doc_check.py",
+  "bytes": 4212,
+  "sha256": "4feb8d169f27f80d865863a253c397bccd4d464bca1fbe09ff95f3fbdbc75776"
+ },
+ {
+  "path": "scripts/stage1/stage1_ridhist_selection_check.py",
+  "bytes": 9474,
+  "sha256": "d7a530f2c2967033353f91d0f27dde922d941faf75c5511307a1d2b822b1db75"
+ },
+ {
+  "path": "scripts/stage1/stage1_ridhist_validation.py",
+  "bytes": 8529,
+  "sha256": "a81d46785c8634e5d7d5048a202052fd8145774cc3b056ca5bdccbada2941b75"
+ },
+ {
+  "path": "scripts/stage2/append_progress_ridhist.py",
+  "bytes": 5305,
+  "sha256": "ab7c76bceb9f51a4c0be8a5af80e46f1a94c6502bd936b135bec600bfec3de33"
+ },
+ {
+  "path": "scripts/stage2/build_stage2_ridhist.py",
+  "bytes": 77405,
+  "sha256": "ef981cd83cc160fc6bbd86559f6acd445909f8f8d3576980b441ddf07ae54ec4"
+ },
+ {
+  "path": "scripts/stage2/dump_stage2_details.py",
+  "bytes": 1791,
+  "sha256": "a7a02ca865847ab477311d42b9ca9ccb2372c4223a8ec03b49223fb6bcba9a9d"
+ },
+ {
+  "path": "scripts/stage2/explore_closure.py",
+  "bytes": 3974,
+  "sha256": "82594d7657e353011977b1905228810539fec01e67416eef2191b608c7c643a3"
+ },
+ {
+  "path": "scripts/stage2/explore_lfs_ind2.py",
+  "bytes": 1626,
+  "sha256": "aa9545a6ed2e1974c4c616a3deda09121f577ab33e72c43981833436797f0c7a"
+ },
+ {
+  "path": "scripts/stage2/explore_stage2.py",
+  "bytes": 6548,
+  "sha256": "5dcc1ad44ab213793baf30a8ce7da982ebc4eb79d49d500975fff3f9633fca41"
+ },
+ {
+  "path": "scripts/stage2/explore_stage2b.py",
+  "bytes": 9178,
+  "sha256": "6057e1b2b08f20c9d547683d7f93f5754f2879759869869e5e7d55a7f25e3b83"
+ },
+ {
+  "path": "scripts/stage2/explore_stage2c.py",
+  "bytes": 5927,
+  "sha256": "f8bbd02e7538da47527ccfcfdb214996e0e1a5537d984486a292cd296cb13643"
+ },
+ {
+  "path": "scripts/stage2/fetch_lfs_external.py",
+  "bytes": 1291,
+  "sha256": "379fd185122bc30a11eab8ffd95e743435a0cb7783afdfaa4bd9dfbb2b56bd71"
+ },
+ {
+  "path": "scripts/stage2/freeze_stage2_cache.py",
+  "bytes": 3714,
+  "sha256": "83023da37e84ba5e5f112e0d3e578018fcb72bec29492a6abb27f6d774549e48"
+ },
+ {
+  "path": "scripts/stage2/inspect_industry_rates.py",
+  "bytes": 1430,
+  "sha256": "130b2b3eedefd22bed86cf8aa5a62d58e140fc51b04a810df2bedbc7c6d0ac99"
+ },
+ {
+  "path": "scripts/stage2/inspect_lfsinj.py",
+  "bytes": 684,
+  "sha256": "2f1003670b1137d3a850447bc901bf5b990d94955e2aecdef32c4d7243cb460c"
+ },
+ {
+  "path": "scripts/stage2/inspect_lfsinj_vals.py",
+  "bytes": 1175,
+  "sha256": "61416520dfea87d2a382e002f31dbad87496dbe6047aa23a7a419e7d5f37f2d8"
+ },
+ {
+  "path": "scripts/stage2/inspect_lfsinjsum.py",
+  "bytes": 562,
+  "sha256": "9503c6d8b7ae5418e3ad08b74d2e66a097f3d1d1526ff6db81879a1fbb1f19e5"
+ },
+ {
+  "path": "scripts/stage2/inspect_ridhist_values.py",
+  "bytes": 2044,
+  "sha256": "ae3405a715a85fc2be0811cf737eabf9c7e665a6c0af917fa3d6c782ff03b6ba"
+ },
+ {
+  "path": "scripts/stage2/probe_lfs_injury.py",
+  "bytes": 719,
+  "sha256": "f7ec6ac6f9524df1bc6ebef24c6f34a0b5999c07eb9d6a9eecd36561439a476f"
+ },
+ {
+  "path": "scripts/stage2/probe_lfs_links.py",
+  "bytes": 369,
+  "sha256": "bcf7fa4ca580f20214f22240a9d9bb4ef77bb13207ff5858120bee5a81d55f71"
+ },
+ {
+  "path": "scripts/stage2/probe_lfs_tables.py",
+  "bytes": 718,
+  "sha256": "04bbf0166509bc78e08c15b221a6576d7a5cf4e0b234596a4e0c28e361ceca9b"
+ },
+ {
+  "path": "scripts/stage2/reconcile_stage2_numbers.py",
+  "bytes": 19120,
+  "sha256": "e626fa5d376956414042300255918d6e757277d8de6fb4b0746b3f6497f24e55"
+ },
+ {
+  "path": "scripts/stage2/run_stage2_gates_ridhist.py",
+  "bytes": 3376,
+  "sha256": "e0b843d5ae87632737c36695eefc8e7cebb1f211eb3bb676c1aa3a180b4a5719"
+ },
+ {
+  "path": "scripts/stage2/verify_stage2_ridhist.py",
+  "bytes": 29195,
+  "sha256": "2fa8635e0ed9e81c100552d923bd9a76037146d7818c7edb5e3f6903b3573e33"
+ },
+ {
+  "path": "scripts/stage3/append_progress_gateB_v1.py",
+  "bytes": 5310,
+  "sha256": "874b771d782c49abf1a0a735260a95d4b5cce227771fdea81217fa1980cbd2ec"
+ },
+ {
+  "path": "scripts/stage3/append_progress_gateB_v2.py",
+  "bytes": 5644,
+  "sha256": "2e1babbde739d8309cf69df09fa01438623f6ab906feec26ccf767ad5d5b93a4"
+ },
+ {
+  "path": "scripts/stage3/check_s1_slopes.py",
+  "bytes": 1225,
+  "sha256": "2c29734151a45c4494159b7dce6f0bd11d4bdc5b6cdd0822d1a3c5f2f2136902"
+ },
+ {
+  "path": "scripts/stage3/collect_gateB_ridhist_v1_meta.py",
+  "bytes": 2807,
+  "sha256": "8dd568949db3cabc89b6477a06b12a400e44d722f6756ab89fe606c49fc422b8"
+ },
+ {
+  "path": "scripts/stage3/collect_gateB_ridhist_v2_meta.py",
+  "bytes": 2679,
+  "sha256": "3c5f9bfc4434d1d4e1bd87ef09c5dd80b96e18b9f23fb6480bcc1e531858656a"
+ },
+ {
+  "path": "scripts/stage3/finalize_gateB_v1_meta.py",
+  "bytes": 1837,
+  "sha256": "de35baa5b2c480d38643a7837c7d9938d90e6e150c172a0a8ec25464214db832"
+ },
+ {
+  "path": "scripts/stage3/freeze_stage3_inputs_ridhist.py",
+  "bytes": 7279,
+  "sha256": "9e3d80b84319f66170b525ea0ead21d3383248d30f2efa45f5477f579f860047"
+ },
+ {
+  "path": "scripts/stage3/gateB_v1_fact_checks.py",
+  "bytes": 2819,
+  "sha256": "d43b874b780f7b91bd5474a488a1d6b9872aa16760c78c897ca33f1b7009c9d5"
+ },
+ {
+  "path": "scripts/stage3/make_additional_file_1_ridhist.py",
+  "bytes": 34143,
+  "sha256": "43af274fd1f7a176f219393e69ff4fb258ab594986abcb770476e8707b183d9a"
+ },
+ {
+  "path": "scripts/stage3/make_figures_ridhist.py",
+  "bytes": 29177,
+  "sha256": "80e291d27290c98cd4018a2b0f150d2928274b2a9fd8b88cb0853693d305214e"
+ },
+ {
+  "path": "scripts/stage3/make_figures_ridhist_v02.py",
+  "bytes": 29423,
+  "sha256": "34310781e16b15c5fdfca8df9a9b3a370a902d88c376cbe4ffa1c3ce3c62db9c"
+ },
+ {
+  "path": "scripts/stage3/make_zhipu_r2_prompt.py",
+  "bytes": 957,
+  "sha256": "3e054ceb4ea6fecfbf7e3d1265fdcc47bb0bfc35941adb689cb7e46aa1ddd065"
+ },
+ {
+  "path": "scripts/stage3/revise_v02_ridhist.py",
+  "bytes": 53936,
+  "sha256": "6af4ba34fad6d29281014c63cb096fc3d1a962410c7617a97b3845673e3156d9"
+ },
+ {
+  "path": "scripts/stage3/run_figures_ridhist_gates.py",
+  "bytes": 3969,
+  "sha256": "98d37560e8037d62b9ca24060563c764728e39b62b25e8ee3abf66503df85fb2"
+ },
+ {
+  "path": "scripts/stage3/run_gateB_ridhist_v1_all.py",
+  "bytes": 1948,
+  "sha256": "3f32104f15f89b550d57b6d0fb4715edb404d4a26a45c8bafe59d86b04cf22f1"
+ },
+ {
+  "path": "scripts/stage3/run_gateB_ridhist_v2_all.py",
+  "bytes": 1695,
+  "sha256": "e9950e63a4e92c42ebd3af01d27a79ab906620a897d19c1ff3b89b7fc4e7a55e"
+ },
+ {
+  "path": "scripts/stage3/run_gateB_ridhist_v2_retry.py",
+  "bytes": 1530,
+  "sha256": "646c3a16e1a5ebdac9302a93c6b67e5032e32105b66bdcfcf7e32fb3eac9733d"
+ },
+ {
+  "path": "scripts/stage3/run_gateB_v2_record_gates_ridhist.py",
+  "bytes": 3410,
+  "sha256": "081dfcd91e5b2812ab65c2327598eb63c190ebb84ded1c2766f6ef65436fce68"
+ },
+ {
+  "path": "scripts/stage3/run_gateB_vendor_ridhist.py",
+  "bytes": 4038,
+  "sha256": "7628357dd0b8c852b55a328157552a7e953afed19765d14b21ce1ad153d9cefa"
+ },
+ {
+  "path": "scripts/stage3/run_manuscript_v01_gates_ridhist.py",
+  "bytes": 4170,
+  "sha256": "93f8973affb7d919a5f2ee93082f2ecf2b8958209326869c14c4757360204b5e"
+ },
+ {
+  "path": "scripts/stage3/run_manuscript_v02_gates_ridhist.py",
+  "bytes": 4170,
+  "sha256": "3759f054155814b2b3e3e0f6dcf3a3794d8dccae5d2c6dca0c17ef775215d42d"
+ },
+ {
+  "path": "scripts/stage3/run_stage3_gates_ridhist.py",
+  "bytes": 3319,
+  "sha256": "c4899ad9408bc524c2c88b6abd9702b7c343f77548204ed98823bfa9e876d15e"
+ },
+ {
+  "path": "scripts/stage3/run_strobe_title_gates_ridhist.py",
+  "bytes": 4147,
+  "sha256": "99c6cb1856e8fb76ec81d405439ddcf784249984402543703031ee79a21d29a7"
+ },
+ {
+  "path": "scripts/stage3/verify_figures_ridhist.py",
+  "bytes": 12985,
+  "sha256": "2bb5727d4f1675a7039f1996223c6696b3244bfc5ce641c7e231cd1fa29f0702"
+ },
+ {
+  "path": "scripts/stage3/verify_figures_ridhist_v02.py",
+  "bytes": 13044,
+  "sha256": "e35296fcafabeaf10ffdaaece8033ec248e6657144725fb217e73d5349a879e6"
+ },
+ {
+  "path": "scripts/stage3/verify_stage3_baseline_ridhist.py",
+  "bytes": 5183,
+  "sha256": "0b26110351066ffe23365b8856b981c7e29bec8c9938c6ef443e9fc3158cff09"
+ }
+]

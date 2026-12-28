@@ -1,0 +1,72 @@
+{
+  "total_checks": 13,
+  "passed": 13,
+  "failed": 0,
+  "checks": [
+    {
+      "assert": "brief contains all key verified values and identifiers",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "assert": "no semicolons in brief",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "no em dashes in brief",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "no ellipsis in brief",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "no banned punctuation in innovation file",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "no banned punctuation in journal file",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "no TODO / placeholder markers in stage 1 docs",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "check JSON records 107 checks and 0 failures",
+      "pass": true,
+      "detail": "(107, 107)"
+    },
+    {
+      "assert": "validation JSON records 23 checks and 0 failures",
+      "pass": true,
+      "detail": "(23, 23)"
+    },
+    {
+      "assert": "selection JSON records 0 failures",
+      "pass": true,
+      "detail": "(11, 11)"
+    },
+    {
+      "assert": "innovation file states 35/40 and 36/40 target",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "innovation file states CONDITIONAL GO",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "journal file carries the lock snapshot 71 / 63",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

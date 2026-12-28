@@ -1,0 +1,14 @@
+﻿panel,id,label,within_share_pct,between_share_pct,interaction_share_pct,direction_consistent,plotted_value
+A,W1,Table3 2004/05-2011/12,94.27,7.95,-2.22,,
+A,W2,Table3 2014/15-2025/26,93.88,7.23,-1.11,,
+A,W3,Table1 2004/05-2011/12,90.12,6.46,3.42,,
+A,W4,Table1 2014/15-2025/26,44.50,58.68,-3.18,,
+B,S1_pandemic_exclusion,S1 Pandemic exclusion,,,,yes,1.00
+B,S2_exclude_provisional_revised,S2 Revised/provisional,,,,yes,1.00
+B,S3_endpoint_smoothing,S3 Endpoint smoothing,,,,partial,0.58
+B,S4_counts_vs_rates,S4 Counts vs rates,,,,partial,0.58
+B,S5_exclude_1974_1980,S5 Excl. 1974-1980,,,,yes,1.00
+B,S6_counterfactual_bounds,S6 Counterfactual,,,,yes,1.00
+B,S7_external_lfs,S7 External LFS,,,,yes,1.00
+B,S8_shift_share,S8 Shift-share,,,,yes,1.00
+B,S9_public_railway_comparator,S9 Railway comparator,,,,yes,1.00

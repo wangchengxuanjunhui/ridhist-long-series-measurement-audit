@@ -1,0 +1,797 @@
+{
+  "script": "verify_stage2_ridhist.py",
+  "script_sha256": "2fa8635e0ed9e81c100552d923bd9a76037146d7818c7edb5e3f6903b3573e33",
+  "generated_at": "2026-12-28 16:55:08",
+  "elapsed_sec": 0.6,
+  "checks_total": 157,
+  "passed": 157,
+  "failed": 0,
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "build.assertions_78_zero_fail",
+      "pass": true,
+      "detail": "(78, 0)"
+    },
+    {
+      "name": "build.all_assertions_pass",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "manifest.4_files",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "name": "manifest.mismatch_0",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "manifest.total_bytes",
+      "pass": true,
+      "detail": "1189296"
+    },
+    {
+      "name": "manifest.file.hse_ridhist.xlsx",
+      "pass": true,
+      "detail": "hse_ridhist.xlsx"
+    },
+    {
+      "name": "manifest.file.lfsinjind.xlsx",
+      "pass": true,
+      "detail": "lfsinjind.xlsx"
+    },
+    {
+      "name": "manifest.file.lfsinjsum.xlsx",
+      "pass": true,
+      "detail": "lfsinjsum.xlsx"
+    },
+    {
+      "name": "manifest.file.hse_lfs_tables_page_2026-12-28.html",
+      "pass": true,
+      "detail": "hse_lfs_tables_page_2026-12-28.html"
+    },
+    {
+      "name": "workbook.sha",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "results.sha_matches_meta",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "results.bytes_matches_meta",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "build_meta.panels_18",
+      "pass": true,
+      "detail": "18"
+    },
+    {
+      "name": "panel.hash.annual_table1_fatal.csv",
+      "pass": true,
+      "detail": "annual_table1_fatal.csv"
+    },
+    {
+      "name": "panel.hash.annual_table2_public.csv",
+      "pass": true,
+      "detail": "annual_table2_public.csv"
+    },
+    {
+      "name": "panel.hash.annual_table3_nonfatal.csv",
+      "pass": true,
+      "detail": "annual_table3_nonfatal.csv"
+    },
+    {
+      "name": "panel.hash.comparability_intervals.csv",
+      "pass": true,
+      "detail": "comparability_intervals.csv"
+    },
+    {
+      "name": "panel.hash.industry_closure_reconciliation.csv",
+      "pass": true,
+      "detail": "industry_closure_reconciliation.csv"
+    },
+    {
+      "name": "panel.hash.transition_panel.csv",
+      "pass": true,
+      "detail": "transition_panel.csv"
+    },
+    {
+      "name": "panel.hash.break_episode_panel.csv",
+      "pass": true,
+      "detail": "break_episode_panel.csv"
+    },
+    {
+      "name": "panel.hash.industry_shares_table1.csv",
+      "pass": true,
+      "detail": "industry_shares_table1.csv"
+    },
+    {
+      "name": "panel.hash.industry_shares_table2.csv",
+      "pass": true,
+      "detail": "industry_shares_table2.csv"
+    },
+    {
+      "name": "panel.hash.industry_shares_table3.csv",
+      "pass": true,
+      "detail": "industry_shares_table3.csv"
+    },
+    {
+      "name": "panel.hash.shift_share_summary_panel.csv",
+      "pass": true,
+      "detail": "shift_share_summary_panel.csv"
+    },
+    {
+      "name": "panel.hash.shift_share_industry_panel.csv",
+      "pass": true,
+      "detail": "shift_share_industry_panel.csv"
+    },
+    {
+      "name": "panel.hash.external_lfs_annual_panel.csv",
+      "pass": true,
+      "detail": "external_lfs_annual_panel.csv"
+    },
+    {
+      "name": "panel.hash.external_lfs_industry_panel.csv",
+      "pass": true,
+      "detail": "external_lfs_industry_panel.csv"
+    },
+    {
+      "name": "panel.hash.counterfactual_bounds_panel.csv",
+      "pass": true,
+      "detail": "counterfactual_bounds_panel.csv"
+    },
+    {
+      "name": "panel.hash.rate_vs_count_panel.csv",
+      "pass": true,
+      "detail": "rate_vs_count_panel.csv"
+    },
+    {
+      "name": "panel.hash.trend_sensitivity_panel.csv",
+      "pass": true,
+      "detail": "trend_sensitivity_panel.csv"
+    },
+    {
+      "name": "panel.hash.robustness_summary_panel.csv",
+      "pass": true,
+      "detail": "robustness_summary_panel.csv"
+    },
+    {
+      "name": "ooxml.sheet_order",
+      "pass": true,
+      "detail": "['Contents', 'Guidance', 'Notes', 'Background information', 'Table 1', 'Table 2', 'Table 3']"
+    },
+    {
+      "name": "ooxml.t1_years",
+      "pass": true,
+      "detail": "(52, '2025/26')"
+    },
+    {
+      "name": "ooxml.t1_flags",
+      "pass": true,
+      "detail": "('r', 'p')"
+    },
+    {
+      "name": "ooxml.t1_1974_employees",
+      "pass": true,
+      "detail": "('[x]', '651')"
+    },
+    {
+      "name": "ooxml.t1_1981_workers",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ooxml.t1_2025_workers",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ooxml.t1_rate_2025",
+      "pass": true,
+      "detail": "0.37"
+    },
+    {
+      "name": "ooxml.t1_2014_2024_sum",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ooxml.t1_workers_sum",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "ooxml.t2_years",
+      "pass": true,
+      "detail": "(45, '1981')"
+    },
+    {
+      "name": "ooxml.t2_1981_2025",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ooxml.t2_1996_1997",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ooxml.t2_2013_2014",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ooxml.t2_closure",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "ooxml.t3_years",
+      "pass": true,
+      "detail": "(52, '1974')"
+    },
+    {
+      "name": "ooxml.t3_self_employed_45",
+      "pass": true,
+      "detail": "45"
+    },
+    {
+      "name": "ooxml.t3_1974_336722",
+      "pass": true,
+      "detail": "336722"
+    },
+    {
+      "name": "ooxml.t3_1981_12316",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ooxml.t3_1985_13175",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ooxml.t3_1986_87",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ooxml.t3_1995_96",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ooxml.t3_1996_97",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ooxml.t3_2011_12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ooxml.t3_2012_13",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ooxml.t3_2014_15",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ooxml.t3_2025_26",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ooxml.t3_component_closure",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "ooxml.t1_t3_codes_agree",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ooxml.reg_switch",
+      "pass": true,
+      "detail": "['1974', '1981', '1986/87', '1996/97', '2012/13', '2013/14', '2014/15']"
+    },
+    {
+      "name": "ooxml.sic_switch",
+      "pass": true,
+      "detail": "['1974', '1981', '1991/92', '2001/02', '2004/05']"
+    },
+    {
+      "name": "ooxml.den_switch",
+      "pass": true,
+      "detail": "['1974', '1981', '2004/05']"
+    },
+    {
+      "name": "ooxml.intervals_10",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "name": "ooxml.interval.1",
+      "pass": true,
+      "detail": "({'interval_id': 'S01', 'start': '1974', 'end': '1980', 'n_years': 7, 'code': ['(a)', '(h)', '(m)'], 'applies_to': 'Table1_Table3', 'years': ['1974', '1975', '1976', '1977', '1978', '1979', '1980']}, {'code': ('(a)', '(h)', '(m)'), 'years': ['1974', '1975', '1976', '1977', '1978', '1979', '1980']})"
+    },
+    {
+      "name": "ooxml.interval.2",
+      "pass": true,
+      "detail": "({'interval_id': 'S02', 'start': '1981', 'end': '1985', 'n_years': 5, 'code': ['(b)', '(i)', '(n)'], 'applies_to': 'Table1_Table3', 'years': ['1981', '1982', '1983', '1984', '1985']}, {'code': ('(b)', '(i)', '(n)'), 'years': ['1981', '1982', '1983', '1984', '1985']})"
+    },
+    {
+      "name": "ooxml.interval.3",
+      "pass": true,
+      "detail": "({'interval_id': 'S03', 'start': '1986/87', 'end': '1990/91', 'n_years': 5, 'code': ['(c)', '(i)', '(n)'], 'applies_to': 'Table1_Table3', 'years': ['1986/87', '1987/88', '1988/89', '1989/90', '1990/91']}, {'code': ('(c)', '(i)', '(n)'), 'years': ['1986/87', '1987/88', '1988/89', '1989/90', '1990/91'"
+    },
+    {
+      "name": "ooxml.interval.4",
+      "pass": true,
+      "detail": "({'interval_id': 'S04', 'start': '1991/92', 'end': '1995/96', 'n_years': 5, 'code': ['(c)', '(j)', '(n)'], 'applies_to': 'Table1_Table3', 'years': ['1991/92', '1992/93', '1993/94', '1994/95', '1995/96']}, {'code': ('(c)', '(j)', '(n)'), 'years': ['1991/92', '1992/93', '1993/94', '1994/95', '1995/96'"
+    },
+    {
+      "name": "ooxml.interval.5",
+      "pass": true,
+      "detail": "({'interval_id': 'S05', 'start': '1996/97', 'end': '2000/01', 'n_years': 5, 'code': ['(d)', '(j)', '(n)'], 'applies_to': 'Table1_Table3', 'years': ['1996/97', '1997/98', '1998/99', '1999/00', '2000/01']}, {'code': ('(d)', '(j)', '(n)'), 'years': ['1996/97', '1997/98', '1998/99', '1999/00', '2000/01'"
+    },
+    {
+      "name": "ooxml.interval.6",
+      "pass": true,
+      "detail": "({'interval_id': 'S06', 'start': '2001/02', 'end': '2003/04', 'n_years': 3, 'code': ['(d)', '(k)', '(n)'], 'applies_to': 'Table1_Table3', 'years': ['2001/02', '2002/03', '2003/04']}, {'code': ('(d)', '(k)', '(n)'), 'years': ['2001/02', '2002/03', '2003/04']})"
+    },
+    {
+      "name": "ooxml.interval.7",
+      "pass": true,
+      "detail": "({'interval_id': 'S07', 'start': '2004/05', 'end': '2011/12', 'n_years': 8, 'code': ['(d)', '(l)', '(o)'], 'applies_to': 'Table1_Table3', 'years': ['2004/05', '2005/06', '2006/07', '2007/08', '2008/09', '2009/10', '2010/11', '2011/12']}, {'code': ('(d)', '(l)', '(o)'), 'years': ['2004/05', '2005/06'"
+    },
+    {
+      "name": "ooxml.interval.8",
+      "pass": true,
+      "detail": "({'interval_id': 'S08', 'start': '2012/13', 'end': '2012/13', 'n_years': 1, 'code': ['(e)', '(l)', '(o)'], 'applies_to': 'Table1_Table3', 'years': ['2012/13']}, {'code': ('(e)', '(l)', '(o)'), 'years': ['2012/13']})"
+    },
+    {
+      "name": "ooxml.interval.9",
+      "pass": true,
+      "detail": "({'interval_id': 'S09', 'start': '2013/14', 'end': '2013/14', 'n_years': 1, 'code': ['(f)', '(l)', '(o)'], 'applies_to': 'Table1_Table3', 'years': ['2013/14']}, {'code': ('(f)', '(l)', '(o)'), 'years': ['2013/14']})"
+    },
+    {
+      "name": "ooxml.interval.10",
+      "pass": true,
+      "detail": "({'interval_id': 'S10', 'start': '2014/15', 'end': '2025/26', 'n_years': 12, 'code': ['(g)', '(l)', '(o)'], 'applies_to': 'Table1_Table3', 'years': ['2014/15', '2015/16', '2016/17', '2017/18', '2018/19', '2019/20', '2020/21', '2021/22', '2022/23', '2023/24', '2024/25', '2025/26']}, {'code': ('(g)', "
+    },
+    {
+      "name": "ooxml.t2_intervals_8",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "name": "panel1.rows_52",
+      "pass": true,
+      "detail": "52"
+    },
+    {
+      "name": "panel1.values_match_ooxml",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "panel2.rows_45",
+      "pass": true,
+      "detail": "45"
+    },
+    {
+      "name": "panel2.values_match_ooxml",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "panel3.rows_52",
+      "pass": true,
+      "detail": "52"
+    },
+    {
+      "name": "panel3.values_match_ooxml",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "recompute.change_1985_1986",
+      "pass": true,
+      "detail": "1263.99"
+    },
+    {
+      "name": "recompute.change_1995_1996",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "recompute.change_major_1995_1996",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "recompute.change_2011_2012",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "recompute.change_major_2011_2012",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "recompute.change_2014_2025",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "recompute.change_1980_1981",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "recompute.change_public_1996",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "recompute.change_public_2014",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "recompute.change_public_2025",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "recompute.fatal_employees_1974_2025",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "recompute.fatal_workers_1981_2025",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "recompute.fatal_mixed_1974_2025",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "recompute.fatal_rate_1981_2025",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "closure.panel_rows_246",
+      "pass": true,
+      "detail": "246"
+    },
+    {
+      "name": "closure.panel_all_ok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "closure.results_all_pass",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "closure.t3_component_45",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "breaks.count_15",
+      "pass": true,
+      "detail": "15"
+    },
+    {
+      "name": "breaks.1986_87_nf",
+      "pass": true,
+      "detail": "1263.99"
+    },
+    {
+      "name": "breaks.1996_97_nf",
+      "pass": true,
+      "detail": "{'episode_year': '1996/97', 'year_from': '1995/96', 'dimensions_changed': 'regulation', 'code_transition': '(c)(j)(n)→(d)(j)(n)', 'break_class': 'definition_plus_public_scope_change', 'documented_basis': 'Background Table A (c)→(d) RIDDOR 1995 实施，major 清单调整，公众表自 1996/97 起纳入铁路公众死亡（含自杀与擅入）', 'fatal_wo"
+    },
+    {
+      "name": "breaks.2012_13_nf",
+      "pass": true,
+      "detail": "-28.87"
+    },
+    {
+      "name": "breaks.2014_15_pub",
+      "pass": true,
+      "detail": "-56.36"
+    },
+    {
+      "name": "breaks.2024_25_flag",
+      "pass": true,
+      "detail": "{'episode_year': '2024/25', 'year_from': '2023/24', 'dimensions_changed': 'within-code_documented_scope_change', 'code_transition': '(g)(l)(o)→(g)(l)(o)', 'break_class': 'documented_scope_exclusion_plus_revision', 'documented_basis': 'Note 1 指 2024/25 为修订值 r，Note 4 指 2024/25 起排除 ONR 监管场所雇员非致命伤害（此前各年"
+    },
+    {
+      "name": "breaks.2025_26_flag",
+      "pass": true,
+      "detail": "{'episode_year': '2025/26', 'year_from': '2024/25', 'dimensions_changed': 'within-code_note', 'code_transition': '(g)(l)(o)→(g)(l)(o)', 'break_class': 'provisional_year', 'documented_basis': 'Note 1 指 2025/26 为临时值 p，2027 年定稿', 'fatal_workers_pct_change': -1.56, 'public_total_pct_change': 8.33, 'nonf"
+    },
+    {
+      "name": "breaks.1981_nf",
+      "pass": true,
+      "detail": "-95.14"
+    },
+    {
+      "name": "lfs.sum_sheets",
+      "pass": true,
+      "detail": "['Cover_sheet', 'Contents', 'Notes', 'Table-1', 'Table-2', 'Table-3', 'Table-4', 'Table-5']"
+    },
+    {
+      "name": "lfs.ind_sheets",
+      "pass": true,
+      "detail": "['Cover_sheet', 'Contents', 'Notes', 'Guidance', 'Table-1']"
+    },
+    {
+      "name": "lfs.sum_years",
+      "pass": true,
+      "detail": "(26, 26, 23)"
+    },
+    {
+      "name": "lfs.2011_12_o3",
+      "pass": true,
+      "detail": "{'est': 214.0, 'lo': 189.0, 'hi': 240.0, 'rate': 750.0}"
+    },
+    {
+      "name": "lfs.2025_26_o7_est",
+      "pass": true,
+      "detail": "{'est': 145.0, 'lo': 118.0, 'hi': 172.0, 'rate': 430.0}"
+    },
+    {
+      "name": "lfs.2000_01_all",
+      "pass": true,
+      "detail": "{'est': 1067.0, 'lo': 1021.0, 'hi': 1112.0, 'rate': 3980.0}"
+    },
+    {
+      "name": "lfs.2025_26_all",
+      "pass": true,
+      "detail": "{'est': 688.0, 'lo': 628.0, 'hi': 748.0, 'rate': 2060.0}"
+    },
+    {
+      "name": "lfs.ratio_min",
+      "pass": true,
+      "detail": "0.6596"
+    },
+    {
+      "name": "lfs.ratio_max",
+      "pass": true,
+      "detail": "0.7941"
+    },
+    {
+      "name": "lfs.ratio_median",
+      "pass": true,
+      "detail": "0.7452"
+    },
+    {
+      "name": "lfs.ratio_recent",
+      "pass": true,
+      "detail": "0.6915"
+    },
+    {
+      "name": "cf.CF-01",
+      "pass": true,
+      "detail": "({'scenario_id': 'CF-01', 'variant': 'LFS ratio min', 'lfs_ratio': 0.6596, 'counterfactual_2011_12': 80931.3, 'observed_2012_13': 79166, 'predicted_change_pct': -27.28, 'observed_change_pct': -28.87, 'residual_pct': -2.18}, 80931.3404255319)"
+    },
+    {
+      "name": "cf.CF-02",
+      "pass": true,
+      "detail": "({'scenario_id': 'CF-02', 'variant': 'LFS ratio median', 'lfs_ratio': 0.7452, 'counterfactual_2011_12': 88570.1, 'observed_2012_13': 79166, 'predicted_change_pct': -20.42, 'observed_change_pct': -28.87, 'residual_pct': -10.62}, 88570.05479452055)"
+    },
+    {
+      "name": "cf.CF-03",
+      "pass": true,
+      "detail": "({'scenario_id': 'CF-03', 'variant': 'LFS ratio max', 'lfs_ratio': 0.7941, 'counterfactual_2011_12': 92933.3, 'observed_2012_13': 79166, 'predicted_change_pct': -16.5, 'observed_change_pct': -28.87, 'residual_pct': -14.81}, 92933.26470588235)"
+    },
+    {
+      "name": "cf.CF-04",
+      "pass": true,
+      "detail": "({'scenario_id': 'CF-04', 'variant': 'LFS ratio 2023/24-2025/26 average', 'lfs_ratio': 0.6915, 'counterfactual_2011_12': 83780.0, 'observed_2012_13': 79166, 'predicted_change_pct': -24.73, 'observed_change_pct': -28.87, 'residual_pct': -5.51}, 83779.95320623918)"
+    },
+    {
+      "name": "cf.major_expected",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "cf.over3_share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "cf.onr_max",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "lfs.ind_all_616",
+      "pass": true,
+      "detail": "{'est': 616.0, 'lo': 577.0, 'hi': 655.0}"
+    },
+    {
+      "name": "lfs.ind_c_58_f_48",
+      "pass": true,
+      "detail": "({'est': 58.0, 'lo': 47.0, 'hi': 70.0}, {'est': 48.0, 'lo': 38.0, 'hi': 58.0}, {'est': 9.0, 'lo': 5.0, 'hi': 13.0})"
+    },
+    {
+      "name": "lfs.ind_o7_all_119",
+      "pass": true,
+      "detail": "{'est': 119.0, 'lo': 103.0, 'hi': 135.0}"
+    },
+    {
+      "name": "lfs.ind_suppressed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "lfs.ind_services1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "lfs.ind_services3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "lfs.ind_ratio_all",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "lfs.ind_ratio_c_f",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "lfs.annual_latest",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ext.panel_rows_26",
+      "pass": true,
+      "detail": "26"
+    },
+    {
+      "name": "ext.panel_2025_26",
+      "pass": true,
+      "detail": "{'year': '2025/26', 'riddor_employee_total': '58298', 'riddor_major_specified': '16929', 'riddor_over3': '', 'riddor_over7': '41369', 'riddor_rate_total': '203', 'riddor_self_employed_total': '1746', 'lfs_definition': 'over-7-day', 'lfs_estimate_000s': '145', 'lfs_ci_low_000s': '118', 'lfs_ci_high_0"
+    },
+    {
+      "name": "trend.fatal_workers_1981",
+      "pass": true,
+      "detail": "(-3.54, 0.929)"
+    },
+    {
+      "name": "trend.nonfatal_2014",
+      "pass": true,
+      "detail": "(-2.28, 0.578)"
+    },
+    {
+      "name": "trend.nonfatal_2014_excl_pandemic",
+      "pass": true,
+      "detail": "(-2.81, 0.955)"
+    },
+    {
+      "name": "trend.excl_1974_1980",
+      "pass": true,
+      "detail": "(-4.21, -4.2)"
+    },
+    {
+      "name": "trend.fatal_rate_1981",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "trend.public_1981_flat",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "rv.summary",
+      "pass": true,
+      "detail": "{'intervals_with_both_rates': 8, 'fatal_agree': 5, 'fatal_disagree': 0, 'fatal_flat': 2, 'fatal_no_rate': 1, 'nonfatal_agree': 5, 'nonfatal_disagree': 2, 'nonfatal_flat': 0, 'nonfatal_no_rate': 1, 'agree_from_2004_05_onward': {'fatal': ['S07', 'S10'], 'nonfatal': ['S07', 'S10']}}"
+    },
+    {
+      "name": "rv.1986_1990_nf_disagree",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "rv.2014_2025_agree",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "smooth.27_of_29",
+      "pass": true,
+      "detail": "29"
+    },
+    {
+      "name": "smooth.disagree_S05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ss.W1.recompute",
+      "pass": true,
+      "detail": "(614.34, 445.17, -159.48, -13.45, 3.76)"
+    },
+    {
+      "name": "ss.W1.identity",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ss.W2.recompute",
+      "pass": true,
+      "detail": "(294.11, 203.84, -84.74, -6.52, 0.99)"
+    },
+    {
+      "name": "ss.W2.identity",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ss.within_dominant",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ss.w4_between_larger",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "rob.S9.service_share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "rob.S9.nonservice",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "rob.S4.counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "rob.S6.threshold",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "rob.S7.note",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

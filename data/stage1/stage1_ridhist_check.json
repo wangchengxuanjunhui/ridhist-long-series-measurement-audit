@@ -1,0 +1,545 @@
+{
+  "script": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_src\\round024_ridhist\\stage1\\stage1_ridhist_check.py",
+  "source_workbook": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段1-B-RIDDOR长序列测量审计\\_cache\\hse_ridhist.xlsx",
+  "source_sha256": "39892df118591eca2d9e44d86a4069aead362ff4b894965b0ee18d43ef8389b0",
+  "total_checks": 107,
+  "passed": 107,
+  "failed": 0,
+  "checks": [
+    {
+      "assert": "file exists",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "file size 256,597 bytes",
+      "pass": true,
+      "detail": "256597"
+    },
+    {
+      "assert": "sha256 matches frozen manifest hash",
+      "pass": true,
+      "detail": "39892df118591eca2d9e44d86a4069aead362ff4b894965b0ee18d43ef8389b0"
+    },
+    {
+      "assert": "seven sheets in expected order",
+      "pass": true,
+      "detail": "['Contents', 'Guidance', 'Notes', 'Background information', 'Table 1', 'Table 2', 'Table 3']"
+    },
+    {
+      "assert": "Contents states published 19 November",
+      "pass": true,
+      "detail": "['Date published: 19 November 2026']"
+    },
+    {
+      "assert": "Contents title mentions RIDHIST",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "Contents source line mentions Reporting of Injuries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "Table 1 All industries rows = 52",
+      "pass": true,
+      "detail": "52"
+    },
+    {
+      "assert": "Table 1 covers 1974 to 2025/26",
+      "pass": true,
+      "detail": "('1974', '2025/26')"
+    },
+    {
+      "assert": "Table 1 marks 2025/26 provisional p and 2024/25 revised r",
+      "pass": true,
+      "detail": "('1974', '2024/25r', '2025/26p')"
+    },
+    {
+      "assert": "Table 1 1974 employees fatal = 651",
+      "pass": true,
+      "detail": "651"
+    },
+    {
+      "assert": "Table 1 1974 workers/self-employed/rate unavailable [x]",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "Table 1 1981 workers 495 = employees 441 + self-employed 54",
+      "pass": true,
+      "detail": "(495, 441, 54)"
+    },
+    {
+      "assert": "Table 1 1981 fatal rate per 100k workers = 2.1",
+      "pass": true,
+      "detail": "2.1"
+    },
+    {
+      "assert": "Table 1 2011/12 fatal workers 171 rate 0.58",
+      "pass": true,
+      "detail": "(171, 0.58)"
+    },
+    {
+      "assert": "Table 1 2012/13 fatal workers 150 rate 0.5",
+      "pass": true,
+      "detail": "(150, 0.5)"
+    },
+    {
+      "assert": "Table 1 2013/14 fatal workers 136 rate 0.45",
+      "pass": true,
+      "detail": "(136, 0.45)"
+    },
+    {
+      "assert": "Table 1 2014/15 fatal workers 142 rate 0.46",
+      "pass": true,
+      "detail": "(142, 0.46)"
+    },
+    {
+      "assert": "Table 1 2019/20 fatal workers 113 rate 0.34",
+      "pass": true,
+      "detail": "(113, 0.34)"
+    },
+    {
+      "assert": "Table 1 2020/21 fatal workers 145 rate 0.44",
+      "pass": true,
+      "detail": "(145, 0.44)"
+    },
+    {
+      "assert": "Table 1 2021/22 fatal workers 123 rate 0.38",
+      "pass": true,
+      "detail": "(123, 0.38)"
+    },
+    {
+      "assert": "Table 1 2022/23 fatal workers 136 rate 0.41",
+      "pass": true,
+      "detail": "(136, 0.41)"
+    },
+    {
+      "assert": "Table 1 2023/24 fatal workers 138 rate 0.42",
+      "pass": true,
+      "detail": "(138, 0.42)"
+    },
+    {
+      "assert": "Table 1 2024/25 fatal workers 128 rate 0.38",
+      "pass": true,
+      "detail": "(128, 0.38)"
+    },
+    {
+      "assert": "Table 1 2025/26 fatal workers 126 rate 0.37",
+      "pass": true,
+      "detail": "(126, 0.37)"
+    },
+    {
+      "assert": "Table 1 2025/26 employees 86 + self-employed 40 = workers 126",
+      "pass": true,
+      "detail": "(86, 40)"
+    },
+    {
+      "assert": "1974 -> 2025/26 fatal change -80.65%",
+      "pass": true,
+      "detail": "-80.65"
+    },
+    {
+      "assert": "1981 -> 2025/26 fatal change -74.55%",
+      "pass": true,
+      "detail": "-74.55"
+    },
+    {
+      "assert": "2011/12 -> 2025/26 fatal change -26.32%",
+      "pass": true,
+      "detail": "-26.32"
+    },
+    {
+      "assert": "2014/15 -> 2025/26 fatal change -11.27%",
+      "pass": true,
+      "detail": "-11.27"
+    },
+    {
+      "assert": "Table 1 workers = employees + self-employed for all years with components",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "assert": "Table 1 fatal workers 2014/15-2024/25 sum = 1,497",
+      "pass": true,
+      "detail": "1497"
+    },
+    {
+      "assert": "Table 1 fatal workers 2014/15-2023/24 sum = 1,369",
+      "pass": true,
+      "detail": "1369"
+    },
+    {
+      "assert": "Table 1 regulation codes switch at the seven period boundaries in Background Table A",
+      "pass": true,
+      "detail": "[('1974', '(a)'), ('1981', '(b)'), ('1986/87', '(c)'), ('1996/97', '(d)'), ('2012/13', '(e)'), ('2013/14', '(f)'), ('2014/15', '(g)')]"
+    },
+    {
+      "assert": "Table 1 industry classification codes switch at h/i/j/k/l boundaries",
+      "pass": true,
+      "detail": "[('1974', '(h)'), ('1981', '(i)'), ('1991/92', '(j)'), ('2001/02', '(k)'), ('2004/05', '(l)')]"
+    },
+    {
+      "assert": "Table 1 employment source codes switch at m/n/o boundaries",
+      "pass": true,
+      "detail": "[('1974', '(m)'), ('1981', '(n)'), ('2004/05', '(o)')]"
+    },
+    {
+      "assert": "Table 1 fatal rate unavailable 1974-1980 [x]",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "Table 1 industry rows sum to All industries within 1 for every year",
+      "pass": true,
+      "detail": "{}"
+    },
+    {
+      "assert": "Table 1 industry rows exist from 1981 (45 years checked; 1974-1980 no industry detail)",
+      "pass": true,
+      "detail": "45"
+    },
+    {
+      "assert": "Table 2 rows = 45 (1981 to 2025/26)",
+      "pass": true,
+      "detail": "45"
+    },
+    {
+      "assert": "Table 2 covers 1981 to 2025/26",
+      "pass": true,
+      "detail": "('1981', '2025/26')"
+    },
+    {
+      "assert": "Table 2 public fatal 1981 = 71, 2025/26 = 104",
+      "pass": true,
+      "detail": "(71, 104)"
+    },
+    {
+      "assert": "public fatal 1981 -> 2025/26 change +46.48%",
+      "pass": true,
+      "detail": "46.48"
+    },
+    {
+      "assert": "Table 2 public fatal 1995/96 = 86, 1996/97 = 367 (railway public deaths added)",
+      "pass": true,
+      "detail": "(86, 367)"
+    },
+    {
+      "assert": "public fatal 1995/96 -> 1996/97 change +326.74%",
+      "pass": true,
+      "detail": "326.74"
+    },
+    {
+      "assert": "Table 2 public fatal 2014/15 = 127, 2015/16 = 120 (CQC deaths removed)",
+      "pass": true,
+      "detail": "(127, 120)"
+    },
+    {
+      "assert": "public fatal 2014/15 -> 2015/16 change -5.51%",
+      "pass": true,
+      "detail": "-5.51"
+    },
+    {
+      "assert": "Table 2 industry columns sum exactly to total in all 45 years",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "assert": "Table 3 employee All industries rows = 52",
+      "pass": true,
+      "detail": "52"
+    },
+    {
+      "assert": "Table 3 covers 1974 to 2025/26",
+      "pass": true,
+      "detail": "('1974', '2025/26')"
+    },
+    {
+      "assert": "Table 3 1974 non-fatal = 336,722",
+      "pass": true,
+      "detail": "336722"
+    },
+    {
+      "assert": "Table 3 1981 = 12,316 and 1985 = 13,175",
+      "pass": true,
+      "detail": "(12316, 13175)"
+    },
+    {
+      "assert": "Table 3 1986/87 total 179,706 = major 20,695 + over-3-day 159,011",
+      "pass": true,
+      "detail": "(179706, 20695, 159011)"
+    },
+    {
+      "assert": "1985 -> 1986/87 non-fatal change +1,264.0% (1 dp)",
+      "pass": true,
+      "detail": "1264.0"
+    },
+    {
+      "assert": "Table 3 1995/96 total 147,150 = 16,568 major + 130,582 over-3-day",
+      "pass": true,
+      "detail": "(147150, 16568, 130582)"
+    },
+    {
+      "assert": "Table 3 1996/97 total 155,250 = 27,964 major + 127,286 over-3-day",
+      "pass": true,
+      "detail": "(155250, 27964, 127286)"
+    },
+    {
+      "assert": "1995/96 -> 1996/97 total change +5.50%",
+      "pass": true,
+      "detail": "5.5"
+    },
+    {
+      "assert": "1995/96 -> 1996/97 major change +68.78%",
+      "pass": true,
+      "detail": "68.78"
+    },
+    {
+      "assert": "Table 3 2011/12 total 111,299, major 22,094, over-3-day 89,205, rate 443",
+      "pass": true,
+      "detail": "(111299, 22094, 89205, 443)"
+    },
+    {
+      "assert": "Table 3 2012/13 total 79,166, major 19,910, over-7-day 59,256, rate 314",
+      "pass": true,
+      "detail": "(79166, 19910, 59256, 314)"
+    },
+    {
+      "assert": "2011/12 -> 2012/13 total change -28.87%",
+      "pass": true,
+      "detail": "-28.87"
+    },
+    {
+      "assert": "2011/12 -> 2012/13 major change -9.89%",
+      "pass": true,
+      "detail": "-9.89"
+    },
+    {
+      "assert": "Table 3 2013/14 total 77,546, major 18,822, over-7-day 58,724, rate 303",
+      "pass": true,
+      "detail": "(77546, 18822, 58724, 303)"
+    },
+    {
+      "assert": "Table 3 2014/15 total 75,919, specified 18,047, over-7-day 57,872, rate 292",
+      "pass": true,
+      "detail": "(75919, 18047, 57872, 292)"
+    },
+    {
+      "assert": "2013/14 -> 2014/15 total change -2.10%",
+      "pass": true,
+      "detail": "-2.1"
+    },
+    {
+      "assert": "2013/14 -> 2014/15 major/specified change -4.12%",
+      "pass": true,
+      "detail": "-4.12"
+    },
+    {
+      "assert": "Table 3 2019/20 non-fatal total 65543",
+      "pass": true,
+      "detail": "65543"
+    },
+    {
+      "assert": "Table 3 2020/21 non-fatal total 51229",
+      "pass": true,
+      "detail": "51229"
+    },
+    {
+      "assert": "Table 3 2021/22 non-fatal total 62481",
+      "pass": true,
+      "detail": "62481"
+    },
+    {
+      "assert": "Table 3 2022/23 non-fatal total 61406",
+      "pass": true,
+      "detail": "61406"
+    },
+    {
+      "assert": "Table 3 2023/24 non-fatal total 62410",
+      "pass": true,
+      "detail": "62410"
+    },
+    {
+      "assert": "Table 3 2024/25 non-fatal total 59931",
+      "pass": true,
+      "detail": "59931"
+    },
+    {
+      "assert": "Table 3 2025/26 non-fatal total 58298",
+      "pass": true,
+      "detail": "58298"
+    },
+    {
+      "assert": "Table 3 2025/26 specified 16,929, over-7-day 41,369, rate 203",
+      "pass": true,
+      "detail": "(16929, 41369, 203)"
+    },
+    {
+      "assert": "2011/12 -> 2025/26 non-fatal change -47.62%",
+      "pass": true,
+      "detail": "-47.62"
+    },
+    {
+      "assert": "2014/15 -> 2025/26 non-fatal change -23.21%",
+      "pass": true,
+      "detail": "-23.21"
+    },
+    {
+      "assert": "Table 3 total closes with its reported components in every applicable year",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "assert": "over-3-day column populated through 2011/12, over-7-day from 2012/13",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "Table 3 regulation codes switch at the seven boundaries",
+      "pass": true,
+      "detail": "[('1974', '(a)'), ('1981', '(b)'), ('1986/87', '(c)'), ('1996/97', '(d)'), ('2012/13', '(e)'), ('2013/14', '(f)'), ('2014/15', '(g)')]"
+    },
+    {
+      "assert": "Table 3 industry classification codes switch at h/i/j/k/l boundaries",
+      "pass": true,
+      "detail": "[('1974', '(h)'), ('1981', '(i)'), ('1991/92', '(j)'), ('2001/02', '(k)'), ('2004/05', '(l)')]"
+    },
+    {
+      "assert": "Table 3 employment source codes switch at m/n/o boundaries",
+      "pass": true,
+      "detail": "[('1974', '(m)'), ('1981', '(n)'), ('2004/05', '(o)')]"
+    },
+    {
+      "assert": "Table 3 self-employed series exists from 1981 onwards",
+      "pass": true,
+      "detail": "45"
+    },
+    {
+      "assert": "Background Table A (a) covers 1974-1980",
+      "pass": true,
+      "detail": "[['(a)', '1974-1980', 'Various', \"The figures in the table are sourced from historical publications, and presented to illustrate how these injuries would align with modern industry classifications.  Not all injuries shown were subject to compulsory reporting during the period.  Injuries in agriculture reported and defined under the Agriculture (Safety, Health and Provisions) Act; Injuries in extra"
+    },
+    {
+      "assert": "Background Table A (b) covers 1981-1985",
+      "pass": true,
+      "detail": "[['(b)', '1981-1985', 'Notification of Accidents and Dangerous Occurrences Regulations (NADOR) 1980.', \"Requirement to report Injuries at work to employees and self-employed persons and members of the public injured as a result of someone else's work activity.  For non-fatal injuries, only cases included on a prescribed list of 'major' injuries were reportable.  Statistics presented on a calendar "
+    },
+    {
+      "assert": "Background Table A (c) covers 1986/87-1995/96",
+      "pass": true,
+      "detail": "[['( c)', '1986/87-1995/96', 'Reporting of Injuries, Diseases and Dangerous Occurrence Regulations 1986 (RIDDOR 1985)', \"The list of 'major' injuries introduced under NADOR was extended and the requirement to report injuries resulting in more than 3-days absence from work was introduced.   Statistics are presented on a planning year basis (April-March).  \"]]"
+    },
+    {
+      "assert": "Background Table A (d) covers 1996/97-2011/12",
+      "pass": true,
+      "detail": "[['(d)', '1996/97-2011/12', 'Reporting of Injuries, Diseases and Dangerous Occurrence Regulations 1995 (RIDDOR 1995)', 'RIDDOR 95 introduced the requirement to report fatalities to members of the public (including suicides and trespassers) which were previously reported under railway legislation.  Railway fatalities involving members of the public accounted for, on average, around about three-quar"
+    },
+    {
+      "assert": "Background Table A (e) covers 2012/13",
+      "pass": true,
+      "detail": "[['( e)', '2012/13', 'Reporting of Injuries, Diseases and Dangerous Occurrence Regulations 2012 (RIDDOR 2012)', \"Reporting threshold amended so that only non-fatal injuries with over 7 days absence were reported (previously over 3 day absence injuries were reported).  Reporting of non-fatal 'major' injuries remained unchanged.\"]]"
+    },
+    {
+      "assert": "Background Table A (f) covers 2013/14",
+      "pass": true,
+      "detail": "[['(f)', '2013/14', 'RIDDOR 2012 up until 30 September, RIDDOR 2013 thereafter', 'RIDDOR 2013 was introduced on 1st October 2013.']]"
+    },
+    {
+      "assert": "Background Table A (g) covers 2014/15 - date",
+      "pass": true,
+      "detail": "[['(g)', '2014/15 - date', 'Reporting of Injuries, Diseases and Dangerous Occurrence Regulations 2013 (RIDDOR 2013)', \"The list of non-fatal 'major' injuries was revised and re-named as 'Specified' injuries (many injuries previously categorised as major continue to be categorised as specified, primarily most fractures and amputations).  The introduction of RIDDOR 2013 also removed the requirement "
+    },
+    {
+      "assert": "(e) row states over 7 days threshold",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "(f) row states RIDDOR 2013 introduced 1 October 2013",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "Background Table B (h) mentions 1974",
+      "pass": true,
+      "detail": "[['(h)', '1974-1980', 'Classified according to the regulation reported under', '']]"
+    },
+    {
+      "assert": "Background Table B (i) mentions SIC 1980",
+      "pass": true,
+      "detail": "[['(i)', '1981-1990/91', 'SIC 1980', '']]"
+    },
+    {
+      "assert": "Background Table B (j) mentions SIC 1992",
+      "pass": true,
+      "detail": "[['(j)', '1991/92 - 2000/01', 'SIC 1992', '']]"
+    },
+    {
+      "assert": "Background Table B (l) mentions SIC 2007",
+      "pass": true,
+      "detail": "[['(l)', '2004/05-date', 'SIC 2007', '']]"
+    },
+    {
+      "assert": "Background Table D (n) mentions Workforce Jobs",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "Background Table D (o) mentions Annual Population Survey / APS",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "Note 1 provisional 2025/26",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "Note 2 excludes railway non-fatal injuries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "Note 4 excludes ONR workplaces from 2024/25",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "Note 5 reporting criteria changed over time",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "Note 13 total = major/specified + over-3/7-day",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "Note 15 threshold changed from over 3 to over 7 days",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "Note 16 caution comparing non-fatal injuries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "Note 17 non-fatal rates employees only",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "Note 19 pandemic impacts 2020/21 and 2021/22",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "Note 21 CQC deaths excluded from 2015/16",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

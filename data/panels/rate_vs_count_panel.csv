@@ -1,0 +1,9 @@
+interval_id,start_year,end_year,n_years,fatal_workers_change_pct,fatal_rate_change_pct,fatal_direction,nonfatal_total_change_pct,nonfatal_rate_change_pct,nonfatal_direction
+S01,1974,1980,7,,,no_rate,-24.78,,no_rate
+S02,1981,1985,5,-4.85,-4.76,agree,6.97,8.62,agree
+S03,1986/87,1990/91,5,6.39,0.0,flat_vs_changed,0.56,-5.12,disagree
+S04,1991/92,1995/96,5,-29.89,-26.67,agree,-13.49,-13.29,agree
+S05,1996/97,2000/01,5,1.74,0.0,flat_vs_changed,4.11,-8.62,disagree
+S06,2001/02,2003/04,3,-5.98,-11.11,agree,2.56,1.93,agree
+S07,2004/05,2011/12,8,-23.32,-25.64,agree,-26.89,-27.61,agree
+S10,2014/15,2025/26,12,-11.27,-19.57,agree,-23.21,-30.48,agree

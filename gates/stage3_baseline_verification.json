@@ -1,0 +1,85 @@
+{
+ "candidate": "round-024 candidate 2: HSE RIDHIST 1974-2025/26 measurement audit",
+ "stage": "stage 3 baseline",
+ "generated_at": "2026-12-28",
+ "checks_total": 18,
+ "checks_failed": 0,
+ "all_pass": true,
+ "innovation_doc_sha256": "f35f72fc0fecb8a6adf849f1290b4d3e03c326676db3e6b1f5b98b635600563c",
+ "plan_doc_sha256": "5883ce525cda7a3ae4d5c17c4c87b411e1996d9de11521d2ba0e194049a00742",
+ "manifest_sha256": "77d62093552221a30e9311da52a3cd278ed6ea565ce3134f50604182643fe9cd",
+ "checks": [
+  {
+   "pass": true,
+   "label": "stage3_input_manifest.json exists"
+  },
+  {
+   "pass": true,
+   "label": "input manifest all pass"
+  },
+  {
+   "pass": true,
+   "label": "input manifest 103 checks"
+  },
+  {
+   "pass": true,
+   "label": "input manifest lists 18 panels"
+  },
+  {
+   "pass": true,
+   "label": "input manifest lists 8 stage 1 files"
+  },
+  {
+   "pass": true,
+   "label": "input manifest lists 5 stage 2 docs"
+  },
+  {
+   "pass": true,
+   "label": "results hash recorded"
+  },
+  {
+   "pass": true,
+   "label": "创新性评估.md exists"
+  },
+  {
+   "pass": true,
+   "label": "阶段3 plan exists"
+  },
+  {
+   "pass": true,
+   "label": "innovation element present: 研究空白"
+  },
+  {
+   "pass": true,
+   "label": "innovation element present: 贡献一句话"
+  },
+  {
+   "pass": true,
+   "label": "innovation element present: 最接近3篇"
+  },
+  {
+   "pass": true,
+   "label": "innovation element present: 最笨合理基准"
+  },
+  {
+   "pass": true,
+   "label": "innovation score pattern present"
+  },
+  {
+   "pass": true,
+   "label": "innovation self-score >= 36/40"
+  },
+  {
+   "pass": true,
+   "label": "plan carries Aims & Scope scope mapping"
+  },
+  {
+   "pass": true,
+   "label": "all key innovation numbers present in results_stage2.json"
+  },
+  {
+   "pass": true,
+   "label": "key stage 2 numbers appear in innovation doc"
+  }
+ ]
+}

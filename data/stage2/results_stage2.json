@@ -1,0 +1,2975 @@
+{
+  "meta": {
+    "candidate": "round-024 candidate 2: HSE RIDHIST 1974-2025/26 measurement audit",
+    "stage": "stage 2",
+    "generated_at": "2026-12-28 16:54:25",
+    "script": "build_stage2_ridhist.py",
+    "script_sha256": "ef981cd83cc160fc6bbd86559f6acd445909f8f8d3576980b441ddf07ae54ec4",
+    "workbook_sha256": "39892df118591eca2d9e44d86a4069aead362ff4b894965b0ee18d43ef8389b0",
+    "workbook_bytes": 256597,
+    "lfsinjind_sha256": "261dbaa7fdb7a3f1de924b92835d481ec4e20307e91e4529f22ef5b81a8fd1c2",
+    "lfsinjsum_sha256": "f1803a555f69d85c8c41d8434046940ba093e7afeb6f95da9e37592d8f6d5312",
+    "boundary": "只做官方汇总表的测量审计，不重估真实伤害发生水平，不写政策效果与因果"
+  },
+  "assertions_total": 78,
+  "assertions_failed": 0,
+  "assertions": [
+    {
+      "assertion": "seven sheets in expected order",
+      "pass": true,
+      "detail": "['Contents', 'Guidance', 'Notes', 'Background information', 'Table 1', 'Table 2', 'Table 3']"
+    },
+    {
+      "assertion": "Contents confirms RIDHIST and 19 November 2026",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assertion": "Table 1 covers 52 years 1974 to 2025/26",
+      "pass": true,
+      "detail": "(52, '1974', '2025/26')"
+    },
+    {
+      "assertion": "Table 2 covers 45 years 1981 to 2025/26",
+      "pass": true,
+      "detail": "(45, '1981', '2025/26')"
+    },
+    {
+      "assertion": "Table 3 employee series covers 52 years",
+      "pass": true,
+      "detail": "(52, '1974', '2025/26')"
+    },
+    {
+      "assertion": "Table 3 self-employed series covers 45 years from 1981",
+      "pass": true,
+      "detail": "(45, '1981')"
+    },
+    {
+      "assertion": "Table 1 and Table 3 share the same 52-year order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assertion": "Table 1 and Table 3 regulation, SIC and denominator codes match every year",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "assertion": "Table 1/3 code triple yields 10 maximal comparability intervals",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "assertion": "Table 1/3 intervals cover all 52 years",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assertion": "Table 2 regulation and SIC codes yield 8 maximal comparability intervals",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "assertion": "Table 2 intervals cover all 45 years",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assertion": "Table 1 1981 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(495, 441, 54)"
+    },
+    {
+      "assertion": "Table 1 1982 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(520, 472, 48)"
+    },
+    {
+      "assertion": "Table 1 1983 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(513, 448, 65)"
+    },
+    {
+      "assertion": "Table 1 1984 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(498, 438, 60)"
+    },
+    {
+      "assertion": "Table 1 1985 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(471, 400, 71)"
+    },
+    {
+      "assertion": "Table 1 1986/87 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(407, 355, 52)"
+    },
+    {
+      "assertion": "Table 1 1987/88 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(445, 361, 84)"
+    },
+    {
+      "assertion": "Table 1 1988/89 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(609, 529, 80)"
+    },
+    {
+      "assertion": "Table 1 1989/90 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(475, 370, 105)"
+    },
+    {
+      "assertion": "Table 1 1990/91 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(433, 346, 87)"
+    },
+    {
+      "assertion": "Table 1 1991/92 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(368, 297, 71)"
+    },
+    {
+      "assertion": "Table 1 1992/93 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(339, 276, 63)"
+    },
+    {
+      "assertion": "Table 1 1993/94 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(296, 245, 51)"
+    },
+    {
+      "assertion": "Table 1 1994/95 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(272, 191, 81)"
+    },
+    {
+      "assertion": "Table 1 1995/96 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(258, 209, 49)"
+    },
+    {
+      "assertion": "Table 1 1996/97 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(287, 207, 80)"
+    },
+    {
+      "assertion": "Table 1 1997/98 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(274, 212, 62)"
+    },
+    {
+      "assertion": "Table 1 1998/99 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(253, 188, 65)"
+    },
+    {
+      "assertion": "Table 1 1999/00 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(220, 162, 58)"
+    },
+    {
+      "assertion": "Table 1 2000/01 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(292, 213, 79)"
+    },
+    {
+      "assertion": "Table 1 2001/02 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(251, 206, 45)"
+    },
+    {
+      "assertion": "Table 1 2002/03 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(227, 183, 44)"
+    },
+    {
+      "assertion": "Table 1 2003/04 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(236, 168, 68)"
+    },
+    {
+      "assertion": "Table 1 2004/05 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(223, 172, 51)"
+    },
+    {
+      "assertion": "Table 1 2005/06 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(217, 164, 53)"
+    },
+    {
+      "assertion": "Table 1 2006/07 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(247, 191, 56)"
+    },
+    {
+      "assertion": "Table 1 2007/08 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(233, 178, 55)"
+    },
+    {
+      "assertion": "Table 1 2008/09 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(179, 127, 52)"
+    },
+    {
+      "assertion": "Table 1 2009/10 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(147, 104, 43)"
+    },
+    {
+      "assertion": "Table 1 2010/11 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(175, 122, 53)"
+    },
+    {
+      "assertion": "Table 1 2011/12 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(171, 114, 57)"
+    },
+    {
+      "assertion": "Table 1 2012/13 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(150, 99, 51)"
+    },
+    {
+      "assertion": "Table 1 2013/14 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(136, 92, 44)"
+    },
+    {
+      "assertion": "Table 1 2014/15 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(142, 97, 45)"
+    },
+    {
+      "assertion": "Table 1 2015/16 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(147, 108, 39)"
+    },
+    {
+      "assertion": "Table 1 2016/17 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(135, 99, 36)"
+    },
+    {
+      "assertion": "Table 1 2017/18 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(141, 97, 44)"
+    },
+    {
+      "assertion": "Table 1 2018/19 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(149, 106, 43)"
+    },
+    {
+      "assertion": "Table 1 2019/20 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(113, 77, 36)"
+    },
+    {
+      "assertion": "Table 1 2020/21 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(145, 89, 56)"
+    },
+    {
+      "assertion": "Table 1 2021/22 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(123, 83, 40)"
+    },
+    {
+      "assertion": "Table 1 2022/23 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(136, 92, 44)"
+    },
+    {
+      "assertion": "Table 1 2023/24 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(138, 88, 50)"
+    },
+    {
+      "assertion": "Table 1 2024/25 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(128, 79, 49)"
+    },
+    {
+      "assertion": "Table 1 2025/26 workers = employees + self-employed",
+      "pass": true,
+      "detail": "(126, 86, 40)"
+    },
+    {
+      "assertion": "all industry closure checks pass (Table 1 employee and worker, Table 2, Table 3 employee and self-employed)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assertion": "Table 3 total closes with its components in every applicable year",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "assertion": "break episode panel has 15 episodes",
+      "pass": true,
+      "detail": "15"
+    },
+    {
+      "assertion": "shift-share identity Table3 2004/05->2011/12 closes within rounding",
+      "pass": true,
+      "detail": "0.0"
+    },
+    {
+      "assertion": "shift-share identity Table3 2014/15->2025/26 closes within rounding",
+      "pass": true,
+      "detail": "0.0"
+    },
+    {
+      "assertion": "shift-share identity Table1 2004/05->2011/12 closes within rounding",
+      "pass": true,
+      "detail": "2.7755575615628914e-17"
+    },
+    {
+      "assertion": "shift-share identity Table1 2014/15->2025/26 closes within rounding",
+      "pass": true,
+      "detail": "0.0"
+    },
+    {
+      "assertion": "LFS summary workbooks parsed (all 26, over-3-day 26, over-7-day 23 years)",
+      "pass": true,
+      "detail": "(26, 26, 23)"
+    },
+    {
+      "assertion": "LFS over-7-day / over-3-day ratio lies in (0,1) for 23 years",
+      "pass": true,
+      "detail": "23"
+    },
+    {
+      "assertion": "LFS industry workbook has 21 SIC sections plus the All row at Section level",
+      "pass": true,
+      "detail": "(22, 22)"
+    },
+    {
+      "assertion": "2011/12 Table 3 closes as major + over-3-day",
+      "pass": true,
+      "detail": "(22094, 89205, 111299)"
+    },
+    {
+      "assertion": "rate-vs-count panel has 7 rate-comparable intervals and 1 no-rate interval",
+      "pass": true,
+      "detail": "{'intervals_with_both_rates': 8, 'fatal_agree': 5, 'fatal_disagree': 0, 'fatal_flat': 2, 'fatal_no_rate': 1, 'nonfatal_agree': 5, 'nonfatal_disagree': 2, 'nonfatal_flat': 0, 'nonfatal_no_rate': 1, 'agree_from_2004_05_onward': {'fatal': ['S07', 'S10'], 'nonfatal': ['S07', 'S10']}}"
+    },
+    {
+      "assertion": "endpoint smoothing computed",
+      "pass": true,
+      "detail": "29"
+    },
+    {
+      "assertion": "railway-era public deaths are concentrated in services (service share > 90%)",
+      "pass": true,
+      "detail": "{'service_share_1981_1995_pct': 72.1, 'service_share_1996_2013_pct': 96.1, 'service_share_2014_2025_pct': 87.9, 'non_service_public_1996_97': 16, 'non_service_public_2013_14': 10, 'non_service_public_2014_15': 16, 'non_service_public_2025_26': 13, 'non_service_change_1996_2013_pct': -37.5, 'non_serv"
+    },
+    {
+      "assertion": "Table 1 fatal workers 2014/15-2024/25 sum = 1,497",
+      "pass": true,
+      "detail": "1497"
+    },
+    {
+      "assertion": "Table 1 1974 employees 651 and 2025/26 workers 126",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assertion": "Table 2 1981 = 71 and 2025/26 = 104",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assertion": "Table 3 2011/12 = 111,299 and 2025/26 = 58,298",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assertion": "Table 3 2014/15 to 2025/26 change -23.21%",
+      "pass": true,
+      "detail": "-23.21"
+    },
+    {
+      "assertion": "Table 3 2011/12 to 2012/13 change -28.87%",
+      "pass": true,
+      "detail": "-28.87"
+    },
+    {
+      "assertion": "regulation (7), SIC (5) and denominator (3) periods match Background Table A/B/D",
+      "pass": true,
+      "detail": "(7, 5, 3)"
+    }
+  ],
+  "coverage": {
+    "table1_years": 52,
+    "table1_start": "1974",
+    "table1_end": "2025/26",
+    "table2_years": 45,
+    "table2_start": "1981",
+    "table2_end": "2025/26",
+    "table3_years": 52,
+    "table3_start": "1974",
+    "table3_end": "2025/26",
+    "table3_self_employed_years": 45,
+    "table3_self_employed_start": "1981",
+    "version_flags": {
+      "2024/25": "r",
+      "2025/26": "p"
+    },
+    "regulation_periods": [
+      {
+        "start": "1974",
+        "end": "1980",
+        "code": "(a)"
+      },
+      {
+        "start": "1981",
+        "end": "1985",
+        "code": "(b)"
+      },
+      {
+        "start": "1986/87",
+        "end": "1995/96",
+        "code": "(c)"
+      },
+      {
+        "start": "1996/97",
+        "end": "2011/12",
+        "code": "(d)"
+      },
+      {
+        "start": "2012/13",
+        "end": "2012/13",
+        "code": "(e)"
+      },
+      {
+        "start": "2013/14",
+        "end": "2013/14",
+        "code": "(f)"
+      },
+      {
+        "start": "2014/15",
+        "end": "2025/26",
+        "code": "(g)"
+      }
+    ],
+    "sic_periods": [
+      {
+        "start": "1974",
+        "end": "1980",
+        "code": "(h)"
+      },
+      {
+        "start": "1981",
+        "end": "1990/91",
+        "code": "(i)"
+      },
+      {
+        "start": "1991/92",
+        "end": "2000/01",
+        "code": "(j)"
+      },
+      {
+        "start": "2001/02",
+        "end": "2003/04",
+        "code": "(k)"
+      },
+      {
+        "start": "2004/05",
+        "end": "2025/26",
+        "code": "(l)"
+      }
+    ],
+    "denom_periods": [
+      {
+        "start": "1974",
+        "end": "1980",
+        "code": "(m)"
+      },
+      {
+        "start": "1981",
+        "end": "2003/04",
+        "code": "(n)"
+      },
+      {
+        "start": "2004/05",
+        "end": "2025/26",
+        "code": "(o)"
+      }
+    ]
+  },
+  "headline": {
+    "table1_fatal_workers_1974": null,
+    "table1_fatal_employees_1974": 651,
+    "table1_fatal_workers_1981": 495,
+    "table1_fatal_workers_2014_15": 142,
+    "table1_fatal_workers_2025_26": 126,
+    "table1_fatal_rate_2025_26": 0.37,
+    "table1_fatal_workers_2014_2024_sum": 1497,
+    "table1_change_employees_1974_2025_26_pct": -86.79,
+    "table1_change_workers_1981_2025_26_pct": -74.55,
+    "table1_change_workers_2014_2024_pct": -9.86,
+    "table1_change_rate_1981_2025_26_pct": -82.38,
+    "table2_public_1981": 71,
+    "table2_public_2025_26": 104,
+    "table2_public_change_1981_2025_26_pct": 46.48,
+    "table2_public_1995_96": 86,
+    "table2_public_1996_97": 367,
+    "table2_public_2013_14": 291,
+    "table2_public_2014_15": 127,
+    "table2_public_change_1995_1996_pct": 326.74,
+    "table2_public_change_2013_2014_pct": -56.36,
+    "table2_public_change_2014_2025_pct": -18.11,
+    "table3_nonfatal_1974": 336722,
+    "table3_nonfatal_1981": 12316,
+    "table3_nonfatal_1985": 13175,
+    "table3_nonfatal_1986_87": 179706,
+    "table3_nonfatal_1995_96": 147150,
+    "table3_nonfatal_1996_97": 155250,
+    "table3_nonfatal_2011_12": 111299,
+    "table3_nonfatal_2012_13": 79166,
+    "table3_nonfatal_2014_15": 75919,
+    "table3_nonfatal_2023_24": 62410,
+    "table3_nonfatal_2024_25": 59931,
+    "table3_nonfatal_2025_26": 58298,
+    "table3_rate_2025_26": 203,
+    "table3_change_1985_1986_pct": 1263.99,
+    "table3_change_1995_1996_pct": 5.5,
+    "table3_change_major_1995_1996_pct": 68.78,
+    "table3_change_2011_2012_pct": -28.87,
+    "table3_change_major_2011_2012_pct": -9.89,
+    "table3_change_2013_2014_pct": -2.1,
+    "table3_change_2014_2025_pct": -23.21,
+    "table3_change_2014_2023_pct": -17.79,
+    "table3_change_1980_1981_pct": -95.14,
+    "table3_self_employed_2025_26": 1746
+  },
+  "closure": {
+    "row_count": 246,
+    "all_pass": true,
+    "table1_worker_sum_missing_1": "Table 1 includes a Missing Industry row from 2012/13; its value is 0 in every year except 2025/26 where it is 1 (self-employed)",
+    "table3_component_closure": {
+      "years_checked": 45,
+      "failures": 0
+    }
+  },
+  "intervals": {
+    "table1_table3": [
+      {
+        "interval_id": "S01",
+        "start": "1974",
+        "end": "1980",
+        "n_years": 7,
+        "code": [
+          "(a)",
+          "(h)",
+          "(m)"
+        ],
+        "applies_to": "Table1_Table3",
+        "years": [
+          "1974",
+          "1975",
+          "1976",
+          "1977",
+          "1978",
+          "1979",
+          "1980"
+        ]
+      },
+      {
+        "interval_id": "S02",
+        "start": "1981",
+        "end": "1985",
+        "n_years": 5,
+        "code": [
+          "(b)",
+          "(i)",
+          "(n)"
+        ],
+        "applies_to": "Table1_Table3",
+        "years": [
+          "1981",
+          "1982",
+          "1983",
+          "1984",
+          "1985"
+        ]
+      },
+      {
+        "interval_id": "S03",
+        "start": "1986/87",
+        "end": "1990/91",
+        "n_years": 5,
+        "code": [
+          "(c)",
+          "(i)",
+          "(n)"
+        ],
+        "applies_to": "Table1_Table3",
+        "years": [
+          "1986/87",
+          "1987/88",
+          "1988/89",
+          "1989/90",
+          "1990/91"
+        ]
+      },
+      {
+        "interval_id": "S04",
+        "start": "1991/92",
+        "end": "1995/96",
+        "n_years": 5,
+        "code": [
+          "(c)",
+          "(j)",
+          "(n)"
+        ],
+        "applies_to": "Table1_Table3",
+        "years": [
+          "1991/92",
+          "1992/93",
+          "1993/94",
+          "1994/95",
+          "1995/96"
+        ]
+      },
+      {
+        "interval_id": "S05",
+        "start": "1996/97",
+        "end": "2000/01",
+        "n_years": 5,
+        "code": [
+          "(d)",
+          "(j)",
+          "(n)"
+        ],
+        "applies_to": "Table1_Table3",
+        "years": [
+          "1996/97",
+          "1997/98",
+          "1998/99",
+          "1999/00",
+          "2000/01"
+        ]
+      },
+      {
+        "interval_id": "S06",
+        "start": "2001/02",
+        "end": "2003/04",
+        "n_years": 3,
+        "code": [
+          "(d)",
+          "(k)",
+          "(n)"
+        ],
+        "applies_to": "Table1_Table3",
+        "years": [
+          "2001/02",
+          "2002/03",
+          "2003/04"
+        ]
+      },
+      {
+        "interval_id": "S07",
+        "start": "2004/05",
+        "end": "2011/12",
+        "n_years": 8,
+        "code": [
+          "(d)",
+          "(l)",
+          "(o)"
+        ],
+        "applies_to": "Table1_Table3",
+        "years": [
+          "2004/05",
+          "2005/06",
+          "2006/07",
+          "2007/08",
+          "2008/09",
+          "2009/10",
+          "2010/11",
+          "2011/12"
+        ]
+      },
+      {
+        "interval_id": "S08",
+        "start": "2012/13",
+        "end": "2012/13",
+        "n_years": 1,
+        "code": [
+          "(e)",
+          "(l)",
+          "(o)"
+        ],
+        "applies_to": "Table1_Table3",
+        "years": [
+          "2012/13"
+        ]
+      },
+      {
+        "interval_id": "S09",
+        "start": "2013/14",
+        "end": "2013/14",
+        "n_years": 1,
+        "code": [
+          "(f)",
+          "(l)",
+          "(o)"
+        ],
+        "applies_to": "Table1_Table3",
+        "years": [
+          "2013/14"
+        ]
+      },
+      {
+        "interval_id": "S10",
+        "start": "2014/15",
+        "end": "2025/26",
+        "n_years": 12,
+        "code": [
+          "(g)",
+          "(l)",
+          "(o)"
+        ],
+        "applies_to": "Table1_Table3",
+        "years": [
+          "2014/15",
+          "2015/16",
+          "2016/17",
+          "2017/18",
+          "2018/19",
+          "2019/20",
+          "2020/21",
+          "2021/22",
+          "2022/23",
+          "2023/24",
+          "2024/25",
+          "2025/26"
+        ]
+      }
+    ],
+    "table2": [
+      {
+        "interval_id": "T2-01",
+        "start": "1981",
+        "end": "1985",
+        "n_years": 5,
+        "code": [
+          "(b)",
+          "(i)"
+        ],
+        "applies_to": "Table2",
+        "years": [
+          "1981",
+          "1982",
+          "1983",
+          "1984",
+          "1985"
+        ]
+      },
+      {
+        "interval_id": "T2-02",
+        "start": "1986/87",
+        "end": "1990/91",
+        "n_years": 5,
+        "code": [
+          "(c)",
+          "(i)"
+        ],
+        "applies_to": "Table2",
+        "years": [
+          "1986/87",
+          "1987/88",
+          "1988/89",
+          "1989/90",
+          "1990/91"
+        ]
+      },
+      {
+        "interval_id": "T2-03",
+        "start": "1991/92",
+        "end": "1995/96",
+        "n_years": 5,
+        "code": [
+          "(c)",
+          "(j)"
+        ],
+        "applies_to": "Table2",
+        "years": [
+          "1991/92",
+          "1992/93",
+          "1993/94",
+          "1994/95",
+          "1995/96"
+        ]
+      },
+      {
+        "interval_id": "T2-04",
+        "start": "1996/97",
+        "end": "2000/01",
+        "n_years": 5,
+        "code": [
+          "(d)",
+          "(j)"
+        ],
+        "applies_to": "Table2",
+        "years": [
+          "1996/97",
+          "1997/98",
+          "1998/99",
+          "1999/00",
+          "2000/01"
+        ]
+      },
+      {
+        "interval_id": "T2-05",
+        "start": "2001/02",
+        "end": "2011/12",
+        "n_years": 11,
+        "code": [
+          "(d)",
+          "(l)"
+        ],
+        "applies_to": "Table2",
+        "years": [
+          "2001/02",
+          "2002/03",
+          "2003/04",
+          "2004/05",
+          "2005/06",
+          "2006/07",
+          "2007/08",
+          "2008/09",
+          "2009/10",
+          "2010/11",
+          "2011/12"
+        ]
+      },
+      {
+        "interval_id": "T2-06",
+        "start": "2012/13",
+        "end": "2012/13",
+        "n_years": 1,
+        "code": [
+          "(e)",
+          "(l)"
+        ],
+        "applies_to": "Table2",
+        "years": [
+          "2012/13"
+        ]
+      },
+      {
+        "interval_id": "T2-07",
+        "start": "2013/14",
+        "end": "2013/14",
+        "n_years": 1,
+        "code": [
+          "(f)",
+          "(l)"
+        ],
+        "applies_to": "Table2",
+        "years": [
+          "2013/14"
+        ]
+      },
+      {
+        "interval_id": "T2-08",
+        "start": "2014/15",
+        "end": "2025/26",
+        "n_years": 12,
+        "code": [
+          "(g)",
+          "(l)"
+        ],
+        "applies_to": "Table2",
+        "years": [
+          "2014/15",
+          "2015/16",
+          "2016/17",
+          "2017/18",
+          "2018/19",
+          "2019/20",
+          "2020/21",
+          "2021/22",
+          "2022/23",
+          "2023/24",
+          "2024/25",
+          "2025/26"
+        ]
+      }
+    ]
+  },
+  "break_episodes": [
+    {
+      "episode_year": "1981",
+      "year_from": "1980",
+      "dimensions_changed": "regulation→SIC→denominator",
+      "code_transition": "(a)(h)(m)→(b)(i)(n)",
+      "break_class": "definition_plus_classification_plus_denominator",
+      "documented_basis": "Background Table A (a)→(b) NADOR 1980 实施，1981 至 1985 仅报告规定清单内 major injuries，日历年度，Background Table B (h)→(i) 改 SIC 1980，Table D (m)→(n) 起有率（Workforce Jobs 分母）",
+      "fatal_workers_pct_change": null,
+      "public_total_pct_change": "",
+      "nonfatal_total_pct_change": -95.14,
+      "nonfatal_major_pct_change": null,
+      "nonfatal_over3_or_over7_pct_change": null,
+      "nonfatal_rate_total_pct_change": null,
+      "to_year_version_flag": ""
+    },
+    {
+      "episode_year": "1986/87",
+      "year_from": "1985",
+      "dimensions_changed": "regulation",
+      "code_transition": "(b)(i)(n)→(c)(i)(n)",
+      "break_class": "definition_change_major",
+      "documented_basis": "Background Table A (b)→(c) RIDDOR 1985 实施，改为计划年度，新增 over-3-day 报告要求并扩展 major 清单",
+      "fatal_workers_pct_change": -13.59,
+      "public_total_pct_change": -42.14,
+      "nonfatal_total_pct_change": 1263.99,
+      "nonfatal_major_pct_change": 57.08,
+      "nonfatal_over3_or_over7_pct_change": null,
+      "nonfatal_rate_total_pct_change": 1265.08,
+      "to_year_version_flag": ""
+    },
+    {
+      "episode_year": "1991/92",
+      "year_from": "1990/91",
+      "dimensions_changed": "SIC",
+      "code_transition": "(c)(i)(n)→(c)(j)(n)",
+      "break_class": "classification_only",
+      "documented_basis": "Background Table B (i)→(j) 行业分类由 SIC 1980 改为 SIC 1992",
+      "fatal_workers_pct_change": -15.01,
+      "public_total_pct_change": -24.46,
+      "nonfatal_total_pct_change": -5.87,
+      "nonfatal_major_pct_change": -11.56,
+      "nonfatal_over3_or_over7_pct_change": -5.16,
+      "nonfatal_rate_total_pct_change": -3.19,
+      "to_year_version_flag": ""
+    },
+    {
+      "episode_year": "1996/97",
+      "year_from": "1995/96",
+      "dimensions_changed": "regulation",
+      "code_transition": "(c)(j)(n)→(d)(j)(n)",
+      "break_class": "definition_plus_public_scope_change",
+      "documented_basis": "Background Table A (c)→(d) RIDDOR 1995 实施，major 清单调整，公众表自 1996/97 起纳入铁路公众死亡（含自杀与擅入）",
+      "fatal_workers_pct_change": 11.24,
+      "public_total_pct_change": 326.74,
+      "nonfatal_total_pct_change": 5.5,
+      "nonfatal_major_pct_change": 68.78,
+      "nonfatal_over3_or_over7_pct_change": -2.52,
+      "nonfatal_rate_total_pct_change": 3.36,
+      "to_year_version_flag": ""
+    },
+    {
+      "episode_year": "2001/02",
+      "year_from": "2000/01",
+      "dimensions_changed": "SIC",
+      "code_transition": "(d)(j)(n)→(d)(k)(n)",
+      "break_class": "classification_only",
+      "documented_basis": "Background Table B (j)→(k) 2001/02 至 2003/04 数字按 SIC 2007、率按 SIC 1992（混合分类）",
+      "fatal_workers_pct_change": -14.04,
+      "public_total_pct_change": -11.49,
+      "nonfatal_total_pct_change": -2.45,
+      "nonfatal_major_pct_change": 1.77,
+      "nonfatal_over3_or_over7_pct_change": -3.32,
+      "nonfatal_rate_total_pct_change": -4.02,
+      "to_year_version_flag": ""
+    },
+    {
+      "episode_year": "2004/05",
+      "year_from": "2003/04",
+      "dimensions_changed": "SIC→denominator",
+      "code_transition": "(d)(k)(n)→(d)(l)(o)",
+      "break_class": "classification_plus_denominator",
+      "documented_basis": "Background Table B (k)→(l) 数字与率统一 SIC 2007，Table D (n)→(o) 率的分母由 Workforce Jobs 改为 APS",
+      "fatal_workers_pct_change": -5.51,
+      "public_total_pct_change": -1.07,
+      "nonfatal_total_pct_change": -5.86,
+      "nonfatal_major_pct_change": -0.78,
+      "nonfatal_over3_or_over7_pct_change": -7.05,
+      "nonfatal_rate_total_pct_change": -3.32,
+      "to_year_version_flag": ""
+    },
+    {
+      "episode_year": "2012/13",
+      "year_from": "2011/12",
+      "dimensions_changed": "regulation",
+      "code_transition": "(d)(l)(o)→(e)(l)(o)",
+      "break_class": "definition_change_multi_rule",
+      "documented_basis": "Background Table A (d)→(e) RIDDOR 2012 实施，阈值由 over 3 days 改为 over 7 days，Note 2 与 Note 3 指 2012/13 起非致命剔除铁路与海上",
+      "fatal_workers_pct_change": -12.28,
+      "public_total_pct_change": -2.58,
+      "nonfatal_total_pct_change": -28.87,
+      "nonfatal_major_pct_change": -9.89,
+      "nonfatal_over3_or_over7_pct_change": -33.57,
+      "nonfatal_rate_total_pct_change": -29.12,
+      "to_year_version_flag": ""
+    },
+    {
+      "episode_year": "2013/14",
+      "year_from": "2012/13",
+      "dimensions_changed": "regulation",
+      "code_transition": "(e)(l)(o)→(f)(l)(o)",
+      "break_class": "mixed_regulation_year",
+      "documented_basis": "Background Table A (f) 混合年，2013 年 4 月至 9 月按 RIDDOR 2012、10 月 1 日起按 RIDDOR 2013",
+      "fatal_workers_pct_change": -9.33,
+      "public_total_pct_change": -29.88,
+      "nonfatal_total_pct_change": -2.05,
+      "nonfatal_major_pct_change": -5.46,
+      "nonfatal_over3_or_over7_pct_change": -0.9,
+      "nonfatal_rate_total_pct_change": -3.5,
+      "to_year_version_flag": ""
+    },
+    {
+      "episode_year": "2014/15",
+      "year_from": "2013/14",
+      "dimensions_changed": "regulation",
+      "code_transition": "(f)(l)(o)→(g)(l)(o)",
+      "break_class": "definition_change_plus_public_scope_change",
+      "documented_basis": "Background Table A (f)→(g) RIDDOR 2013 首个完整年，major 改名 specified 并修订清单，同时取消铁路系统自杀报告要求",
+      "fatal_workers_pct_change": 4.41,
+      "public_total_pct_change": -56.36,
+      "nonfatal_total_pct_change": -2.1,
+      "nonfatal_major_pct_change": -4.12,
+      "nonfatal_over3_or_over7_pct_change": -1.45,
+      "nonfatal_rate_total_pct_change": -3.63,
+      "to_year_version_flag": ""
+    },
+    {
+      "episode_year": "2015/16",
+      "year_from": "2014/15",
+      "dimensions_changed": "within-code_documented_scope_change",
+      "code_transition": "(g)(l)(o)→(g)(l)(o)",
+      "break_class": "documented_scope_exclusion",
+      "documented_basis": "Note 21 与 Note c 指 2015/16 起公众表剔除英格兰 CQC 登记场所患者与服务对象死亡",
+      "fatal_workers_pct_change": 3.52,
+      "public_total_pct_change": -5.51,
+      "nonfatal_total_pct_change": -5.12,
+      "nonfatal_major_pct_change": -0.65,
+      "nonfatal_over3_or_over7_pct_change": -6.52,
+      "nonfatal_rate_total_pct_change": -6.85,
+      "to_year_version_flag": ""
+    },
+    {
+      "episode_year": "2019/20",
+      "year_from": "2018/19",
+      "dimensions_changed": "within-code_note",
+      "code_transition": "(g)(l)(o)→(g)(l)(o)",
+      "break_class": "pandemic_shock",
+      "documented_basis": "Note 19 指 2019/20 主要位于疫情前但 2020 年初扰动可能构成变化因素",
+      "fatal_workers_pct_change": -24.16,
+      "public_total_pct_change": -3.64,
+      "nonfatal_total_pct_change": -5.43,
+      "nonfatal_major_pct_change": -3.15,
+      "nonfatal_over3_or_over7_pct_change": -6.22,
+      "nonfatal_rate_total_pct_change": -6.3,
+      "to_year_version_flag": ""
+    },
+    {
+      "episode_year": "2020/21",
+      "year_from": "2019/20",
+      "dimensions_changed": "within-code_note",
+      "code_transition": "(g)(l)(o)→(g)(l)(o)",
+      "break_class": "pandemic_shock",
+      "documented_basis": "Note 19 与 Note 20 指 2020/21 受疫情影响最大，率的分母包含暂时离岗者",
+      "fatal_workers_pct_change": 28.32,
+      "public_total_pct_change": -40.57,
+      "nonfatal_total_pct_change": -21.84,
+      "nonfatal_major_pct_change": -18.26,
+      "nonfatal_over3_or_over7_pct_change": -23.12,
+      "nonfatal_rate_total_pct_change": -22.27,
+      "to_year_version_flag": ""
+    },
+    {
+      "episode_year": "2021/22",
+      "year_from": "2020/21",
+      "dimensions_changed": "within-code_note",
+      "code_transition": "(g)(l)(o)→(g)(l)(o)",
+      "break_class": "pandemic_shock",
+      "documented_basis": "Note 19 与 Note 20 指 2021/22 受疫情影响程度低于 2020/21",
+      "fatal_workers_pct_change": -15.17,
+      "public_total_pct_change": 39.68,
+      "nonfatal_total_pct_change": 21.96,
+      "nonfatal_major_pct_change": 22.92,
+      "nonfatal_over3_or_over7_pct_change": 21.6,
+      "nonfatal_rate_total_pct_change": 21.62,
+      "to_year_version_flag": ""
+    },
+    {
+      "episode_year": "2024/25",
+      "year_from": "2023/24",
+      "dimensions_changed": "within-code_documented_scope_change",
+      "code_transition": "(g)(l)(o)→(g)(l)(o)",
+      "break_class": "documented_scope_exclusion_plus_revision",
+      "documented_basis": "Note 1 指 2024/25 为修订值 r，Note 4 指 2024/25 起排除 ONR 监管场所雇员非致命伤害（此前各年少于 100 例）",
+      "fatal_workers_pct_change": -7.25,
+      "public_total_pct_change": 11.63,
+      "nonfatal_total_pct_change": -3.97,
+      "nonfatal_major_pct_change": 1.41,
+      "nonfatal_over3_or_over7_pct_change": -6.13,
+      "nonfatal_rate_total_pct_change": -4.09,
+      "to_year_version_flag": "r"
+    },
+    {
+      "episode_year": "2025/26",
+      "year_from": "2024/25",
+      "dimensions_changed": "within-code_note",
+      "code_transition": "(g)(l)(o)→(g)(l)(o)",
+      "break_class": "provisional_year",
+      "documented_basis": "Note 1 指 2025/26 为临时值 p，2027 年定稿",
+      "fatal_workers_pct_change": -1.56,
+      "public_total_pct_change": 8.33,
+      "nonfatal_total_pct_change": -2.72,
+      "nonfatal_major_pct_change": -6.63,
+      "nonfatal_over3_or_over7_pct_change": -1.03,
+      "nonfatal_rate_total_pct_change": -3.79,
+      "to_year_version_flag": "p"
+    }
+  ],
+  "shift_share": [
+    {
+      "table": "Table3",
+      "start_year": "2004/05",
+      "end_year": "2011/12",
+      "derived_employment_start": 24779444,
+      "derived_employment_end": 25001318,
+      "derived_rate_start": 614.34,
+      "derived_rate_end": 445.17,
+      "published_rate_start": 612,
+      "published_rate_end": 443,
+      "derived_minus_published_start_pct": 0.38,
+      "derived_minus_published_end_pct": 0.49,
+      "delta_rate_derived": -169.17,
+      "published_rate_change_pct": -27.61,
+      "within_rate_component": -159.48,
+      "between_composition_component": -13.45,
+      "interaction_component": 3.76,
+      "within_share_of_delta_pct": 94.27,
+      "between_share_of_delta_pct": 7.95,
+      "count_change_total": -40931,
+      "industry_count_share_of_change": {
+        "agriculture_forestry_fishing": 0.09,
+        "mining_quarrying": 1.22,
+        "manufacturing": 33.45,
+        "construction": 10.48,
+        "gas_electricity_water": -1.92,
+        "service_industries": 56.67
+      },
+      "window_id": "W1"
+    },
+    {
+      "table": "Table3",
+      "start_year": "2014/15",
+      "end_year": "2025/26",
+      "derived_employment_start": 25813513,
+      "derived_employment_end": 28600297,
+      "derived_rate_start": 294.11,
+      "derived_rate_end": 203.84,
+      "published_rate_start": 292,
+      "published_rate_end": 203,
+      "derived_minus_published_start_pct": 0.72,
+      "derived_minus_published_end_pct": 0.41,
+      "delta_rate_derived": -90.27,
+      "published_rate_change_pct": -30.48,
+      "within_rate_component": -84.74,
+      "between_composition_component": -6.52,
+      "interaction_component": 0.99,
+      "within_share_of_delta_pct": 93.88,
+      "between_share_of_delta_pct": 7.23,
+      "count_change_total": -17621,
+      "industry_count_share_of_change": {
+        "agriculture_forestry_fishing": 1.17,
+        "mining_quarrying": 0.7,
+        "manufacturing": 25.62,
+        "construction": 8.39,
+        "gas_electricity_water": 2.89,
+        "service_industries": 61.22
+      },
+      "window_id": "W2"
+    },
+    {
+      "table": "Table1",
+      "start_year": "2004/05",
+      "end_year": "2011/12",
+      "derived_employment_start": 28825102,
+      "derived_employment_end": 29121151,
+      "derived_rate_start": 0.77,
+      "derived_rate_end": 0.59,
+      "published_rate_start": 0.78,
+      "published_rate_end": 0.58,
+      "derived_minus_published_start_pct": -0.82,
+      "derived_minus_published_end_pct": 1.24,
+      "delta_rate_derived": -0.19,
+      "published_rate_change_pct": -25.64,
+      "within_rate_component": -0.17,
+      "between_composition_component": -0.01,
+      "interaction_component": -0.01,
+      "within_share_of_delta_pct": 90.12,
+      "between_share_of_delta_pct": 6.46,
+      "count_change_total": -52,
+      "industry_count_share_of_change": {
+        "agriculture_forestry_fishing": 3.85,
+        "mining_quarrying": -15.38,
+        "manufacturing": 21.15,
+        "construction": 40.38,
+        "gas_electricity_water": 11.54,
+        "service_industries": 38.46
+      },
+      "window_id": "W3"
+    },
+    {
+      "table": "Table1",
+      "start_year": "2014/15",
+      "end_year": "2025/26",
+      "derived_employment_start": 30940398,
+      "derived_employment_end": 33757001,
+      "derived_rate_start": 0.46,
+      "derived_rate_end": 0.37,
+      "published_rate_start": 0.46,
+      "published_rate_end": 0.37,
+      "derived_minus_published_start_pct": -0.23,
+      "derived_minus_published_end_pct": 0.08,
+      "delta_rate_derived": -0.09,
+      "published_rate_change_pct": -19.57,
+      "within_rate_component": -0.04,
+      "between_composition_component": -0.05,
+      "interaction_component": 0.0,
+      "within_share_of_delta_pct": 44.5,
+      "between_share_of_delta_pct": 58.68,
+      "count_change_total": -16,
+      "industry_count_share_of_change": {
+        "agriculture_forestry_fishing": 62.5,
+        "mining_quarrying": -6.25,
+        "manufacturing": -0.0,
+        "construction": 62.5,
+        "gas_electricity_water": -6.25,
+        "service_industries": -6.25
+      },
+      "window_id": "W4"
+    }
+  ],
+  "counterfactual": {
+    "threshold_2012_13": {
+      "observed_change_pct": -28.87,
+      "major_change_pct": -9.89,
+      "over_component_change_pct": -33.57,
+      "lfs_ratio_source": [
+        [
+          "2003/04",
+          0.7452054794520548
+        ],
+        [
+          "2004/05",
+          0.746268656716418
+        ],
+        [
+          "2005/06",
+          0.7278688524590164
+        ],
+        [
+          "2006/07",
+          0.7340425531914894
+        ],
+        [
+          "2007/08",
+          0.7290969899665551
+        ],
+        [
+          "2008/09",
+          0.708502024291498
+        ],
+        [
+          "2009/10",
+          0.7124463519313304
+        ],
+        [
+          "2010/11",
+          0.7512437810945274
+        ],
+        [
+          "2011/12",
+          0.7383177570093458
+        ],
+        [
+          "2012/13",
+          0.7586206896551724
+        ],
+        [
+          "2013/14",
+          0.729064039408867
+        ],
+        [
+          "2014/15",
+          0.7688442211055276
+        ],
+        [
+          "2015/16",
+          0.76
+        ],
+        [
+          "2016/17",
+          0.7719298245614035
+        ],
+        [
+          "2017/18",
+          0.7941176470588235
+        ],
+        [
+          "2018/19",
+          0.7486338797814208
+        ],
+        [
+          "2019/20",
+          0.7737556561085973
+        ],
+        [
+          "2020/21",
+          0.72
+        ],
+        [
+          "2021/22",
+          0.7806122448979592
+        ],
+        [
+          "2022/23",
+          0.7485714285714286
+        ],
+        [
+          "2023/24",
+          0.7103825136612022
+        ],
+        [
+          "2024/25",
+          0.6595744680851063
+        ],
+        [
+          "2025/26",
+          0.7038834951456311
+        ]
+      ],
+      "scenarios": [
+        {
+          "scenario_id": "CF-01",
+          "variant": "LFS ratio min",
+          "lfs_ratio": 0.6596,
+          "counterfactual_2011_12": 80931.3,
+          "observed_2012_13": 79166,
+          "predicted_change_pct": -27.28,
+          "observed_change_pct": -28.87,
+          "residual_pct": -2.18
+        },
+        {
+          "scenario_id": "CF-02",
+          "variant": "LFS ratio median",
+          "lfs_ratio": 0.7452,
+          "counterfactual_2011_12": 88570.1,
+          "observed_2012_13": 79166,
+          "predicted_change_pct": -20.42,
+          "observed_change_pct": -28.87,
+          "residual_pct": -10.62
+        },
+        {
+          "scenario_id": "CF-03",
+          "variant": "LFS ratio max",
+          "lfs_ratio": 0.7941,
+          "counterfactual_2011_12": 92933.3,
+          "observed_2012_13": 79166,
+          "predicted_change_pct": -16.5,
+          "observed_change_pct": -28.87,
+          "residual_pct": -14.81
+        },
+        {
+          "scenario_id": "CF-04",
+          "variant": "LFS ratio 2023/24-2025/26 average",
+          "lfs_ratio": 0.6915,
+          "counterfactual_2011_12": 83780.0,
+          "observed_2012_13": 79166,
+          "predicted_change_pct": -24.73,
+          "observed_change_pct": -28.87,
+          "residual_pct": -5.51
+        }
+      ]
+    },
+    "major_1996_97": {
+      "major_1995_96": 16568,
+      "major_1996_97": 27964,
+      "total_1995_96": 147150,
+      "total_1996_97": 155250,
+      "over3_1995_96": 130582,
+      "over3_1996_97": 127286,
+      "major_share_1995_96_pct": 11.26,
+      "expected_major_1996_97": 17480.0,
+      "excess_major": 10484.0,
+      "excess_major_pct_of_expected": 59.98,
+      "total_change_pct": 5.5,
+      "major_change_pct": 68.78,
+      "over3_change_pct": -2.52
+    },
+    "over3_introduction_1986_87": {
+      "total_1985": 13175,
+      "total_1986_87": 179706,
+      "total_increase": 166531,
+      "total_change_pct": 1263.99,
+      "major_1985": 13175,
+      "major_1986_87": 20695,
+      "major_increase": 7520,
+      "new_over3_component": 159011,
+      "new_over3_share_of_increase_pct": 95.48,
+      "major_share_of_increase_pct": 4.52,
+      "major_change_pct": 57.08
+    },
+    "nador_1981": {
+      "total_1980": 253266,
+      "total_1981": 12316,
+      "decrease": 240950,
+      "change_pct": -95.14,
+      "major_1981": 12316
+    },
+    "public_1996_97": {
+      "total_1995_96": 86,
+      "total_1996_97": 367,
+      "total_change_pct": 326.74,
+      "service_1995_96": 75,
+      "service_1996_97": 351,
+      "service_change_pct": 368.0,
+      "non_service_1995_96": 11,
+      "non_service_1996_97": 16,
+      "non_service_change_pct": 45.45,
+      "service_share_of_increase_pct": 98.22
+    },
+    "public_2014_15": {
+      "total_2013_14": 291,
+      "total_2014_15": 127,
+      "total_change_pct": -56.36,
+      "service_2013_14": 281,
+      "service_2014_15": 111,
+      "service_change_pct": -60.5,
+      "non_service_2013_14": 10,
+      "non_service_2014_15": 16,
+      "non_service_change_pct": 60.0,
+      "service_share_of_decline_pct": 103.66
+    },
+    "onr_2024_25": {
+      "nonfatal_2023_24": 62410,
+      "nonfatal_2024_25": 59931,
+      "change": -2479,
+      "change_pct": -3.97,
+      "onr_max_reports_per_year": 100,
+      "onr_max_share_of_2023_24_pct": 0.16,
+      "onr_max_share_of_decline_pct": 4.03
+    },
+    "mixed_base_fatal": {
+      "employees_1974": 651,
+      "employees_2025_26": 86,
+      "workers_1981": 495,
+      "workers_2025_26": 126,
+      "change_employees_1974_2025_26": -86.79,
+      "change_workers_1981_2025_26": -74.55,
+      "change_mixed_1974_2025_26": -80.65,
+      "gap_pp_employee_vs_mixed": -6.14
+    }
+  },
+  "external_lfs": {
+    "summary": {
+      "over3_era_2000_01_to_2011_12": {
+        "n_years": 12,
+        "ratio_upper_mean_pct": 47.4,
+        "ratio_upper_min_pct": 38.6,
+        "ratio_upper_max_pct": 58.1,
+        "ratio_lower_mean_pct": 38.1,
+        "ratio_combined_mean_pct": 48.2
+      },
+      "over7_era_2012_13_to_2025_26": {
+        "n_years": 14,
+        "ratio_upper_mean_pct": 46.2,
+        "ratio_upper_min_pct": 38.3,
+        "ratio_upper_max_pct": 52.4,
+        "ratio_lower_mean_pct": 33.9,
+        "ratio_combined_mean_pct": 47.6
+      },
+      "latest_2025_26": {
+        "ratio_upper_pct": 40.2,
+        "ratio_lower_pct": 28.5,
+        "ratio_combined_pct": 41.4,
+        "lfs_over7_000s": 145,
+        "riddor_total": 58298
+      },
+      "coverage_over3_era": {
+        "ratio_upper_pct": 52.0,
+        "ratio_lower_pct": 41.7
+      },
+      "ratio_lfs_over7_to_over3_min": 0.6596,
+      "ratio_lfs_over7_to_over3_max": 0.7941,
+      "ratio_lfs_over7_to_over3_median": 0.7452,
+      "ratio_lfs_over7_to_over3_recent": 0.6915
+    },
+    "industry_3yr": {
+      "A": {
+        "riddor_avg": 713.0,
+        "riddor_share_pct": 1.18,
+        "lfs_table1_all_000s": 9.0,
+        "lfs_table1_share_pct": 1.5,
+        "lfs_over7_000s": null,
+        "ratio_to_lfs_all_pct": 7.9,
+        "ratio_over7_pct": null,
+        "note": "农业"
+      },
+      "C": {
+        "riddor_avg": 9271.3,
+        "riddor_share_pct": 15.4,
+        "lfs_table1_all_000s": 58.0,
+        "lfs_table1_share_pct": 9.4,
+        "lfs_over7_000s": 13.0,
+        "ratio_to_lfs_all_pct": 16.0,
+        "ratio_over7_pct": 71.3,
+        "note": "制造业"
+      },
+      "F": {
+        "riddor_avg": 3829.3,
+        "riddor_share_pct": 6.36,
+        "lfs_table1_all_000s": 48.0,
+        "lfs_table1_share_pct": 7.8,
+        "lfs_over7_000s": 12.0,
+        "ratio_to_lfs_all_pct": 8.0,
+        "ratio_over7_pct": 31.9,
+        "note": "建筑业"
+      },
+      "G-U": {
+        "riddor_avg": 44228.7,
+        "riddor_share_pct": 73.45,
+        "lfs_table1_all_000s": 474.0,
+        "lfs_table1_share_pct": 76.9,
+        "lfs_over7_available_000s": 69.0,
+        "lfs_over7_residual_max_000s": 94.0,
+        "ratio_to_lfs_all_pct": 9.3,
+        "ratio_over7_lower_pct": 47.1,
+        "ratio_over7_upper_pct": 64.1,
+        "note": "服务业（Table 3 仅公开 G、H、O、P、Q 五节，其余节 [U1]）"
+      },
+      "B": {
+        "riddor_avg": 95.3,
+        "riddor_share_pct": 0.16,
+        "lfs_table1_all_000s": null,
+        "lfs_table1_share_pct": null,
+        "lfs_over7_000s": null,
+        "ratio_to_lfs_all_pct": null,
+        "ratio_over7_pct": null,
+        "note": "采矿与采石（LFS 分节 [U1]）"
+      },
+      "D-E": {
+        "riddor_avg": 2075.3,
+        "riddor_share_pct": 3.45,
+        "lfs_table1_all_000s": null,
+        "lfs_table1_share_pct": null,
+        "lfs_over7_000s": null,
+        "ratio_to_lfs_all_pct": null,
+        "ratio_over7_pct": null,
+        "note": "电力燃气供水与污水废物（LFS 分节 [U1]）"
+      },
+      "All": {
+        "riddor_avg_employee": 60213.0,
+        "riddor_avg_combined": 61989.3,
+        "self_employed_avg": 1776.3,
+        "lfs_table1_all_000s": 616.0,
+        "lfs_over7_000s": 119.0,
+        "ratio_to_lfs_over7_employee_pct": 50.6,
+        "ratio_to_lfs_over7_combined_pct": 52.1,
+        "ratio_to_lfs_all_pct": 9.8
+      }
+    },
+    "lfs_section_estimates_table1": {
+      "All": {
+        "industry": "All industries",
+        "est": 616,
+        "lo": 577,
+        "hi": 655,
+        "rate": 1870
+      },
+      "A": {
+        "industry": "Agriculture, forestry and fishing",
+        "est": 9,
+        "lo": 5,
+        "hi": 13,
+        "rate": 3300
+      },
+      "B": {
+        "industry": "Mining and quarrying",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "C": {
+        "industry": "Manufacturing",
+        "est": 58,
+        "lo": 47,
+        "hi": 70,
+        "rate": 2240
+      },
+      "D": {
+        "industry": "Electricity, gas, steam and air conditioning supply",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "E": {
+        "industry": "Water supply; sewerage, waste management and remediation activities",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "F": {
+        "industry": "Construction",
+        "est": 48,
+        "lo": 38,
+        "hi": 58,
+        "rate": 2440
+      },
+      "G": {
+        "industry": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+        "est": 82,
+        "lo": 68,
+        "hi": 96,
+        "rate": 2390
+      },
+      "H": {
+        "industry": "Transportation and storage",
+        "est": 45,
+        "lo": 34,
+        "hi": 56,
+        "rate": 2860
+      },
+      "I": {
+        "industry": "Accommodation and food service activities",
+        "est": 49,
+        "lo": 37,
+        "hi": 61,
+        "rate": 3010
+      },
+      "J": {
+        "industry": "Information and communication",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "K": {
+        "industry": "Financial and insurance activities",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "L": {
+        "industry": "Real estate activities",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "M": {
+        "industry": "Professional, scientific and technical activities",
+        "est": 25,
+        "lo": 17,
+        "hi": 33,
+        "rate": 860
+      },
+      "N": {
+        "industry": "Administrative and support service activities",
+        "est": 28,
+        "lo": 20,
+        "hi": 36,
+        "rate": 1950
+      },
+      "O": {
+        "industry": "Public administration and defence; compulsory social security",
+        "est": 44,
+        "lo": 34,
+        "hi": 54,
+        "rate": 1600
+      },
+      "P": {
+        "industry": "Education",
+        "est": 77,
+        "lo": 63,
+        "hi": 91,
+        "rate": 2210
+      },
+      "Q": {
+        "industry": "Human health and social work activities",
+        "est": 88,
+        "lo": 74,
+        "hi": 102,
+        "rate": 1890
+      },
+      "R": {
+        "industry": "Arts, entertainment and recreation",
+        "est": 18,
+        "lo": 12,
+        "hi": 24,
+        "rate": 1910
+      },
+      "S": {
+        "industry": "Other service activities",
+        "est": 18,
+        "lo": 8,
+        "hi": 28,
+        "rate": 1950
+      },
+      "T": {
+        "industry": "Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "U": {
+        "industry": "Activities of extraterritorial organisations and bodies",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      }
+    },
+    "lfs_section_estimates_table3": {
+      "All": {
+        "industry": "All industries",
+        "est": 119,
+        "lo": 103,
+        "hi": 135,
+        "rate": 360
+      },
+      "A": {
+        "industry": "Agriculture, forestry and fishing",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "B": {
+        "industry": "Mining and quarrying",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "C": {
+        "industry": "Manufacturing",
+        "est": 13,
+        "lo": 8,
+        "hi": 18,
+        "rate": 490
+      },
+      "D": {
+        "industry": "Electricity, gas, steam and air conditioning supply",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "E": {
+        "industry": "Water supply; sewerage, waste management and remediation activities",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "F": {
+        "industry": "Construction",
+        "est": 12,
+        "lo": 7,
+        "hi": 17,
+        "rate": 600
+      },
+      "G": {
+        "industry": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+        "est": 21,
+        "lo": 14,
+        "hi": 28,
+        "rate": 610
+      },
+      "H": {
+        "industry": "Transportation and storage",
+        "est": 9,
+        "lo": 4,
+        "hi": 13,
+        "rate": 540
+      },
+      "I": {
+        "industry": "Accommodation and food service activities",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "J": {
+        "industry": "Information and communication",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "K": {
+        "industry": "Financial and insurance activities",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "L": {
+        "industry": "Real estate activities",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "M": {
+        "industry": "Professional, scientific and technical activities",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "N": {
+        "industry": "Administrative and support service activities",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "O": {
+        "industry": "Public administration and defence; compulsory social security",
+        "est": 9,
+        "lo": 4,
+        "hi": 13,
+        "rate": 310
+      },
+      "P": {
+        "industry": "Education",
+        "est": 12,
+        "lo": 7,
+        "hi": 17,
+        "rate": 340
+      },
+      "Q": {
+        "industry": "Human health and social work activities",
+        "est": 18,
+        "lo": 12,
+        "hi": 25,
+        "rate": 390
+      },
+      "R": {
+        "industry": "Arts, entertainment and recreation",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "S": {
+        "industry": "Other service activities",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "T": {
+        "industry": "Activities of households as employers; undifferentiated goods-and services-producing activities of households for own use",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      },
+      "U": {
+        "industry": "Activities of extraterritorial organisations and bodies",
+        "est": null,
+        "lo": null,
+        "hi": null,
+        "rate": null
+      }
+    },
+    "lfs_services_table1_available_000s": 474.0,
+    "lfs_services_table3_available_000s": 69.0
+  },
+  "rate_vs_count": {
+    "summary": {
+      "intervals_with_both_rates": 8,
+      "fatal_agree": 5,
+      "fatal_disagree": 0,
+      "fatal_flat": 2,
+      "fatal_no_rate": 1,
+      "nonfatal_agree": 5,
+      "nonfatal_disagree": 2,
+      "nonfatal_flat": 0,
+      "nonfatal_no_rate": 1,
+      "agree_from_2004_05_onward": {
+        "fatal": [
+          "S07",
+          "S10"
+        ],
+        "nonfatal": [
+          "S07",
+          "S10"
+        ]
+      }
+    },
+    "intervals": [
+      {
+        "interval_id": "S01",
+        "start": "1974",
+        "end": "1980",
+        "n_years": 7,
+        "fatal_workers_change_pct": null,
+        "fatal_rate_change_pct": null,
+        "fatal_direction": "no_rate",
+        "nonfatal_total_change_pct": -24.78,
+        "nonfatal_rate_change_pct": null,
+        "nonfatal_direction": "no_rate"
+      },
+      {
+        "interval_id": "S02",
+        "start": "1981",
+        "end": "1985",
+        "n_years": 5,
+        "fatal_workers_change_pct": -4.85,
+        "fatal_rate_change_pct": -4.76,
+        "fatal_direction": "agree",
+        "nonfatal_total_change_pct": 6.97,
+        "nonfatal_rate_change_pct": 8.62,
+        "nonfatal_direction": "agree"
+      },
+      {
+        "interval_id": "S03",
+        "start": "1986/87",
+        "end": "1990/91",
+        "n_years": 5,
+        "fatal_workers_change_pct": 6.39,
+        "fatal_rate_change_pct": 0.0,
+        "fatal_direction": "flat_vs_changed",
+        "nonfatal_total_change_pct": 0.56,
+        "nonfatal_rate_change_pct": -5.12,
+        "nonfatal_direction": "disagree"
+      },
+      {
+        "interval_id": "S04",
+        "start": "1991/92",
+        "end": "1995/96",
+        "n_years": 5,
+        "fatal_workers_change_pct": -29.89,
+        "fatal_rate_change_pct": -26.67,
+        "fatal_direction": "agree",
+        "nonfatal_total_change_pct": -13.49,
+        "nonfatal_rate_change_pct": -13.29,
+        "nonfatal_direction": "agree"
+      },
+      {
+        "interval_id": "S05",
+        "start": "1996/97",
+        "end": "2000/01",
+        "n_years": 5,
+        "fatal_workers_change_pct": 1.74,
+        "fatal_rate_change_pct": 0.0,
+        "fatal_direction": "flat_vs_changed",
+        "nonfatal_total_change_pct": 4.11,
+        "nonfatal_rate_change_pct": -8.62,
+        "nonfatal_direction": "disagree"
+      },
+      {
+        "interval_id": "S06",
+        "start": "2001/02",
+        "end": "2003/04",
+        "n_years": 3,
+        "fatal_workers_change_pct": -5.98,
+        "fatal_rate_change_pct": -11.11,
+        "fatal_direction": "agree",
+        "nonfatal_total_change_pct": 2.56,
+        "nonfatal_rate_change_pct": 1.93,
+        "nonfatal_direction": "agree"
+      },
+      {
+        "interval_id": "S07",
+        "start": "2004/05",
+        "end": "2011/12",
+        "n_years": 8,
+        "fatal_workers_change_pct": -23.32,
+        "fatal_rate_change_pct": -25.64,
+        "fatal_direction": "agree",
+        "nonfatal_total_change_pct": -26.89,
+        "nonfatal_rate_change_pct": -27.61,
+        "nonfatal_direction": "agree"
+      },
+      {
+        "interval_id": "S10",
+        "start": "2014/15",
+        "end": "2025/26",
+        "n_years": 12,
+        "fatal_workers_change_pct": -11.27,
+        "fatal_rate_change_pct": -19.57,
+        "fatal_direction": "agree",
+        "nonfatal_total_change_pct": -23.21,
+        "nonfatal_rate_change_pct": -30.48,
+        "nonfatal_direction": "agree"
+      }
+    ]
+  },
+  "trends": [
+    {
+      "series": "fatal_workers_1981",
+      "window": "1981-2025/26",
+      "label": "fatal_workers 1981-2025/26 all",
+      "n_years": 45,
+      "excluded_years": "",
+      "slope_pct_per_year": -3.54,
+      "r2": 0.929,
+      "note": "主窗口"
+    },
+    {
+      "series": "fatal_workers_1981",
+      "window": "1981-2025/26",
+      "label": "fatal_workers 1981-2025/26 excl pandemic",
+      "n_years": 43,
+      "excluded_years": [
+        "2020/21",
+        "2021/22"
+      ],
+      "slope_pct_per_year": -3.68,
+      "r2": 0.934,
+      "note": "剔除疫情年"
+    },
+    {
+      "series": "fatal_workers_1981",
+      "window": "1981-2023/24",
+      "label": "fatal_workers 1981-2025/26 excl 2024/25 and 2025/26",
+      "n_years": 43,
+      "excluded_years": [
+        "2024/25",
+        "2025/26"
+      ],
+      "slope_pct_per_year": -3.65,
+      "r2": 0.929,
+      "note": "剔除修订年与临时年"
+    },
+    {
+      "series": "fatal_workers_1981",
+      "window": "1981-2025/26",
+      "label": "fatal_workers 1981-2025/26 excl 2000/01",
+      "n_years": 44,
+      "excluded_years": [
+        "2000/01"
+      ],
+      "slope_pct_per_year": -3.66,
+      "r2": 0.929,
+      "note": "剔除 2000/01 高点"
+    },
+    {
+      "series": "fatal_employees_1974",
+      "window": "1974-2025/26",
+      "label": "fatal_employees 1974-2025/26",
+      "n_years": 52,
+      "excluded_years": "",
+      "slope_pct_per_year": -4.21,
+      "r2": 0.957,
+      "note": "含 1974 至 1980"
+    },
+    {
+      "series": "fatal_employees_1981",
+      "window": "1981-2025/26",
+      "label": "fatal_employees 1981-2025/26",
+      "n_years": 45,
+      "excluded_years": "",
+      "slope_pct_per_year": -4.2,
+      "r2": 0.936,
+      "note": "剔除 1974 至 1980"
+    },
+    {
+      "series": "fatal_employees_1981",
+      "window": "1981-2025/26",
+      "label": "fatal_employees 1981-2025/26 excl pandemic",
+      "n_years": 43,
+      "excluded_years": [
+        "2020/21",
+        "2021/22"
+      ],
+      "slope_pct_per_year": -4.34,
+      "r2": 0.938,
+      "note": ""
+    },
+    {
+      "series": "fatal_rate_1981",
+      "window": "1981-2025/26",
+      "label": "fatal_rate 1981-2025/26",
+      "n_years": 45,
+      "excluded_years": "",
+      "slope_pct_per_year": -4.45,
+      "r2": 0.956,
+      "note": "表内率"
+    },
+    {
+      "series": "fatal_rate_1981",
+      "window": "1981-2025/26",
+      "label": "fatal_rate 1981-2025/26 excl pandemic",
+      "n_years": 43,
+      "excluded_years": [
+        "2020/21",
+        "2021/22"
+      ],
+      "slope_pct_per_year": -4.61,
+      "r2": 0.962,
+      "note": ""
+    },
+    {
+      "series": "fatal_rate_1981",
+      "window": "1981-2023/24",
+      "label": "fatal_rate 1981-2025/26 excl 2024/25 and 2025/26",
+      "n_years": 43,
+      "excluded_years": [
+        "2024/25",
+        "2025/26"
+      ],
+      "slope_pct_per_year": -4.56,
+      "r2": 0.957,
+      "note": ""
+    },
+    {
+      "series": "fatal_workers_2014",
+      "window": "2014/15-2025/26",
+      "label": "fatal_workers 2014/15-2025/26",
+      "n_years": 12,
+      "excluded_years": "",
+      "slope_pct_per_year": -1.01,
+      "r2": 0.198,
+      "note": ""
+    },
+    {
+      "series": "fatal_rate_2014",
+      "window": "2014/15-2025/26",
+      "label": "fatal_rate 2014/15-2025/26",
+      "n_years": 12,
+      "excluded_years": "",
+      "slope_pct_per_year": -1.72,
+      "r2": 0.385,
+      "note": ""
+    },
+    {
+      "series": "public_1981",
+      "window": "1981-2025/26",
+      "label": "public 1981-2025/26",
+      "n_years": 45,
+      "excluded_years": "",
+      "slope_pct_per_year": 0.1,
+      "r2": 0.0,
+      "note": "跨法规与铁路口径全期"
+    },
+    {
+      "series": "public_1996_2013",
+      "window": "1996/97-2013/14",
+      "label": "public 1996/97-2013/14",
+      "n_years": 18,
+      "excluded_years": "",
+      "slope_pct_per_year": -0.44,
+      "r2": 0.056,
+      "note": "含铁路公众死亡"
+    },
+    {
+      "series": "public_2014",
+      "window": "2014/15-2025/26",
+      "label": "public 2014/15-2025/26",
+      "n_years": 12,
+      "excluded_years": "",
+      "slope_pct_per_year": -2.68,
+      "r2": 0.243,
+      "note": "RIDDOR 2013 后"
+    },
+    {
+      "series": "public_2014",
+      "window": "2014/15-2025/26",
+      "label": "public 2014/15-2025/26 excl pandemic",
+      "n_years": 10,
+      "excluded_years": [
+        "2020/21",
+        "2021/22"
+      ],
+      "slope_pct_per_year": -2.95,
+      "r2": 0.323,
+      "note": ""
+    },
+    {
+      "series": "public_2014",
+      "window": "2014/15-2023/24",
+      "label": "public 2014/15-2023/24",
+      "n_years": 10,
+      "excluded_years": [
+        "2024/25",
+        "2025/26"
+      ],
+      "slope_pct_per_year": -5.24,
+      "r2": 0.559,
+      "note": ""
+    },
+    {
+      "series": "nonfatal_1986_2011",
+      "window": "1986/87-2011/12",
+      "label": "nonfatal 1986/87-2011/12",
+      "n_years": 26,
+      "excluded_years": "",
+      "slope_pct_per_year": -1.49,
+      "r2": 0.745,
+      "note": "over-3-day 时期"
+    },
+    {
+      "series": "nonfatal_2012",
+      "window": "2012/13-2025/26",
+      "label": "nonfatal 2012/13-2025/26",
+      "n_years": 14,
+      "excluded_years": "",
+      "slope_pct_per_year": -2.45,
+      "r2": 0.711,
+      "note": "over-7-day 时期"
+    },
+    {
+      "series": "nonfatal_2014",
+      "window": "2014/15-2025/26",
+      "label": "nonfatal 2014/15-2025/26",
+      "n_years": 12,
+      "excluded_years": "",
+      "slope_pct_per_year": -2.28,
+      "r2": 0.578,
+      "note": "RIDDOR 2013 时期"
+    },
+    {
+      "series": "nonfatal_2014",
+      "window": "2014/15-2025/26",
+      "label": "nonfatal 2014/15-2025/26 excl pandemic",
+      "n_years": 10,
+      "excluded_years": [
+        "2020/21",
+        "2021/22"
+      ],
+      "slope_pct_per_year": -2.81,
+      "r2": 0.955,
+      "note": ""
+    },
+    {
+      "series": "nonfatal_2014",
+      "window": "2014/15-2023/24",
+      "label": "nonfatal 2014/15-2023/24",
+      "n_years": 10,
+      "excluded_years": [
+        "2024/25",
+        "2025/26"
+      ],
+      "slope_pct_per_year": -2.66,
+      "r2": 0.534,
+      "note": ""
+    },
+    {
+      "series": "nonfatal_rate_1986_2011",
+      "window": "1986/87-2011/12",
+      "label": "nonfatal_rate 1986/87-2011/12",
+      "n_years": 26,
+      "excluded_years": "",
+      "slope_pct_per_year": -2.39,
+      "r2": 0.955,
+      "note": ""
+    },
+    {
+      "series": "nonfatal_rate_2014",
+      "window": "2014/15-2025/26",
+      "label": "nonfatal_rate 2014/15-2025/26",
+      "n_years": 12,
+      "excluded_years": "",
+      "slope_pct_per_year": -3.11,
+      "r2": 0.714,
+      "note": ""
+    },
+    {
+      "series": "nonfatal_rate_2014",
+      "window": "2014/15-2025/26",
+      "label": "nonfatal_rate 2014/15-2025/26 excl pandemic",
+      "n_years": 10,
+      "excluded_years": [
+        "2020/21",
+        "2021/22"
+      ],
+      "slope_pct_per_year": -3.89,
+      "r2": 0.967,
+      "note": ""
+    },
+    {
+      "series": "nonfatal_rate_2014",
+      "window": "2014/15-2023/24",
+      "label": "nonfatal_rate 2014/15-2023/24",
+      "n_years": 10,
+      "excluded_years": [
+        "2024/25",
+        "2025/26"
+      ],
+      "slope_pct_per_year": -3.56,
+      "r2": 0.672,
+      "note": ""
+    }
+  ],
+  "robustness": {
+    "S1_pandemic_exclusion": {
+      "nonfatal_change_2014_to_2025_pct": -23.21,
+      "nonfatal_change_2014_to_2019_pct": -13.67,
+      "nonfatal_change_2019_to_2025_pct": -11.05,
+      "nonfatal_slope_2014_2025_all": -2.28,
+      "nonfatal_slope_2014_2025_excl_pandemic": -2.81,
+      "fatal_rate_slope_all": -4.45,
+      "fatal_rate_slope_excl_pandemic": -4.61,
+      "public_slope_2014_2025_all": -2.68,
+      "public_slope_2014_2025_excl_pandemic": -2.95,
+      "direction_consistent": "yes",
+      "note": "剔除 2020/21 与 2021/22 后 2014/15 至 2025/26 各序列斜率方向不变"
+    },
+    "S2_exclude_provisional_revised": {
+      "nonfatal_2014_2025_pct": -23.21,
+      "nonfatal_2014_2023_pct": -17.79,
+      "nonfatal_rate_2014_2025_pct": -30.48,
+      "nonfatal_rate_2014_2023_pct": -24.66,
+      "fatal_workers_2014_2025_pct": -11.27,
+      "fatal_workers_2014_2023_pct": -2.82,
+      "fatal_rate_2014_2025_pct": -19.57,
+      "fatal_rate_2014_2023_pct": -8.7,
+      "public_2014_2025_pct": -18.11,
+      "public_2014_2023_pct": -32.28,
+      "direction_consistent": "yes",
+      "note": "以 2023/24 为终点时降幅较小，方向不变，2024/25 修订值与 2025/26 临时值不改变结论"
+    },
+    "S3_endpoint_smoothing": {
+      "checks": 29,
+      "same_sign": 27,
+      "disagreements": [
+        {
+          "interval_id": "S05",
+          "series": "fatal_workers",
+          "start": "1996/97",
+          "end": "2000/01",
+          "single_change_pct": 1.74,
+          "smooth2_change_pct": -8.73
+        },
+        {
+          "interval_id": "S05",
+          "series": "fatal_rate",
+          "start": "1996/97",
+          "end": "2000/01",
+          "single_change_pct": 0.0,
+          "smooth2_change_pct": -9.52
+        }
+      ],
+      "direction_consistent": "partial",
+      "note": "2 年平均端点与单年端点符号一致比例"
+    },
+    "S4_counts_vs_rates": {
+      "summary": {
+        "intervals_with_both_rates": 8,
+        "fatal_agree": 5,
+        "fatal_disagree": 0,
+        "fatal_flat": 2,
+        "fatal_no_rate": 1,
+        "nonfatal_agree": 5,
+        "nonfatal_disagree": 2,
+        "nonfatal_flat": 0,
+        "nonfatal_no_rate": 1,
+        "agree_from_2004_05_onward": {
+          "fatal": [
+            "S07",
+            "S10"
+          ],
+          "nonfatal": [
+            "S07",
+            "S10"
+          ]
+        }
+      },
+      "details": [
+        {
+          "interval_id": "S01",
+          "start": "1974",
+          "end": "1980",
+          "n_years": 7,
+          "fatal_workers_change_pct": null,
+          "fatal_rate_change_pct": null,
+          "fatal_direction": "no_rate",
+          "nonfatal_total_change_pct": -24.78,
+          "nonfatal_rate_change_pct": null,
+          "nonfatal_direction": "no_rate"
+        },
+        {
+          "interval_id": "S02",
+          "start": "1981",
+          "end": "1985",
+          "n_years": 5,
+          "fatal_workers_change_pct": -4.85,
+          "fatal_rate_change_pct": -4.76,
+          "fatal_direction": "agree",
+          "nonfatal_total_change_pct": 6.97,
+          "nonfatal_rate_change_pct": 8.62,
+          "nonfatal_direction": "agree"
+        },
+        {
+          "interval_id": "S03",
+          "start": "1986/87",
+          "end": "1990/91",
+          "n_years": 5,
+          "fatal_workers_change_pct": 6.39,
+          "fatal_rate_change_pct": 0.0,
+          "fatal_direction": "flat_vs_changed",
+          "nonfatal_total_change_pct": 0.56,
+          "nonfatal_rate_change_pct": -5.12,
+          "nonfatal_direction": "disagree"
+        },
+        {
+          "interval_id": "S04",
+          "start": "1991/92",
+          "end": "1995/96",
+          "n_years": 5,
+          "fatal_workers_change_pct": -29.89,
+          "fatal_rate_change_pct": -26.67,
+          "fatal_direction": "agree",
+          "nonfatal_total_change_pct": -13.49,
+          "nonfatal_rate_change_pct": -13.29,
+          "nonfatal_direction": "agree"
+        },
+        {
+          "interval_id": "S05",
+          "start": "1996/97",
+          "end": "2000/01",
+          "n_years": 5,
+          "fatal_workers_change_pct": 1.74,
+          "fatal_rate_change_pct": 0.0,
+          "fatal_direction": "flat_vs_changed",
+          "nonfatal_total_change_pct": 4.11,
+          "nonfatal_rate_change_pct": -8.62,
+          "nonfatal_direction": "disagree"
+        },
+        {
+          "interval_id": "S06",
+          "start": "2001/02",
+          "end": "2003/04",
+          "n_years": 3,
+          "fatal_workers_change_pct": -5.98,
+          "fatal_rate_change_pct": -11.11,
+          "fatal_direction": "agree",
+          "nonfatal_total_change_pct": 2.56,
+          "nonfatal_rate_change_pct": 1.93,
+          "nonfatal_direction": "agree"
+        },
+        {
+          "interval_id": "S07",
+          "start": "2004/05",
+          "end": "2011/12",
+          "n_years": 8,
+          "fatal_workers_change_pct": -23.32,
+          "fatal_rate_change_pct": -25.64,
+          "fatal_direction": "agree",
+          "nonfatal_total_change_pct": -26.89,
+          "nonfatal_rate_change_pct": -27.61,
+          "nonfatal_direction": "agree"
+        },
+        {
+          "interval_id": "S10",
+          "start": "2014/15",
+          "end": "2025/26",
+          "n_years": 12,
+          "fatal_workers_change_pct": -11.27,
+          "fatal_rate_change_pct": -19.57,
+          "fatal_direction": "agree",
+          "nonfatal_total_change_pct": -23.21,
+          "nonfatal_rate_change_pct": -30.48,
+          "nonfatal_direction": "agree"
+        }
+      ],
+      "direction_consistent": "partial",
+      "note": "2004/05 后各可比区间计数与率方向一致，1986/87 至 2000/01 就业扩张期不一致"
+    },
+    "S5_exclude_1974_1980": {
+      "fatal_employees_slope_1974_2025": -4.21,
+      "fatal_employees_slope_1981_2025": -4.2,
+      "direction_consistent": "yes",
+      "note": "剔除 1974 至 1980 后致命雇员趋势斜率由 -4.21 变为 -4.20 每年，结论不变"
+    },
+    "S6_counterfactual_bounds": {
+      "threshold_2012_13": {
+        "observed_change_pct": -28.87,
+        "major_change_pct": -9.89,
+        "over_component_change_pct": -33.57,
+        "lfs_ratio_source": [
+          [
+            "2003/04",
+            0.7452054794520548
+          ],
+          [
+            "2004/05",
+            0.746268656716418
+          ],
+          [
+            "2005/06",
+            0.7278688524590164
+          ],
+          [
+            "2006/07",
+            0.7340425531914894
+          ],
+          [
+            "2007/08",
+            0.7290969899665551
+          ],
+          [
+            "2008/09",
+            0.708502024291498
+          ],
+          [
+            "2009/10",
+            0.7124463519313304
+          ],
+          [
+            "2010/11",
+            0.7512437810945274
+          ],
+          [
+            "2011/12",
+            0.7383177570093458
+          ],
+          [
+            "2012/13",
+            0.7586206896551724
+          ],
+          [
+            "2013/14",
+            0.729064039408867
+          ],
+          [
+            "2014/15",
+            0.7688442211055276
+          ],
+          [
+            "2015/16",
+            0.76
+          ],
+          [
+            "2016/17",
+            0.7719298245614035
+          ],
+          [
+            "2017/18",
+            0.7941176470588235
+          ],
+          [
+            "2018/19",
+            0.7486338797814208
+          ],
+          [
+            "2019/20",
+            0.7737556561085973
+          ],
+          [
+            "2020/21",
+            0.72
+          ],
+          [
+            "2021/22",
+            0.7806122448979592
+          ],
+          [
+            "2022/23",
+            0.7485714285714286
+          ],
+          [
+            "2023/24",
+            0.7103825136612022
+          ],
+          [
+            "2024/25",
+            0.6595744680851063
+          ],
+          [
+            "2025/26",
+            0.7038834951456311
+          ]
+        ],
+        "scenarios": [
+          {
+            "scenario_id": "CF-01",
+            "variant": "LFS ratio min",
+            "lfs_ratio": 0.6596,
+            "counterfactual_2011_12": 80931.3,
+            "observed_2012_13": 79166,
+            "predicted_change_pct": -27.28,
+            "observed_change_pct": -28.87,
+            "residual_pct": -2.18
+          },
+          {
+            "scenario_id": "CF-02",
+            "variant": "LFS ratio median",
+            "lfs_ratio": 0.7452,
+            "counterfactual_2011_12": 88570.1,
+            "observed_2012_13": 79166,
+            "predicted_change_pct": -20.42,
+            "observed_change_pct": -28.87,
+            "residual_pct": -10.62
+          },
+          {
+            "scenario_id": "CF-03",
+            "variant": "LFS ratio max",
+            "lfs_ratio": 0.7941,
+            "counterfactual_2011_12": 92933.3,
+            "observed_2012_13": 79166,
+            "predicted_change_pct": -16.5,
+            "observed_change_pct": -28.87,
+            "residual_pct": -14.81
+          },
+          {
+            "scenario_id": "CF-04",
+            "variant": "LFS ratio 2023/24-2025/26 average",
+            "lfs_ratio": 0.6915,
+            "counterfactual_2011_12": 83780.0,
+            "observed_2012_13": 79166,
+            "predicted_change_pct": -24.73,
+            "observed_change_pct": -28.87,
+            "residual_pct": -5.51
+          }
+        ]
+      },
+      "major_1996_97": {
+        "major_1995_96": 16568,
+        "major_1996_97": 27964,
+        "total_1995_96": 147150,
+        "total_1996_97": 155250,
+        "over3_1995_96": 130582,
+        "over3_1996_97": 127286,
+        "major_share_1995_96_pct": 11.26,
+        "expected_major_1996_97": 17480.0,
+        "excess_major": 10484.0,
+        "excess_major_pct_of_expected": 59.98,
+        "total_change_pct": 5.5,
+        "major_change_pct": 68.78,
+        "over3_change_pct": -2.52
+      },
+      "over3_introduction_1986_87": {
+        "total_1985": 13175,
+        "total_1986_87": 179706,
+        "total_increase": 166531,
+        "total_change_pct": 1263.99,
+        "major_1985": 13175,
+        "major_1986_87": 20695,
+        "major_increase": 7520,
+        "new_over3_component": 159011,
+        "new_over3_share_of_increase_pct": 95.48,
+        "major_share_of_increase_pct": 4.52,
+        "major_change_pct": 57.08
+      },
+      "nador_1981": {
+        "total_1980": 253266,
+        "total_1981": 12316,
+        "decrease": 240950,
+        "change_pct": -95.14,
+        "major_1981": 12316
+      },
+      "public_1996_97": {
+        "total_1995_96": 86,
+        "total_1996_97": 367,
+        "total_change_pct": 326.74,
+        "service_1995_96": 75,
+        "service_1996_97": 351,
+        "service_change_pct": 368.0,
+        "non_service_1995_96": 11,
+        "non_service_1996_97": 16,
+        "non_service_change_pct": 45.45,
+        "service_share_of_increase_pct": 98.22
+      },
+      "public_2014_15": {
+        "total_2013_14": 291,
+        "total_2014_15": 127,
+        "total_change_pct": -56.36,
+        "service_2013_14": 281,
+        "service_2014_15": 111,
+        "service_change_pct": -60.5,
+        "non_service_2013_14": 10,
+        "non_service_2014_15": 16,
+        "non_service_change_pct": 60.0,
+        "service_share_of_decline_pct": 103.66
+      },
+      "onr_2024_25": {
+        "nonfatal_2023_24": 62410,
+        "nonfatal_2024_25": 59931,
+        "change": -2479,
+        "change_pct": -3.97,
+        "onr_max_reports_per_year": 100,
+        "onr_max_share_of_2023_24_pct": 0.16,
+        "onr_max_share_of_decline_pct": 4.03
+      },
+      "mixed_base_fatal": {
+        "employees_1974": 651,
+        "employees_2025_26": 86,
+        "workers_1981": 495,
+        "workers_2025_26": 126,
+        "change_employees_1974_2025_26": -86.79,
+        "change_workers_1981_2025_26": -74.55,
+        "change_mixed_1974_2025_26": -80.65,
+        "gap_pp_employee_vs_mixed": -6.14
+      },
+      "direction_consistent": "yes",
+      "note": "各规则断点以反事实界与幅度分解列示，不把定义变化写成安全水平变化"
+    },
+    "S7_external_lfs": {
+      "annual": {
+        "over3_era_2000_01_to_2011_12": {
+          "n_years": 12,
+          "ratio_upper_mean_pct": 47.4,
+          "ratio_upper_min_pct": 38.6,
+          "ratio_upper_max_pct": 58.1,
+          "ratio_lower_mean_pct": 38.1,
+          "ratio_combined_mean_pct": 48.2
+        },
+        "over7_era_2012_13_to_2025_26": {
+          "n_years": 14,
+          "ratio_upper_mean_pct": 46.2,
+          "ratio_upper_min_pct": 38.3,
+          "ratio_upper_max_pct": 52.4,
+          "ratio_lower_mean_pct": 33.9,
+          "ratio_combined_mean_pct": 47.6
+        },
+        "latest_2025_26": {
+          "ratio_upper_pct": 40.2,
+          "ratio_lower_pct": 28.5,
+          "ratio_combined_pct": 41.4,
+          "lfs_over7_000s": 145,
+          "riddor_total": 58298
+        },
+        "coverage_over3_era": {
+          "ratio_upper_pct": 52.0,
+          "ratio_lower_pct": 41.7
+        },
+        "ratio_lfs_over7_to_over3_min": 0.6596,
+        "ratio_lfs_over7_to_over3_max": 0.7941,
+        "ratio_lfs_over7_to_over3_median": 0.7452,
+        "ratio_lfs_over7_to_over3_recent": 0.6915
+      },
+      "industry_3yr": {
+        "A": {
+          "riddor_avg": 713.0,
+          "riddor_share_pct": 1.18,
+          "lfs_table1_all_000s": 9.0,
+          "lfs_table1_share_pct": 1.5,
+          "lfs_over7_000s": null,
+          "ratio_to_lfs_all_pct": 7.9,
+          "ratio_over7_pct": null,
+          "note": "农业"
+        },
+        "C": {
+          "riddor_avg": 9271.3,
+          "riddor_share_pct": 15.4,
+          "lfs_table1_all_000s": 58.0,
+          "lfs_table1_share_pct": 9.4,
+          "lfs_over7_000s": 13.0,
+          "ratio_to_lfs_all_pct": 16.0,
+          "ratio_over7_pct": 71.3,
+          "note": "制造业"
+        },
+        "F": {
+          "riddor_avg": 3829.3,
+          "riddor_share_pct": 6.36,
+          "lfs_table1_all_000s": 48.0,
+          "lfs_table1_share_pct": 7.8,
+          "lfs_over7_000s": 12.0,
+          "ratio_to_lfs_all_pct": 8.0,
+          "ratio_over7_pct": 31.9,
+          "note": "建筑业"
+        },
+        "G-U": {
+          "riddor_avg": 44228.7,
+          "riddor_share_pct": 73.45,
+          "lfs_table1_all_000s": 474.0,
+          "lfs_table1_share_pct": 76.9,
+          "lfs_over7_available_000s": 69.0,
+          "lfs_over7_residual_max_000s": 94.0,
+          "ratio_to_lfs_all_pct": 9.3,
+          "ratio_over7_lower_pct": 47.1,
+          "ratio_over7_upper_pct": 64.1,
+          "note": "服务业（Table 3 仅公开 G、H、O、P、Q 五节，其余节 [U1]）"
+        },
+        "B": {
+          "riddor_avg": 95.3,
+          "riddor_share_pct": 0.16,
+          "lfs_table1_all_000s": null,
+          "lfs_table1_share_pct": null,
+          "lfs_over7_000s": null,
+          "ratio_to_lfs_all_pct": null,
+          "ratio_over7_pct": null,
+          "note": "采矿与采石（LFS 分节 [U1]）"
+        },
+        "D-E": {
+          "riddor_avg": 2075.3,
+          "riddor_share_pct": 3.45,
+          "lfs_table1_all_000s": null,
+          "lfs_table1_share_pct": null,
+          "lfs_over7_000s": null,
+          "ratio_to_lfs_all_pct": null,
+          "ratio_over7_pct": null,
+          "note": "电力燃气供水与污水废物（LFS 分节 [U1]）"
+        },
+        "All": {
+          "riddor_avg_employee": 60213.0,
+          "riddor_avg_combined": 61989.3,
+          "self_employed_avg": 1776.3,
+          "lfs_table1_all_000s": 616.0,
+          "lfs_over7_000s": 119.0,
+          "ratio_to_lfs_over7_employee_pct": 50.6,
+          "ratio_to_lfs_over7_combined_pct": 52.1,
+          "ratio_to_lfs_all_pct": 9.8
+        }
+      },
+      "direction_consistent": "yes",
+      "note": "RIDDOR 报告非致命伤害相对 LFS 自报 over-7-day 估计的覆盖指标以区间报告，2012/13 后 upper 均值 46.2% 与 over-3-day 时期 47.4% 接近，2025/26 为 40.2% 与 28.5% 至 41.4% 区间"
+    },
+    "S8_shift_share": {
+      "summary": [
+        {
+          "table": "Table3",
+          "start_year": "2004/05",
+          "end_year": "2011/12",
+          "derived_employment_start": 24779444,
+          "derived_employment_end": 25001318,
+          "derived_rate_start": 614.34,
+          "derived_rate_end": 445.17,
+          "published_rate_start": 612,
+          "published_rate_end": 443,
+          "derived_minus_published_start_pct": 0.38,
+          "derived_minus_published_end_pct": 0.49,
+          "delta_rate_derived": -169.17,
+          "published_rate_change_pct": -27.61,
+          "within_rate_component": -159.48,
+          "between_composition_component": -13.45,
+          "interaction_component": 3.76,
+          "within_share_of_delta_pct": 94.27,
+          "between_share_of_delta_pct": 7.95,
+          "count_change_total": -40931,
+          "industry_count_share_of_change": {
+            "agriculture_forestry_fishing": 0.09,
+            "mining_quarrying": 1.22,
+            "manufacturing": 33.45,
+            "construction": 10.48,
+            "gas_electricity_water": -1.92,
+            "service_industries": 56.67
+          },
+          "window_id": "W1"
+        },
+        {
+          "table": "Table3",
+          "start_year": "2014/15",
+          "end_year": "2025/26",
+          "derived_employment_start": 25813513,
+          "derived_employment_end": 28600297,
+          "derived_rate_start": 294.11,
+          "derived_rate_end": 203.84,
+          "published_rate_start": 292,
+          "published_rate_end": 203,
+          "derived_minus_published_start_pct": 0.72,
+          "derived_minus_published_end_pct": 0.41,
+          "delta_rate_derived": -90.27,
+          "published_rate_change_pct": -30.48,
+          "within_rate_component": -84.74,
+          "between_composition_component": -6.52,
+          "interaction_component": 0.99,
+          "within_share_of_delta_pct": 93.88,
+          "between_share_of_delta_pct": 7.23,
+          "count_change_total": -17621,
+          "industry_count_share_of_change": {
+            "agriculture_forestry_fishing": 1.17,
+            "mining_quarrying": 0.7,
+            "manufacturing": 25.62,
+            "construction": 8.39,
+            "gas_electricity_water": 2.89,
+            "service_industries": 61.22
+          },
+          "window_id": "W2"
+        },
+        {
+          "table": "Table1",
+          "start_year": "2004/05",
+          "end_year": "2011/12",
+          "derived_employment_start": 28825102,
+          "derived_employment_end": 29121151,
+          "derived_rate_start": 0.77,
+          "derived_rate_end": 0.59,
+          "published_rate_start": 0.78,
+          "published_rate_end": 0.58,
+          "derived_minus_published_start_pct": -0.82,
+          "derived_minus_published_end_pct": 1.24,
+          "delta_rate_derived": -0.19,
+          "published_rate_change_pct": -25.64,
+          "within_rate_component": -0.17,
+          "between_composition_component": -0.01,
+          "interaction_component": -0.01,
+          "within_share_of_delta_pct": 90.12,
+          "between_share_of_delta_pct": 6.46,
+          "count_change_total": -52,
+          "industry_count_share_of_change": {
+            "agriculture_forestry_fishing": 3.85,
+            "mining_quarrying": -15.38,
+            "manufacturing": 21.15,
+            "construction": 40.38,
+            "gas_electricity_water": 11.54,
+            "service_industries": 38.46
+          },
+          "window_id": "W3"
+        },
+        {
+          "table": "Table1",
+          "start_year": "2014/15",
+          "end_year": "2025/26",
+          "derived_employment_start": 30940398,
+          "derived_employment_end": 33757001,
+          "derived_rate_start": 0.46,
+          "derived_rate_end": 0.37,
+          "published_rate_start": 0.46,
+          "published_rate_end": 0.37,
+          "derived_minus_published_start_pct": -0.23,
+          "derived_minus_published_end_pct": 0.08,
+          "delta_rate_derived": -0.09,
+          "published_rate_change_pct": -19.57,
+          "within_rate_component": -0.04,
+          "between_composition_component": -0.05,
+          "interaction_component": 0.0,
+          "within_share_of_delta_pct": 44.5,
+          "between_share_of_delta_pct": 58.68,
+          "count_change_total": -16,
+          "industry_count_share_of_change": {
+            "agriculture_forestry_fishing": 62.5,
+            "mining_quarrying": -6.25,
+            "manufacturing": -0.0,
+            "construction": 62.5,
+            "gas_electricity_water": -6.25,
+            "service_industries": -6.25
+          },
+          "window_id": "W4"
+        }
+      ],
+      "direction_consistent": "yes",
+      "note": "非致命率下降以行业内率下降为主，致命率下降中就业结构项占比较高"
+    },
+    "S9_public_railway_comparator": {
+      "service_share_1981_1995_pct": 72.1,
+      "service_share_1996_2013_pct": 96.1,
+      "service_share_2014_2025_pct": 87.9,
+      "non_service_public_1996_97": 16,
+      "non_service_public_2013_14": 10,
+      "non_service_public_2014_15": 16,
+      "non_service_public_2025_26": 13,
+      "non_service_change_1996_2013_pct": -37.5,
+      "non_service_change_2014_2025_pct": -18.75,
+      "service_change_2013_2014_pct": -60.5,
+      "direction_consistent": "yes",
+      "note": "公众死亡长序列主要由服务业铁路公众死亡驱动，非服务业可比组在铁路时期与之后均无同向大幅变化"
+    }
+  }
+}

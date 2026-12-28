@@ -1,0 +1,5 @@
+window_id,table,start_year,end_year,derived_employment_start,derived_employment_end,published_rate_start,published_rate_end,derived_rate_start,derived_rate_end,published_rate_change_pct,delta_rate_derived,within_rate_component,between_composition_component,interaction_component,within_share_of_delta_pct,between_share_of_delta_pct,count_change_total
+W1,Table3,2004/05,2011/12,24779444,25001318,612,443,614.34,445.17,-27.61,-169.17,-159.48,-13.45,3.76,94.27,7.95,-40931
+W2,Table3,2014/15,2025/26,25813513,28600297,292,203,294.11,203.84,-30.48,-90.27,-84.74,-6.52,0.99,93.88,7.23,-17621
+W3,Table1,2004/05,2011/12,28825102,29121151,0.78,0.58,0.77,0.59,-25.64,-0.19,-0.17,-0.01,-0.01,90.12,6.46,-52
+W4,Table1,2014/15,2025/26,30940398,33757001,0.46,0.37,0.46,0.37,-19.57,-0.09,-0.04,-0.05,0.0,44.5,58.68,-16

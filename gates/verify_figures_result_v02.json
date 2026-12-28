@@ -1,0 +1,564 @@
+{
+  "checks_total": 139,
+  "checks_failed": 0,
+  "passed": true,
+  "failed_checks": [],
+  "checks": [
+    {
+      "pass": true,
+      "label": "file exists and non-empty: Figure1_RIDDOR_long_series.png"
+    },
+    {
+      "pass": true,
+      "label": "file exists and non-empty: Figure1_RIDDOR_long_series.tif"
+    },
+    {
+      "pass": true,
+      "label": "file exists and non-empty: Figure1_source.csv"
+    },
+    {
+      "pass": true,
+      "label": "file exists and non-empty: Figure2_LFS_coverage_counterfactual.png"
+    },
+    {
+      "pass": true,
+      "label": "file exists and non-empty: Figure2_LFS_coverage_counterfactual.tif"
+    },
+    {
+      "pass": true,
+      "label": "file exists and non-empty: Figure2_source.csv"
+    },
+    {
+      "pass": true,
+      "label": "file exists and non-empty: Figure3_shiftshare_robustness.png"
+    },
+    {
+      "pass": true,
+      "label": "file exists and non-empty: Figure3_shiftshare_robustness.tif"
+    },
+    {
+      "pass": true,
+      "label": "file exists and non-empty: Figure3_source.csv"
+    },
+    {
+      "pass": true,
+      "label": "file exists and non-empty: figure_captions.md"
+    },
+    {
+      "pass": true,
+      "label": "file exists and non-empty: figure_sources.json"
+    },
+    {
+      "pass": true,
+      "label": "figure_sources.json lists 3 figures"
+    },
+    {
+      "pass": true,
+      "label": "source_results_sha256 matches results_stage2.json"
+    },
+    {
+      "pass": true,
+      "label": "results_stage2.json sha256 equals frozen stage-2 value"
+    },
+    {
+      "pass": true,
+      "label": "captions_sha256 matches figure_captions.md"
+    },
+    {
+      "pass": true,
+      "label": "generated_script_sha256 matches make_figures_ridhist_v02.py"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_RIDDOR_long_series.png exists"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_RIDDOR_long_series.png byte size matches manifest (1514256)"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_RIDDOR_long_series.png sha256 matches manifest"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_RIDDOR_long_series.png dimensions match manifest (4016, 4568)"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_RIDDOR_long_series.png width is 4016 px (170 mm at 600 dpi)"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_RIDDOR_long_series.png dpi is 600x600 ((599.9988, 599.9988))"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_RIDDOR_long_series.png mode is RGB (RGB)"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_RIDDOR_long_series.tif exists"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_RIDDOR_long_series.tif byte size matches manifest (2076534)"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_RIDDOR_long_series.tif sha256 matches manifest"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_RIDDOR_long_series.tif dimensions match manifest (4016, 4568)"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_RIDDOR_long_series.tif width is 4016 px (170 mm at 600 dpi)"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_RIDDOR_long_series.tif dpi is 600x600 ((600.0, 600.0))"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_RIDDOR_long_series.tif mode is RGB (RGB)"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_RIDDOR_long_series.tif TIFF compression is LZW (tiff_lzw)"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_source.csv sha256 matches manifest"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_source.csv bytes match manifest"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_LFS_coverage_counterfactual.png exists"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_LFS_coverage_counterfactual.png byte size matches manifest (864332)"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_LFS_coverage_counterfactual.png sha256 matches manifest"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_LFS_coverage_counterfactual.png dimensions match manifest (4016, 2202)"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_LFS_coverage_counterfactual.png width is 4016 px (170 mm at 600 dpi)"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_LFS_coverage_counterfactual.png dpi is 600x600 ((599.9988, 599.9988))"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_LFS_coverage_counterfactual.png mode is RGB (RGB)"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_LFS_coverage_counterfactual.tif exists"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_LFS_coverage_counterfactual.tif byte size matches manifest (1011100)"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_LFS_coverage_counterfactual.tif sha256 matches manifest"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_LFS_coverage_counterfactual.tif dimensions match manifest (4016, 2202)"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_LFS_coverage_counterfactual.tif width is 4016 px (170 mm at 600 dpi)"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_LFS_coverage_counterfactual.tif dpi is 600x600 ((600.0, 600.0))"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_LFS_coverage_counterfactual.tif mode is RGB (RGB)"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_LFS_coverage_counterfactual.tif TIFF compression is LZW (tiff_lzw)"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_source.csv sha256 matches manifest"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_source.csv bytes match manifest"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_shiftshare_robustness.png exists"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_shiftshare_robustness.png byte size matches manifest (608917)"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_shiftshare_robustness.png sha256 matches manifest"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_shiftshare_robustness.png dimensions match manifest (4016, 2129)"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_shiftshare_robustness.png width is 4016 px (170 mm at 600 dpi)"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_shiftshare_robustness.png dpi is 600x600 ((599.9988, 599.9988))"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_shiftshare_robustness.png mode is RGB (RGB)"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_shiftshare_robustness.tif exists"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_shiftshare_robustness.tif byte size matches manifest (883816)"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_shiftshare_robustness.tif sha256 matches manifest"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_shiftshare_robustness.tif dimensions match manifest (4016, 2129)"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_shiftshare_robustness.tif width is 4016 px (170 mm at 600 dpi)"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_shiftshare_robustness.tif dpi is 600x600 ((600.0, 600.0))"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_shiftshare_robustness.tif mode is RGB (RGB)"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_shiftshare_robustness.tif TIFF compression is LZW (tiff_lzw)"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_source.csv sha256 matches manifest"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_source.csv bytes match manifest"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_source.csv has 52 year rows"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_source.csv year order matches annual_table1_fatal.csv"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_source.csv values match stage-2 annual panels (mismatches=0)"
+    },
+    {
+      "pass": true,
+      "label": "Figure1 1974 employees = 651"
+    },
+    {
+      "pass": true,
+      "label": "Figure1 1981 workers = 495"
+    },
+    {
+      "pass": true,
+      "label": "Figure1 2025/26 workers = 126"
+    },
+    {
+      "pass": true,
+      "label": "Figure1 1981 break preserved"
+    },
+    {
+      "pass": true,
+      "label": "Figure1 1996/97 public = 367"
+    },
+    {
+      "pass": true,
+      "label": "Figure1 2014/15 public = 127"
+    },
+    {
+      "pass": true,
+      "label": "Figure1 1981 non-fatal = 12,316"
+    },
+    {
+      "pass": true,
+      "label": "Figure1 1986/87 non-fatal = 179,706"
+    },
+    {
+      "pass": true,
+      "label": "Figure1 2012/13 non-fatal = 79,166"
+    },
+    {
+      "pass": true,
+      "label": "Figure1 2025/26 non-fatal = 58,298"
+    },
+    {
+      "pass": true,
+      "label": "Figure1 2025/26 rate = 203"
+    },
+    {
+      "pass": true,
+      "label": "10 Table1/Table3 intervals"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_source.csv interval ids cover S01-S10"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_source.csv interval boundaries correct at 1981 (S01/S02)"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_source.csv interval S08 at 2012/13"
+    },
+    {
+      "pass": true,
+      "label": "Figure1_source.csv interval S10 starts at 2014/15"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_source.csv has 52 annual bound rows (26 years x 2)"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_source.csv panel A rows match external_lfs_annual_panel.csv (mismatches=0)"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_source.csv era means are 47.4 and 46.2"
+    },
+    {
+      "pass": true,
+      "label": "results_stage2 era mean over-3-day = 47.4"
+    },
+    {
+      "pass": true,
+      "label": "results_stage2 era mean over-7-day = 46.2"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_source.csv has 16 counterfactual rows (4 scenarios x 4 metrics)"
+    },
+    {
+      "pass": true,
+      "label": "Figure2_source.csv panel B values match counterfactual_bounds_panel.csv (mismatches=0)"
+    },
+    {
+      "pass": true,
+      "label": "Figure2 counterfactual bounds are 80,931.3 to 92,933.3 ([80931.3, 83780.0, 88570.1, 92933.3])"
+    },
+    {
+      "pass": true,
+      "label": "Figure2 observed 2012/13 baseline = 79,166"
+    },
+    {
+      "pass": true,
+      "label": "Figure2 residuals -2.18 to -14.81 ([-14.81, -10.62, -5.51, -2.18])"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_source.csv has 4 shift-share rows and 9 robustness rows"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_source.csv shift-share rows match stage-2 panel and sum to 100 (mismatches=0)"
+    },
+    {
+      "pass": true,
+      "label": "Figure3 W1 94.27 / 7.95"
+    },
+    {
+      "pass": true,
+      "label": "Figure3 W2 93.88 / 7.23"
+    },
+    {
+      "pass": true,
+      "label": "Figure3 W3 within 90.12"
+    },
+    {
+      "pass": true,
+      "label": "Figure3 W4 44.50 / 58.68"
+    },
+    {
+      "pass": true,
+      "label": "Figure3_source.csv robustness rows match robustness_summary_panel.csv (mismatches=0)"
+    },
+    {
+      "pass": true,
+      "label": "Figure3 7 yes robustness checks"
+    },
+    {
+      "pass": true,
+      "label": "Figure3 2 partial robustness checks"
+    },
+    {
+      "pass": true,
+      "label": "Figure3 S3 is partial in stage-2 panel"
+    },
+    {
+      "pass": true,
+      "label": "Figure3 S4 is partial in stage-2 panel"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains Figure 1"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains Figure 2"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains Figure 3"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 1974"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 2025/26"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 651"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 495"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 126"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains −74.55%"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains −80.65%"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 367"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 127"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 12,316"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains −95.14%"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 179,706"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains +1,263.99%"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 79,166"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains −28.87%"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains −23.21%"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 47.4%"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 46.2%"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 40.2%"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 28.5%"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 80,931.3"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 92,933.3"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains −2.18%"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains −14.81%"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 94.27%"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 93.88%"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 58.68%"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md contains 27 of 29"
+    },
+    {
+      "pass": true,
+      "label": "figure_captions.md mentions intervals S01 to S10"
+    }
+  ]
+}

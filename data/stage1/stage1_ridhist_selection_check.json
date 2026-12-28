@@ -1,0 +1,222 @@
+{
+  "checked_at": "2026-12-28 16:39:28",
+  "locks_file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\submission-locks.json",
+  "locks_sha256": "d21828f04bb422ec1eaa90b63643d5e613fc52cd45b3e1fda3dcfc2f18fef2a3",
+  "locks_updated": "2026-12-28T10:11:04",
+  "locks_total": 71,
+  "locked": 63,
+  "released": 8,
+  "ledger_file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\投稿台账.md",
+  "ledger_sha256": "9707b3f1e8d86e16507a55d0610cd6340a6f4b7c4195de49af2d4255f6ec10f3",
+  "ledger_lines": 1327,
+  "registry_sha256": "e036ded531fa38f17acf10875b281bde87cc041fd4b8ab8d3c98ca3e7364154b",
+  "candidate_status": {
+    "BMC Public Health": {
+      "locked_outlet_hits": [],
+      "locked_count": 0,
+      "released_outlet_hits": [],
+      "ledger_hit_count": 0,
+      "ledger_hits_sample": []
+    },
+    "Frontiers in Public Health": {
+      "locked_outlet_hits": [],
+      "locked_count": 0,
+      "released_outlet_hits": [],
+      "ledger_hit_count": 2,
+      "ledger_hits_sample": [
+        {
+          "line": 599,
+          "text": "- 保持 IAOE-D-26-01483 在审，不撤稿；退回后按后备方案转投 Frontiers in Public Health（Occupational Health and Safety，Original Research）。"
+        },
+        {
+          "line": 670,
+          "text": "- 处置：期刊锁已解除；按 12-12 备注的后备方案（Frontiers in Public Health, Occupational Health and Safety, Original Research）等作者定夺；已建看板任务"
+        }
+      ]
+    },
+    "Journal of Occupational Medicine and Toxicology": {
+      "locked_outlet_hits": [],
+      "locked_count": 0,
+      "released_outlet_hits": [],
+      "ledger_hit_count": 1,
+      "ledger_hits_sample": [
+        {
+          "line": 1194,
+          "text": "- **稿源**：论文流水线 阶段3-B-职业病登记测量审计（B-15 移交稿；作者 10:57 决定放弃 JOMT 处理费改投 OM）；投稿版式件 `投稿包_OM_v1/OM_Main_document_anonymous.docx`（1,057,852 字节，SHA-256 d203a029…85febf，11 页 proof，内含 Table 1–2 与 Figure 1–3 置于 Refe"
+        }
+      ]
+    }
+  },
+  "registry_rows": {
+    "Journal of Occupational Medicine and Toxicology": [
+      "Journal of Occupational Medicine and Toxicology",
+      "BMC / Springer Nature",
+      "SCIE",
+      "Q2（Public, Environmental & Occupational Health，2026 版）",
+      "新锐 2026：医学 3 区 / 公卫 3 区（旧中科院 2025：医学 4 区）",
+      "否",
+      "3.2（2026）；AJE 记 2.5（2024 JIF）",
+      "APC £2,290 / $3,090 / €2,590（官网 About 页 2026-12-27 检索快照，DOAJ 记最高 €2,690 / $3,190 / £2,390，AJE 2026-02 二手记 $2,890），超 5,000 元须作者确认",
+      "初审中位 10–16 天；首决定 25–50 天；整体 3–7 个月；接收率 40–55%；官网 2026-12-27 检索快照：投稿到首次决定中位 4 天",
+      "2026-12-27",
+      "已核（官网检索快照 2026-12-27 + AJE 2026-02-05 二手 + 登记表 2026-12-10；官网直连 503，以检索快照为准）"
+    ],
+    "BMC Public Health": [
+      "BMC Public Health",
+      "BMC / Springer Nature",
+      "SCIE",
+      "待核（JCR 待核）",
+      "新锐 2026：医学 2 区",
+      "待核",
+      "4.4（2026）",
+      "3150 EUR / 3450 USD / 2690 GBP（≈¥2.29万 / ¥2.31万 / ¥2.35万）（2026-12-10 中间价 USD 6.7053 / EUR 7.2817 / GBP 8.7249）",
+      "录用约 50%；LetPub 用户约 1.0 个月（二手，个体差异大）",
+      "2026-12-24",
+      "已核（部分，SCI365/LetPub 2026-12-24）"
+    ],
+    "Frontiers in Public Health": [
+      "Frontiers in Public Health",
+      "Frontiers",
+      "SCIE",
+      "Q1",
+      "新锐 2026：医学 3 区",
+      "否",
+      "4.1",
+      "待核",
+      "约 3 个月",
+      "2026-12-10",
+      "已核（部分，河南大学公卫清单/医院通报）"
+    ]
+  },
+  "self_citations": [
+    {
+      "doi": "10.1186/s12889-022-12895-6",
+      "title": "Understanding occupational safety and health surveillance: expert consensus on components, attributes and example measures for an evaluation framework",
+      "authors": "Liu Yang, Adam Branscum, Laurel Kincl",
+      "year": 2022,
+      "venue": "BMC Public Health",
+      "verification": "VERIFIED (reference_verify)",
+      "retraction": "clear (Crossref no update notice)"
+    },
+    {
+      "doi": "10.1186/s12889-026-29620-2",
+      "title": "Health conditions and occupational injuries in formal and informal employment: evidence from a national population-based survey in Chile",
+      "authors": "Héctor Vargas-Garrido",
+      "year": 2026,
+      "venue": "BMC Public Health",
+      "verification": "VERIFIED (reference_verify)",
+      "retraction": "clear (Crossref no update notice; first query timed out, retry fresh OK)"
+    },
+    {
+      "doi": "10.1186/s12889-026-29402-w",
+      "title": "Factors associated with prolonged work absence after occupational injuries in Chile",
+      "authors": "Sandra Alvear-Vega, Héctor Vargas-Garrido, Hugo Núñez Delafuente",
+      "year": 2026,
+      "venue": "BMC Public Health",
+      "verification": "VERIFIED (reference_verify)",
+      "retraction": "clear (Crossref no update notice)"
+    }
+  ],
+  "closest_published_works": [
+    {
+      "role": "closest published work 1",
+      "doi": "10.1093/occmed/kqs220",
+      "title": "Disease reporting after the Reporting of Injuries, Diseases, and Dangerous Occurrence Regulations (1995) (RIDDOR) is revised",
+      "authors": "E. Waclawski",
+      "year": 2013,
+      "venue": "Occupational Medicine",
+      "verification": "VERIFIED",
+      "retraction": "clear"
+    },
+    {
+      "role": "closest published work 2",
+      "doi": "10.5271/sjweh.4331",
+      "title": "Asymmetric impact of the 2012 Occupational Health and Safety Law on occupational injury and disease reporting in Türkiye: An interrupted time series analysis with emphasis on emerging female occupational disease patterns",
+      "authors": "Funda Ekimci Deniz, Zehra Nur Töreyin, Metin Akgün",
+      "year": 2026,
+      "venue": "Scandinavian Journal of Work, Environment & Health",
+      "verification": "CHECK -> corrected title by reference_verify (full title used)",
+      "retraction": "clear"
+    },
+    {
+      "role": "closest published work 3",
+      "doi": "10.1016/j.ssci.2019.05.034",
+      "title": "Dog bite safety at work: An injury prevention perspective on reported occupational dog bites in the UK",
+      "authors": "Sara C. Owczarczak-Garstecka, Robert M. Christley, Francine Watkins, et al.",
+      "year": 2019,
+      "venue": "Safety Science",
+      "verification": "VERIFIED",
+      "retraction": "clear"
+    },
+    {
+      "role": "closest related 4",
+      "doi": "10.1093/occmed/kqv014",
+      "title": "Workplace injury data reported by occupational physicians and general practitioners",
+      "authors": "R. Jabbour, S. Turner, L. Hussey, et al.",
+      "year": 2015,
+      "venue": "Occupational Medicine",
+      "verification": "VERIFIED",
+      "retraction": "clear"
+    }
+  ],
+  "checks_total": 11,
+  "checks_passed": 11,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "assert": "BMC Public Health has 0 locked entries",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "assert": "BMC Public Health has 0 ledger hits",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "assert": "Frontiers in Public Health has 0 locked entries",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "assert": "Frontiers in Public Health ledger hits are 2 historical notes, not an active submission record",
+      "pass": true,
+      "detail": "[{'line': 599, 'text': '- 保持 IAOE-D-26-01483 在审，不撤稿；退回后按后备方案转投 Frontiers in Public Health（Occupational Health and Safety，Original Research）。'}, {'line': 670, 'text': '- 处置：期刊锁已解除；按 12-12 备注的后备方案（Frontiers in Public Health, Occupational Health and Safety, Original Research）等作者定夺；已建看板任务'}]"
+    },
+    {
+      "assert": "JOMT currently has 0 locked entries (reserved in practice for pending Norway v3 submission)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "assert": "JOMT ledger hit is a historical B-15 note (fee path abandoned), not an active record",
+      "pass": true,
+      "detail": "[{'line': 1194, 'text': '- **稿源**：论文流水线 阶段3-B-职业病登记测量审计（B-15 移交稿；作者 10:57 决定放弃 JOMT 处理费改投 OM）；投稿版式件 `投稿包_OM_v1/OM_Main_document_anonymous.docx`（1,057,852 字节，SHA-256 d203a029…85febf，11 页 proof，内含 Table 1–2 与 Figure 1–3 置于 Refe'}]"
+    },
+    {
+      "assert": "BMC Public Health is registered in 期刊登记表",
+      "pass": true,
+      "detail": "['Journal of Occupational Medicine and Toxicology', 'BMC Public Health', 'Frontiers in Public Health']"
+    },
+    {
+      "assert": "Frontiers in Public Health is registered in 期刊登记表",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "JOMT is registered in 期刊登记表",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "assert": "3 BMC Public Health self-citation candidates recorded with verified metadata",
+      "pass": true,
+      "detail": "['10.1186/s12889-022-12895-6', '10.1186/s12889-026-29620-2', '10.1186/s12889-026-29402-w']"
+    },
+    {
+      "assert": "all 3 self-citation candidates clear of registered notices",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

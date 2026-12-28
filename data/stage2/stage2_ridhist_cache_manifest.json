@@ -1,0 +1,41 @@
+{
+  "candidate": "round-024 candidate 2: HSE RIDHIST 1974-2025/26 measurement audit",
+  "stage": "stage 2",
+  "generated_at": "2026-12-28 16:51:15",
+  "retrieved": "2026-12-28",
+  "source": "Health and Safety Executive (HSE), www.hse.gov.uk (HTTP 200 on 2026-12-28)",
+  "files": [
+    {
+      "name": "hse_ridhist.xlsx",
+      "bytes": 256597,
+      "sha256": "39892df118591eca2d9e44d86a4069aead362ff4b894965b0ee18d43ef8389b0",
+      "url": "https://www.hse.gov.uk/statistics/assets/docs/ridhist.xlsx",
+      "note": "RIDHIST workbook, Contents sheet: Date published 19 November 2026; identical to stage 1 frozen copy"
+    },
+    {
+      "name": "lfsinjind.xlsx",
+      "bytes": 837910,
+      "sha256": "261dbaa7fdb7a3f1de924b92835d481ec4e20307e91e4529f22ef5b81a8fd1c2",
+      "url": "https://www.hse.gov.uk/statistics/assets/docs/lfsinjind.xlsx",
+      "note": "LFS self-reported workplace injury by industry (LFSINJIND), Cover_sheet: Date published 19 November 2026"
+    },
+    {
+      "name": "lfsinjsum.xlsx",
+      "bytes": 38005,
+      "sha256": "f1803a555f69d85c8c41d8434046940ba093e7afeb6f95da9e37592d8f6d5312",
+      "url": "https://www.hse.gov.uk/statistics/assets/docs/lfsinjsum.xlsx",
+      "note": "LFS self-reported workplace injuries summary (LFSINJSUM), Cover_sheet: Date published 19 November 2026"
+    },
+    {
+      "name": "hse_lfs_tables_page_2026-12-28.html",
+      "bytes": 56784,
+      "sha256": "bb2af161280cacbc998a5bca9147dc6e731444379660bea2c8e1427fbee8c975",
+      "url": "https://www.hse.gov.uk/statistics/lfs/tables.htm",
+      "note": "HSE LFS tables index page snapshot used to locate LFSINJIND and LFSINJSUM"
+    }
+  ],
+  "total_bytes": 1189296,
+  "stage1_ridhist_sha256": "39892df118591eca2d9e44d86a4069aead362ff4b894965b0ee18d43ef8389b0",
+  "mismatches_vs_stage1": 0,
+  "note": "Stage 1 frozen workbook hash matches the stage 2 cache copy; LFS injury workbooks are newly frozen external anchors."
+}

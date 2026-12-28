@@ -1,0 +1,53 @@
+{
+  "searched_at": "2026-12-28",
+  "tool": "paper_search (AI4Scholar: OpenAlex, Crossref, PubMed, Semantic Scholar attempted)",
+  "queries": [
+    {
+      "query": "RIDDOR reportable occupational injuries long-term trends Great Britain",
+      "sources": ["openalex", "crossref", "semanticscholar", "pubmed"],
+      "notes": "Semantic Scholar rate-limited (not answered). Most relevant: Jabbour 2015 Occup Med (THOR physician-reported injuries), Waclawski 2013 Occup Med (RIDDOR disease reporting revision editorial), Chartres 2025 Public Health (HSE fatal injuries agriculture descriptive)."
+    },
+    {
+      "query": "occupational injury reporting threshold change under-reporting RIDDOR",
+      "sources": ["openalex", "crossref", "semanticscholar", "pubmed"],
+      "notes": "Semantic Scholar rate-limited. Most relevant: Waclawski 2013; Owczarczak-Garstecka 2019 Safety Science (RIDDOR-based dog bite analysis); Tulloch 2025 preprint (veterinary under-reporting capture-recapture)."
+    },
+    {
+      "query": "reportable workplace injury statistics time series discontinuity reporting regulations",
+      "sources": ["openalex", "crossref", "semanticscholar", "pubmed"],
+      "notes": "Most relevant: Ekimci Deniz, Toreyin & Akgun 2026 Scand J Work Environ Health (Turkey 2012 OHS Law interrupted time series on injury/disease reporting); van Ours 2019 Oxford Research Encyclopedia (workplace accidents economics); Johnson 2020 AER (OSHA shaming deterrence)."
+    },
+    {
+      "query": "Health and Safety Executive RIDDOR reported injuries analysis 2012 change over 7 days",
+      "sources": ["openalex", "crossref"],
+      "notes": "No peer-reviewed study of RIDHIST 1974-2025/26 series found. Related: Lofstedt 2011 independent review of HSE legislation; Owczarczak-Garstecka 2019."
+    },
+    {
+      "query": "occupational injury surveillance reporting systems data quality trends",
+      "sources": ["openalex", "crossref", "pubmed"],
+      "notes": "Most relevant: Lima & Garcia 2026 (Brazil SINAN work injury notifications completeness); Baker 1988 (US occupational illness/injury surveillance); Horan & Mallonee 2003 Epidemiologic Reviews (injury surveillance)."
+    },
+    {
+      "query": "BMC Public Health occupational injuries surveillance reporting",
+      "sources": ["openalex", "crossref"],
+      "notes": "Target-journal self-citation candidates: Yang, Branscum & Kincl 2022 BMC Public Health (OSH surveillance evaluation framework); Vargas-Garrido 2026 BMC Public Health (Chile occupational injuries formal/informal); Alvear-Vega et al. 2026 BMC Public Health (prolonged work absence after occupational injuries, Chile)."
+    }
+  ],
+  "closest_published_works": [
+    {"doi": "10.1093/occmed/kqs220", "title": "Disease reporting after the Reporting of Injuries, Diseases, and Dangerous Occurrence Regulations (1995) (RIDDOR) is revised", "authors": "E. Waclawski", "year": 2013, "venue": "Occupational Medicine", "verification": "VERIFIED", "retraction": "clear", "why": "RIDDOR regulatory revision commentary, disease reporting only, no long-series breakpoint audit"},
+    {"doi": "10.5271/sjweh.4331", "title": "Asymmetric impact of the 2012 Occupational Health and Safety Law on occupational injury and disease reporting in Türkiye: An interrupted time series analysis with emphasis on emerging female occupational disease patterns", "authors": "Funda Ekimci Deniz, Zehra Nur Töreyin, Metin Akgün", "year": 2026, "venue": "Scandinavian Journal of Work, Environment & Health", "verification": "CHECK -> full title confirmed by reference_verify", "retraction": "clear", "why": "Closest methodological analogue (reporting law change, interrupted time series) but Türkiye compensation-based surveillance, not GB RIDHIST and not a 52-year multi-break reconciliation"},
+    {"doi": "10.1016/j.ssci.2019.05.034", "title": "Dog bite safety at work: An injury prevention perspective on reported occupational dog bites in the UK", "authors": "Sara C. Owczarczak-Garstecka, Robert M. Christley, Francine Watkins, et al.", "year": 2019, "venue": "Safety Science", "verification": "VERIFIED", "retraction": "clear", "why": "Uses RIDDOR records for one event type (dog bites), descriptive, not a reporting-rule breakpoint audit"}
+  ],
+  "target_journal_self_citations": [
+    {"doi": "10.1186/s12889-022-12895-6", "title": "Understanding occupational safety and health surveillance: expert consensus on components, attributes and example measures for an evaluation framework", "authors": "Liu Yang, Adam Branscum, Laurel Kincl", "year": 2022, "venue": "BMC Public Health", "verification": "VERIFIED", "retraction": "clear"},
+    {"doi": "10.1186/s12889-026-29620-2", "title": "Health conditions and occupational injuries in formal and informal employment: evidence from a national population-based survey in Chile", "authors": "Héctor Vargas-Garrido", "year": 2026, "venue": "BMC Public Health", "verification": "VERIFIED", "retraction": "clear (first query timeout; fresh retry clear)"},
+    {"doi": "10.1186/s12889-026-29402-w", "title": "Factors associated with prolonged work absence after occupational injuries in Chile", "authors": "Sandra Alvear-Vega, Héctor Vargas-Garrido, Hugo Núñez Delafuente", "year": 2026, "venue": "BMC Public Health", "verification": "VERIFIED", "retraction": "clear"}
+  ],
+  "search_gaps": [
+    "Semantic Scholar rate-limited on 2 of 3 early queries",
+    "CNKI not searched for this English-topic candidate (Chinese-language literature on RIDOR is expected sparse)",
+    "Google Scholar, Scopus, Web of Science and Embase not queried",
+    "No full-text reading of the three closest works beyond metadata/abstracts returned by paper_get",
+    "HSE official annual RIDDOR publications (e.g. statistics reports) not read in full for this stage 1 search"
+  ]
+}
